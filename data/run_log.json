@@ -1,46 +1,45 @@
 {
-  "scannedAt": "2026-11-28T20:01:53.516Z",
+  "scannedAt": "2026-11-29T20:31:06.276Z",
   "steps": [
     "[0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr",
-    "[0s] aggregators: speedyapply_swe=839, speedyapply_ai=858, vanshb03=2478, simplify=5306",
-    "[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)",
-    "[155s] ATS: 415 firms with live boards, 625 postings",
-    "[156s] pre-screen: 1314 candidate postings (1809 older than 30 days dropped)",
-    "[156s] detail fetch: 1190 unique postings",
-    "[214s] detail results: html=222, error=8, workday=497, jsonld=133, greenhouse=133, oracle=17, lever=41, eightfold=67, ashby=21, smartrecruiters=44, embedded=1, closed=6",
-    "[214s] classified: 607 kept, 205 excluded by dates, 6 closed",
-    "[214s] done: 1 fit, 1 flexible, 389 ask-about-dates"
+    "[0s] aggregators: speedyapply_swe=832, speedyapply_ai=854, vanshb03=2475, simplify=5300",
+    "[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)",
+    "[106s] ATS: 416 firms with live boards, 624 postings",
+    "[106s] pre-screen: 1255 candidate postings (1847 older than 30 days dropped)",
+    "[106s] detail fetch: 1140 unique postings",
+    "[162s] detail results: html=224, workday=470, jsonld=128, greenhouse=122, lever=38, eightfold=64, ashby=21, oracle=15, error=7, smartrecruiters=44, embedded=1, closed=6",
+    "[163s] classified: 588 kept, 194 excluded by dates, 6 closed",
+    "[163s] done: 1 fit, 1 flexible, 375 ask-about-dates"
   ],
   "errors": [],
   "sources": {
     "speedyapply_swe": {
       "ok": true,
-      "rows": 839,
-      "bytes": 273314
+      "rows": 832,
+      "bytes": 271289
     },
     "speedyapply_ai": {
       "ok": true,
-      "rows": 858,
-      "bytes": 281968
+      "rows": 854,
+      "bytes": 280522
     },
     "vanshb03": {
       "ok": true,
-      "rows": 2478,
-      "bytes": 2275641
+      "rows": 2475,
+      "bytes": 2277139
     },
     "simplify": {
       "ok": true,
-      "rows": 5306,
-      "bytes": 13317706
+      "rows": 5300,
+      "bytes": 13268273
     }
   },
   "ptsSeeds": "loaded 233 firms",
   "boards": {
-    "firmsWithLiveBoards": 415,
-    "postings": 625,
+    "firmsWithLiveBoards": 416,
+    "postings": 624,
     "failedSeeds": [
       "Microsoft eightfold:apply.careers.microsoft.com/microsoft.com",
-      "Netflix eightfold:explore.jobs.netflix.net/netflix.com",
       "Mistral AI lever:mistral",
       "Anysphere ashby:anysphere",
       "Tempus greenhouse:tempus",
@@ -51,58 +50,58 @@
     ]
   },
   "detailStats": {
-    "html": 222,
-    "error": 8,
-    "workday": 497,
-    "jsonld": 133,
-    "greenhouse": 133,
-    "oracle": 17,
-    "lever": 41,
-    "eightfold": 67,
+    "html": 224,
+    "workday": 470,
+    "jsonld": 128,
+    "greenhouse": 122,
+    "lever": 38,
+    "eightfold": 64,
     "ashby": 21,
+    "oracle": 15,
+    "error": 7,
     "smartrecruiters": 44,
     "embedded": 1,
     "closed": 6
   },
   "funnel": {
-    "aggregatorRows": 9481,
-    "boardRows": 625,
-    "prefiltered": 3123,
-    "postedRecently": 1314,
-    "uniqueUrls": 1190,
-    "enriched": 1190,
+    "aggregatorRows": 9461,
+    "boardRows": 624,
+    "prefiltered": 3102,
+    "postedRecently": 1255,
+    "uniqueUrls": 1140,
+    "enriched": 1140,
     "closed": 6,
-    "kept": 607,
-    "roles": 391,
-    "dateExcluded": 205
+    "kept": 588,
+    "roles": 377,
+    "dateExcluded": 194
   },
   "rejected": {
-    "not on known-firm list": 2367,
-    "posted more than 30 days ago": 1809,
+    "not on known-firm list": 2368,
+    "posted more than 30 days ago": 1847,
     "hardware": 836,
-    "outside SWE/PM/data/finance": 813,
+    "outside SWE/PM/data/finance": 802,
     "outside US": 690,
-    "term: term year ####": 683,
-    "PhD / MBA / law / medical": 379,
-    "non-Python stack in title": 320,
+    "term: term year ####": 684,
+    "PhD / MBA / law / medical": 382,
+    "non-Python stack in title": 323,
     "term: spring term": 251,
-    "term: winter term": 224,
-    "dates: posted dates conflict": 157,
-    "pay below $30/hr": 142,
+    "term: winter term": 223,
+    "dates: posted dates conflict": 147,
+    "pay below $30/hr": 138,
     "not an internship": 122,
-    "requires PhD (description)": 111,
-    "no matching track": 98,
-    "requires Master's/PhD (description)": 98,
+    "requires PhD (description)": 106,
+    "no matching track": 99,
+    "requires Master's/PhD (description)": 88,
     "graduate/professional degree (title)": 51,
+    "master's only": 37,
     "senior / manager title": 36,
-    "master's only": 34,
     "term: winter/spring term": 27,
     "term: posted dates Jan - Jun": 25,
     "dates: fall-only term (usually runs past Oct 1)": 22,
-    "dates: co-op with no dates (usually 4-6 months)": 13,
+    "dates: co-op with no dates (usually 4-6 months)": 12,
     "new grad / full-time": 10,
     "dates: 26-week assignment": 9,
-    "requires MBA (description)": 8,
+    "requires MBA (description)": 7,
     "outside US (title)": 6,
     "research role, undergrad eligibility not stated": 6,
     "closed (verified)": 6,
@@ -116,5 +115,5 @@
     "requires JD / law school (description)": 1,
     "dates: 35-week assignment": 1
   },
-  "durationSec": 214
+  "durationSec": 163
 }

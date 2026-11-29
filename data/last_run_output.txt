@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=839, speedyapply_ai=858, vanshb03=2478, simplify=5306
-[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: speedyapply_swe=832, speedyapply_ai=854, vanshb03=2475, simplify=5300
+[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,32 +15,31 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[155s] ATS: 415 firms with live boards, 625 postings
-[156s] pre-screen: 1314 candidate postings (1809 older than 30 days dropped)
-[156s] detail fetch: 1190 unique postings
-details 50/1190
-details 100/1190
-details 150/1190
-details 200/1190
-details 250/1190
-details 300/1190
-details 350/1190
-details 400/1190
-details 450/1190
-details 500/1190
-details 550/1190
-details 600/1190
-details 650/1190
-details 700/1190
-details 750/1190
-details 800/1190
-details 850/1190
-details 900/1190
-details 950/1190
-details 1000/1190
-details 1050/1190
-details 1100/1190
-details 1150/1190
-[214s] detail results: html=222, error=8, workday=497, jsonld=133, greenhouse=133, oracle=17, lever=41, eightfold=67, ashby=21, smartrecruiters=44, embedded=1, closed=6
-[214s] classified: 607 kept, 205 excluded by dates, 6 closed
-[214s] done: 1 fit, 1 flexible, 389 ask-about-dates
+[106s] ATS: 416 firms with live boards, 624 postings
+[106s] pre-screen: 1255 candidate postings (1847 older than 30 days dropped)
+[106s] detail fetch: 1140 unique postings
+details 50/1140
+details 100/1140
+details 150/1140
+details 200/1140
+details 250/1140
+details 300/1140
+details 350/1140
+details 400/1140
+details 450/1140
+details 500/1140
+details 550/1140
+details 600/1140
+details 650/1140
+details 700/1140
+details 750/1140
+details 800/1140
+details 850/1140
+details 900/1140
+details 950/1140
+details 1000/1140
+details 1050/1140
+details 1100/1140
+[162s] detail results: html=224, workday=470, jsonld=128, greenhouse=122, lever=38, eightfold=64, ashby=21, oracle=15, error=7, smartrecruiters=44, embedded=1, closed=6
+[163s] classified: 588 kept, 194 excluded by dates, 6 closed
+[163s] done: 1 fit, 1 flexible, 375 ask-about-dates
