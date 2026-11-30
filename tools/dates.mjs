@@ -40,7 +40,7 @@ const TOKEN_RE = new RegExp(
 );
 
 // Sentences about graduation, deadlines, etc. carry dates that are not the internship dates.
-const SKIP_RE = /graduat|degree|diploma|deadline|apply by|applications? (?:are |will be |must be )?(?:due|close|open|accepted|reviewed|submitted)|submit|posted|posting date|interview|offer (?:deadline|date|letter|decision)|enrol|class of|eligib|visa|birth|cut-?off|priority (?:deadline|date)|review(?:ed)? on a rolling|founded|since \d{4}|established|q[1-4]\b|fiscal|return(?:ing)? to (?:school|campus)|academic year|school year|rolling basis|finali[sz]e|hear back|notif|decisions?\b|shutdown|holiday|office closure|closed for|recruiting (?:season|timeline)|career fair|info(?:rmation)? session/i;
+const SKIP_RE = /graduat|degree|diploma|deadline|apply by|applications? (?:are |will be |must be )?(?:due|close|open|accepted|reviewed|submitted)|submit|posted|posting date|interview|offer (?:deadline|date|letter|decision)|enrol|class of|eligib|visa|birth|cut-?off|priority (?:deadline|date)|review(?:ed)? on a rolling|founded|since \d{4}|established|q[1-4]\b|fiscal|return(?:ing)? to (?:school|campus)|academic year|school year|rolling basis|finali[sz]e|hear back|notif|decisions?\b|shutdown|holiday|office closure|closed for|recruiting (?:season|timeline)|career fair|info(?:rmation)? session|full[- ]time (?:employment|offer|hire|opportunit\w*)|return offer/i;
 const OVERRIDE_RE = /intern(?:ship)?s?\s+(?:will\s+|is\s+|are\s+)?(?:run|runs|start|starts|begin|begins|take place|takes place|last|lasts|dates|period|program|session)|program (?:runs|dates|will run|begins|starts|takes place)|start date|end date|internship dates|dates?:/i;
 const INTERNISH_RE = /intern|program|start|begin|commenc|\bruns?\b|duration|dates?\b|summer|fall|autumn|term|session|cohort|week|month|employment|assignment|position|role|from|through|until|join|onboard|conclud|\bend/i;
 const START_WORD_RE = /\b(start|starting|starts|begin|beginning|begins|commenc\w*|kick[- ]?off|onboard\w*|joining|join us|available to start|availability)\b/gi;
@@ -219,6 +219,9 @@ export function classifyDates(job, window = DEFAULT_WINDOW) {
   // 1. Term / year screens.
   const otherYearsOnly = terms.years.size && !terms.years.has(w.year);
   if (otherYearsOnly) return result("exclude", `term year ${[...terms.years].join("/")}`);
+  // Job lists sometimes drop the year from a title; the posting URL keeps it ("...-Summer-Internship-Program-2028-...").
+  const slugYear = String(job.URL || "").match(/(?:summer|internships?|intern|program(?:me)?|analyst)[-_ ]+(?:(?:program(?:me)?|internships?)[-_ ]+)?(20\d\d)(?!\d)/i)?.[1];
+  if (slugYear && Number(slugYear) !== w.year && !new RegExp(`\\b${w.year}\\b`).test(job.Title || "")) return result("exclude", `posting URL names a ${slugYear} program`);
   const seasons = terms.seasons;
   const onlyOffSeason = seasons.size && !seasons.has("summer") && !seasons.has("fall") && !terms.offCycle;
   if (onlyOffSeason) return result("exclude", `${[...seasons].join("/")} term`);
