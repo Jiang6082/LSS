@@ -220,7 +220,7 @@ export function classifyDates(job, window = DEFAULT_WINDOW) {
   const otherYearsOnly = terms.years.size && !terms.years.has(w.year);
   if (otherYearsOnly) return result("exclude", `term year ${[...terms.years].join("/")}`);
   // Job lists sometimes drop the year from a title; the posting URL keeps it ("...-Summer-Internship-Program-2028-...").
-  const slugYear = String(job.URL || "").match(/(?:summer|internships?|intern|program(?:me)?|analyst)[-_ ]+(?:(?:program(?:me)?|internships?)[-_ ]+)?(20\d\d)(?!\d)/i)?.[1];
+  const slugYear = `${job.URL || ""} ${job.FinalURL || ""}`.match(/(?:summer|internships?|intern|program(?:me)?|analyst)[-_ ]+(?:(?:program(?:me)?|internships?)[-_ ]+)?(20\d\d)(?!\d)/i)?.[1];
   if (slugYear && Number(slugYear) !== w.year && !new RegExp(`\\b${w.year}\\b`).test(job.Title || "")) return result("exclude", `posting URL names a ${slugYear} program`);
   const seasons = terms.seasons;
   const onlyOffSeason = seasons.size && !seasons.has("summer") && !seasons.has("fall") && !terms.offCycle;
