@@ -71,6 +71,10 @@ const dateCases = [
   ["flexible start date (Epic)", { Title: "Data Science Intern", Terms: S, Content: "This internship has a flexible start date in 2027." }, "flex"],
   ["various start dates (Meta)", { Title: "Research Intern", Terms: S, Content: "Our internships are twelve (12) to twenty-four (24) weeks long and we have various start dates throughout the year." }, "flex"],
   ["May-Sep window, 10 weeks", { Title: "PM Intern", Terms: S, Content: "Summer (May - September 2027). This is a 10-week internship." }, "flex"],
+  // 2026-11-30 scan
+  ["full-time start window is not the internship (Schwab)", { Title: "Treasury Modeling Intern", Terms: S, Content: "This is a 9-week internship. Able to start full-time employment during business hours between August 2027 and September 2028." }, "ask"],
+  ["URL names a 2028 program (Barclays)", { Title: "Markets Quantitative Analyst Intern", Terms: S, URL: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049", Content: "" }, "exclude"],
+  ["URL year matching the title is fine", { Title: "Software Engineer Intern - Summer 2027", Terms: S, URL: "https://x.wd1.myworkdayjobs.com/c/job/NY/Software-Engineer-Intern---Summer-2027_R1", Content: "" }, "ask"],
 ];
 for (const [name, job, want] of dateCases) check(`dates: ${name}`, () => assert.equal(classifyDates(job).bucket, want, JSON.stringify(classifyDates(job))));
 
