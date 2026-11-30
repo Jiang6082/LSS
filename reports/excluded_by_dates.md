@@ -1,6 +1,6 @@
 # Excluded because the posted dates conflict with the window
 
-Scan: 2026-11-30 · 177 postings at known firms whose own dates fall outside 2027-07-13 → 2027-09-30 (e.g. a June start or an end in December). Listed so you can spot a misread date; the quoted sentence is what the parser used.
+Scan: 2026-11-30 · 178 postings at known firms whose own dates fall outside 2027-07-13 → 2027-09-30 (e.g. a June start or an end in December). Listed so you can spot a misread date; the quoted sentence is what the parser used.
 
 | Company | Role | Dates read | Why | Evidence | Link |
 |---|---|---|---|---|---|
@@ -178,6 +178,7 @@ Scan: 2026-11-30 · 177 postings at known firms whose own dates fall outside 202
 | Universal Music Group | Data Engineer Co-Op |  | co-op with no dates (usually 4-6 months) |  | [link](https://umusic.wd5.myworkdayjobs.com/en-US/umgpp/job/Remote-New-York/Data-Engineer-Co-Op_UMG-26319) |
 | Adobe | 2027 Intern - FP&A Finance & Reporting | May - Sep | posted dates May - Sep | Ability to participate in a full-time internship from May–September 2027 | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---FP-A-Finance---Reporting_R173005) |
 | IMC Trading | Research Analyst Intern | Jun 7, 10 wks | posted dates Jun 7, 10 wks | Must be able to start the internship on June 7, 2027 | [link](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101) |
+| Barclays | Markets Quantitative Analyst Intern |  | posting URL names a 2028 program |  | [link](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049) |
 | Lincoln International | 2027 Summer Analyst Intern, Valuations & Opinions Group | May 17 - Jul 23 | posted dates May 17 - Jul 23 | We are expecting this role to begin on May 17, 2027, and continue through July 23, 2027. We are expecting this role to begin on May 17, 2027, and continue throu | [link](http://www.lincolninternational.com/greenhouse/?gh_jid=8402833) |
 | MongoDB | 2027 - Finance Intern, San Francisco | May - Aug | posted dates May - Aug | . MongoDB internships are full-time (40 hours/week) for 12 consecutive weeks that include two cohorts lasting from dates in May until August and June until Sept | [link](https://www.mongodb.com/careers/job/?gh_jid=8346144) |
 | Moderna | Investigator Site Budgets & Contracts Co-op - Data Integration & Reporting |  | co-op with no dates (usually 4-6 months) |  | [link](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Investigator-Site-Budgets---Contracts-and-Data-Integration---Reporting_R20170) |

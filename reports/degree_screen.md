@@ -1,6 +1,6 @@
 # Degree screen
 
-Scan: 2026-11-30 · 220 postings at known firms dropped because they require a graduate or professional degree (title says so: 24, Master's/PhD: 84, PhD: 98, research role (no undergrad option stated): 7, MBA: 7). Of the 387 roles kept, 288 explicitly include undergraduates (UG ✓), 71 were read and don't state a degree level, and 28 couldn't be checked because the full description wasn't readable (UG ?).
+Scan: 2026-11-30 · 221 postings at known firms dropped because they require a graduate or professional degree (title says so: 24, Master's/PhD: 84, PhD: 98, research role (no undergrad option stated): 8, MBA: 7). Of the 387 roles kept, 287 explicitly include undergraduates (UG ✓), 70 were read and don't state a degree level, and 30 couldn't be checked because the full description wasn't readable (UG ?).
 
 A role is dropped when its title names a graduate degree ("Graduate Intern", "MS", "Master's", "PhD", "MBA", "JD") with no undergrad option, or its description requires one ("currently pursuing a Master's or PhD", "enrolled in an MBA program", "2L/3L law students") and nothing in the posting opens it to undergrads. Research-scientist style titles (Research Scientist, Applied Scientist, Research Intern, Student Researcher) are dropped unless the posting explicitly includes undergraduates. "PhD preferred" or "graduate students also welcome" does not drop a role.
 
@@ -205,6 +205,7 @@ A role is dropped when its title names a graduate degree ("Graduate Intern", "MS
 | TikTok | Research Scientist Intern - Monetization Technology - Ads Core | PhD | Research Scientist Intern (Monetization Technology - Ads Core) - 2027 Start (PhD) | [link](https://lifeattiktok.com/search/7703777085291415813) |
 | TikTok | Research Scientist Intern - Monetization Technology - Business Integrity | PhD | Research Scientist Intern (Monetization Technology - Business Integrity) - 2027 Start (PhD) | [link](https://lifeattiktok.com/search/7668204438271969589) |
 | TikTok | Research Scientist Intern - Privacy Innovation Lab | PhD | Al Safety Research Intern (TikTok-LLM Alignment & Agent Safety) - 2027 Start (PhD) | [link](https://lifeattiktok.com/search/7703923326767483141) |
+| TikTok | Research Scientist Intern, Monetization Technology - Business Integrity | research role (no undergrad option stated) | Research-scientist style title; the full description could not be read. | [link](https://go.vansh.nyc/185) |
 | TikTok | Self-Built Engineer Intern - CDN Platform | Master's/PhD | Minimum Qualifications - Currently pursuing a Master's in Computer Science, Software Engineering, Data Science, Electronic Engineering, Statistics, Applied Mathematics or a related | [link](https://jobs.bytedance.com/en/position/7673617571165620533/detail) |
 | TikTok | Self-Built Engineer Intern - CDN Platform | Master's/PhD | Minimum Qualifications - Currently pursuing a Master's in Computer Science, Software Engineering, Data Science, Electronic Engineering, Statistics, Applied Mathematics or a related | [link](https://jobs.bytedance.com/en/position/7673608499872827701/detail) |
 | TikTok | Software Engineer Intern | PhD | Agentic AI Decision Platform Software Engineer - Intern (TikTok BRIC) - 2027 Start (PhD) | [link](https://lifeattiktok.com/search/7705012688944810245) |
@@ -233,7 +234,7 @@ A role is dropped when its title names a graduate degree ("Graduate Intern", "MS
 
 ## Kept, but the posting never states a degree level
 
-71 roles.
+70 roles.
 
 These stay in the lists because nothing in the posting limits them to graduate students. The column shows the posting's own sentence about education, if it has one; skim it before applying.
 
@@ -307,13 +308,12 @@ These stay in the lists because nothing in the posting limits them to graduate s
 | Walmart | Data Science Intern, Last Mile Delivery | — (no education sentence) | [link](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-J-Street-Offices-Suite-2-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Last-Mile-Delivery-Data-Science-Intern_R-2686828) |
 | Walmart | Summer 2027 Corporate Intern: Data Science & Data Analytics - Last Mile Delivery | — (no education sentence) | [link](https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--Data-Science---Data-Analytics---Last-Mile-Delivery_R-2690193) |
 | Walmart | USA Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern | — (no education sentence) | [link](https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-J-Street-Offices-Suite-2-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Last-Mile-Delivery-Data-Science-Intern_R-2686828) |
-| Barclays | Markets Quantitative Analyst Intern | We invite top-performing, eligible summer analysts to join us as full-time Sales and Trading analysts after graduation. | [link](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049) |
 | State Street | State Street Investment Management- Client Portfolio Management - 2027 Summer Internship | — (no education sentence) | [link](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Investment-Management--Client-Portfolio-Management---2027-Summer-Internship_R-801215-1) |
 | Robinhood | Corporate Finance Intern (Summer 2027) | — (no education sentence) | [link](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) |
 
 ## Kept, description couldn't be read
 
-28 roles (shown as UG ? in the lists). The scanner couldn't load these postings' full text, so their degree requirement is unchecked. Open the link before applying.
+30 roles (shown as UG ? in the lists). The scanner couldn't load these postings' full text, so their degree requirement is unchecked. Open the link before applying.
 
 | Company | Role | Link |
 |---|---|---|
@@ -333,6 +333,8 @@ These stay in the lists because nothing in the posting limits them to graduate s
 | Rockwell Automation | Intern - Content IDE Software Development - LCS | [link](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Intern--Content-IDE-Software-Development--LCS-_R26-5010-2) |
 | RTX | Software Engineering Intern - Summer 2027 | [link](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983) |
 | Siemens | Strategic Student Program Digital Enterprise Software Applications Intern | [link](https://jobs.sw.siemens.com/charlotte-mi/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/8D89E3D2343A4E86BC85950CD3257B3B/job/) |
+| TikTok | Data Operations Intern | [link](https://lifeattiktok.com/search/7704912455690504453) |
+| TikTok | Machine Learning Engineer Intern, Global E-Commerce Search | [link](https://go.vansh.nyc/18r) |
 | ASML | Artificial Intelligence Intern - Integrate GUI and LLM | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Integrate-GUI-and-LLM_J-00357014) |
 | ABB | AI Engineering - Business Systems Intern- Summer 2027 | [link](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) |
 | ABB | AI Engineering - ERP Intern- Summer 2027 | [link](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) |

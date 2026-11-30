@@ -1,5 +1,5 @@
 {
- "scannedAt": "2026-11-30T10:52:47.068Z",
+ "scannedAt": "2026-11-30T11:02:49.221Z",
  "window": {
   "year": 2027,
   "earliestStart": "2027-07-13",
@@ -127,7 +127,7 @@
    ],
    "PostedAt": "2026-11-01T09:37:35.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "html",
+   "DetailStatus": "error: This operation was aborted",
    "Key": "tiktok|machine learning engineer intern search quality",
    "Locations": [
     "San Jose, CA"
@@ -198,10 +198,9 @@
    "URL": "https://lifeattiktok.com/search/7668202600147552517",
    "CanonicalURL": "https://lifeattiktok.com/search/7668202600147552517",
    "Sources": [
-    "Simplify",
-    "vanshb03"
+    "Simplify"
    ],
-   "PostedAt": "2026-11-01T09:37:35.000Z",
+   "PostedAt": "2026-08-03T14:20:13.000Z",
    "Terms": "Summer 2027",
    "DetailStatus": "html",
    "Key": "tiktok|research scientist intern monetization technology business integrity",
@@ -852,7 +851,7 @@
     "ATS Workday:nvidia/NVIDIAExternalCareerSite",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-25T10:54:52.258Z",
+   "PostedAt": "2026-11-25T11:04:57.500Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "nvidia|software engineering intern",
@@ -1330,7 +1329,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-05T10:52:47.206Z",
+   "PostedAt": "2026-11-05T11:02:49.313Z",
    "Terms": "N/A",
    "DetailStatus": "jsonld",
    "Key": "keysight|r d software engineer intern",
@@ -1390,7 +1389,7 @@
    ],
    "URLs": [
     "https://lifeattiktok.com/search/7694362229701069109",
-    "https://lifeattiktok.com/search/7706693387932633397"
+    "https://go.vansh.nyc/1sI"
    ],
    "FirstSeen": "2026-11-03",
    "New": false
@@ -1420,7 +1419,7 @@
     "Simplify",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-04T10:52:47.206Z",
+   "PostedAt": "2026-11-04T11:02:49.313Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "trimble|hardware software testing intern",
@@ -1812,7 +1811,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-04T10:52:47.206Z",
+   "PostedAt": "2026-11-04T11:02:49.313Z",
    "Terms": "N/A",
    "DetailStatus": "workday",
    "Key": "trimble|ai developer intern",
@@ -1859,7 +1858,7 @@
     "ATS Eightfold:apply.careers.microsoft.com",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-04T10:52:47.206Z",
+   "PostedAt": "2026-11-04T11:02:49.313Z",
    "Terms": "Summer 2027",
    "DetailStatus": "eightfold",
    "Key": "microsoft|software engineer intern",
@@ -1936,7 +1935,7 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-05T10:52:47.164Z",
+   "PostedAt": "2026-11-05T11:02:49.342Z",
    "Terms": "N/A",
    "DetailStatus": "workday",
    "Key": "kla|algorithm engineering intern",
@@ -2016,7 +2015,7 @@
     "ATS Workday:paypal/jobs",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-05T10:54:52.259Z",
+   "PostedAt": "2026-11-05T11:04:57.503Z",
    "Terms": "Summer 2027",
    "DetailStatus": "eightfold",
    "Key": "paypal|machine learning engineer intern",
@@ -2056,7 +2055,7 @@
     "ATS Workday:paypal/jobs",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-05T10:54:52.259Z",
+   "PostedAt": "2026-11-05T11:04:57.503Z",
    "Terms": "Summer 2027",
    "DetailStatus": "eightfold",
    "Key": "paypal|software engineer intern",
@@ -2101,7 +2100,7 @@
     "ATS Workday:paypal/jobs",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-05T10:54:52.259Z",
+   "PostedAt": "2026-11-05T11:04:57.503Z",
    "Terms": "Summer 2027",
    "DetailStatus": "eightfold",
    "Key": "paypal|data scientist intern",
@@ -2222,7 +2221,7 @@
     "ATS Lever:palantir",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-06T10:52:47.206Z",
+   "PostedAt": "2026-11-06T11:02:49.313Z",
    "Terms": "N/A",
    "DetailStatus": "lever",
    "Key": "palantir|software engineer intern sovereign ai systems",
@@ -2263,7 +2262,7 @@
     "speedyapply SWE",
     "ATS Greenhouse:waymo"
    ],
-   "PostedAt": "2026-11-07T10:52:47.206Z",
+   "PostedAt": "2026-11-07T11:02:49.313Z",
    "Terms": "Summer 2027",
    "DetailStatus": "greenhouse",
    "Key": "waymo|software engineer intern",
@@ -2377,7 +2376,7 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-08T10:52:47.164Z",
+   "PostedAt": "2026-11-08T11:02:49.342Z",
    "Terms": "N/A",
    "DetailStatus": "jsonld",
    "Key": "docusign|agentic ai engineer intern",
@@ -2456,7 +2455,7 @@
     "speedyapply SWE",
     "ATS Greenhouse:samsara"
    ],
-   "PostedAt": "2026-11-07T10:52:47.206Z",
+   "PostedAt": "2026-11-07T11:02:49.313Z",
    "Terms": "N/A",
    "DetailStatus": "greenhouse",
    "Key": "samsara|software engineer intern",
@@ -2494,7 +2493,7 @@
     "Simplify",
     "ATS Workday:salesforce/External_Career_Site"
    ],
-   "PostedAt": "2026-11-20T10:54:52.258Z",
+   "PostedAt": "2026-11-20T11:04:57.502Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "salesforce|product management intern product management",
@@ -2509,6 +2508,43 @@
    ],
    "FirstSeen": "2026-11-07",
    "New": false
+  },
+  {
+   "Company": "TikTok",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "Data Operations Intern",
+   "Location": "LA",
+   "US": "unknown",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://lifeattiktok.com/search/7704912455690504453",
+   "CanonicalURL": "https://lifeattiktok.com/search/7704912455690504453",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-11-07T02:15:14.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: This operation was aborted",
+   "Key": "tiktok|data operations intern",
+   "Locations": [
+    "LA"
+   ],
+   "URLs": [
+    "https://lifeattiktok.com/search/7704912455690504453"
+   ],
+   "FirstSeen": "2026-11-30",
+   "New": true
   },
   {
    "Company": "Tesla",
@@ -2572,7 +2608,7 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-09T10:52:47.164Z",
+   "PostedAt": "2026-11-09T11:02:49.342Z",
    "Terms": "N/A",
    "DetailStatus": "workday",
    "Key": "samsung|epro business data analyst intern",
@@ -2732,7 +2768,7 @@
     "ATS Greenhouse:epicgames",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-11T10:52:47.164Z",
+   "PostedAt": "2026-11-11T11:02:49.342Z",
    "Terms": "N/A",
    "DetailStatus": "greenhouse",
    "Key": "epic games|ai programmer intern",
@@ -2888,7 +2924,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-11T10:52:47.206Z",
+   "PostedAt": "2026-11-11T11:02:49.313Z",
    "Terms": "N/A",
    "DetailStatus": "jsonld",
    "Key": "general dynamics|systems and software development intern",
@@ -2931,7 +2967,7 @@
     "speedyapply SWE",
     "ATS Lever:palantir"
    ],
-   "PostedAt": "2026-11-11T10:52:47.206Z",
+   "PostedAt": "2026-11-11T11:02:49.313Z",
    "Terms": "N/A",
    "DetailStatus": "lever",
    "Key": "palantir|software engineer intern connectivity platform product",
@@ -3057,7 +3093,7 @@
     "ATS Ashby:skydio",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-12T10:52:47.206Z",
+   "PostedAt": "2026-11-12T11:02:49.313Z",
    "Terms": "Summer 2027",
    "DetailStatus": "ashby",
    "Key": "skydio|middleware software engineer intern",
@@ -3475,7 +3511,7 @@
     "speedyapply AI",
     "ATS Greenhouse:andurilindustries"
    ],
-   "PostedAt": "2026-11-18T10:52:47.164Z",
+   "PostedAt": "2026-11-18T11:02:49.342Z",
    "Terms": "Summer 2027",
    "DetailStatus": "greenhouse",
    "Key": "anduril|machine learning engineer intern",
@@ -3671,7 +3707,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-20T10:52:47.164Z",
+   "PostedAt": "2026-11-20T11:02:49.342Z",
    "Terms": "N/A",
    "DetailStatus": "jsonld",
    "Key": "docusign|product data science intern",
@@ -3714,7 +3750,7 @@
     "ATS Greenhouse:lucidmotors",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-21T10:52:47.206Z",
+   "PostedAt": "2026-11-21T11:02:49.313Z",
    "Terms": "Summer 2027, Fall 2027",
    "DetailStatus": "greenhouse",
    "Key": "lucid motors|infotainment software intern",
@@ -3754,7 +3790,7 @@
     "ATS Greenhouse:lucidmotors",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-21T10:52:47.164Z",
+   "PostedAt": "2026-11-21T11:02:49.342Z",
    "Terms": "Summer 2027",
    "DetailStatus": "greenhouse",
    "Key": "lucid motors|ai data intern applied ai machine learning",
@@ -3830,7 +3866,7 @@
     "speedyapply AI",
     "ATS Greenhouse:lucidmotors"
    ],
-   "PostedAt": "2026-11-21T10:52:47.164Z",
+   "PostedAt": "2026-11-21T11:02:49.342Z",
    "Terms": "Summer 2027",
    "DetailStatus": "greenhouse",
    "Key": "lucid motors|ai ml intern vehicle infotainment summer",
@@ -4057,7 +4093,7 @@
     "ATS Ashby:benchling",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-24T10:52:47.206Z",
+   "PostedAt": "2026-11-24T11:02:49.313Z",
    "Terms": "Summer 2027",
    "DetailStatus": "ashby",
    "Key": "benchling|software engineer intern",
@@ -4257,7 +4293,7 @@
     "https://job-boards.greenhouse.io/ecjobb/jobs/8230749"
    ],
    "FirstSeen": "2026-11-30",
-   "New": true
+   "New": false
   },
   {
    "Company": "CarGurus",
@@ -4295,7 +4331,7 @@
     "https://job-boards.greenhouse.io/ecjobb/jobs/8231510"
    ],
    "FirstSeen": "2026-11-30",
-   "New": true
+   "New": false
   },
   {
    "Company": "CarGurus",
@@ -4333,7 +4369,7 @@
     "https://job-boards.greenhouse.io/ecjobb/jobs/8230677"
    ],
    "FirstSeen": "2026-11-30",
-   "New": true
+   "New": false
   },
   {
    "Company": "CarGurus",
@@ -4371,7 +4407,7 @@
     "https://job-boards.greenhouse.io/ecjobb/jobs/8230750"
    ],
    "FirstSeen": "2026-11-30",
-   "New": true
+   "New": false
   },
   {
    "Company": "CarGurus",
@@ -4409,7 +4445,7 @@
     "https://job-boards.greenhouse.io/ecjobb/jobs/8231504"
    ],
    "FirstSeen": "2026-11-30",
-   "New": true
+   "New": false
   },
   {
    "Company": "Samsung",
@@ -4437,7 +4473,7 @@
     "speedyapply AI",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-26T10:52:47.164Z",
+   "PostedAt": "2026-11-26T11:02:49.342Z",
    "Terms": "N/A",
    "DetailStatus": "greenhouse",
    "Key": "samsung|llm inference acceleration architecture intern moe attention ffn disaggregation",
@@ -4632,7 +4668,7 @@
     "Simplify",
     "ATS Workday:nvidia/NVIDIAExternalCareerSite"
    ],
-   "PostedAt": "2026-11-25T10:54:52.258Z",
+   "PostedAt": "2026-11-25T11:04:57.502Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "nvidia|finance ai engineer intern",
@@ -4671,7 +4707,7 @@
     "ATS Workday:nvidia/NVIDIAExternalCareerSite",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-25T10:54:52.258Z",
+   "PostedAt": "2026-11-25T11:04:57.502Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "nvidia|software engineer intern simulation technology",
@@ -4713,7 +4749,7 @@
     "ATS Workday:nvidia/NVIDIAExternalCareerSite",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-25T10:54:52.258Z",
+   "PostedAt": "2026-11-25T11:04:57.502Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "nvidia|developer technology intern",
@@ -4946,7 +4982,7 @@
     "ATS Workday:statestreet/Global",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-20T10:54:52.272Z",
+   "PostedAt": "2026-11-20T11:04:57.517Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "state street|quantitative analyst intern",
@@ -5065,7 +5101,7 @@
     "Simplify",
     "ATS Workday:statestreet/Global"
    ],
-   "PostedAt": "2026-11-17T10:54:52.271Z",
+   "PostedAt": "2026-11-17T11:04:57.517Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "state street|data scientist intern data scientist",
@@ -5140,7 +5176,7 @@
     "Simplify",
     "ATS Workday:statestreet/Global"
    ],
-   "PostedAt": "2026-11-20T10:54:52.272Z",
+   "PostedAt": "2026-11-20T11:04:57.517Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "state street|product internship data intelligence",
@@ -5292,7 +5328,7 @@
     "Simplify",
     "ATS Workday:nasdaq/Global_External_Site"
    ],
-   "PostedAt": "2026-11-24T10:54:52.272Z",
+   "PostedAt": "2026-11-24T11:04:57.518Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "nasdaq|data engineer intern",
@@ -5711,7 +5747,7 @@
     "Simplify",
     "ATS Workday:motorolasolutions/Careers"
    ],
-   "PostedAt": "2026-11-24T10:54:52.275Z",
+   "PostedAt": "2026-11-24T11:04:57.522Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "motorola solutions|software engineer intern",
@@ -5750,7 +5786,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-20T10:52:47.164Z",
+   "PostedAt": "2026-11-20T11:02:49.342Z",
    "Terms": "N/A",
    "DetailStatus": "workday",
    "Key": "hewlett packard enterprise|ai engineering technical intern",
@@ -6061,7 +6097,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-25T10:52:47.206Z",
+   "PostedAt": "2026-11-25T11:02:49.313Z",
    "Terms": "Summer",
    "DetailStatus": "eightfold",
    "Key": "lockheed martin|software engineer intern",
@@ -7490,26 +7526,26 @@
    "DateNote": "Summer 2027 dates not stated",
    "Weeks": "",
    "Evidence": "",
-   "Pay": "$43-57/hr",
-   "PayMin": 43,
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Minimum Qualifications - Currently pursuing a Bachelor’s or Master’s degree in Computer Science, Computer Engineering, Electrical Engineering, Data Science, Statistics, Mathematics, or a related techn",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
-   "URL": "https://lifeattiktok.com/search/7668396597746862341",
+   "URL": "https://go.vansh.nyc/18r",
    "CanonicalURL": "https://go.vansh.nyc/18r",
    "Sources": [
     "vanshb03"
    ],
    "PostedAt": "2026-11-01T09:37:35.000Z",
    "Terms": "Summer",
-   "DetailStatus": "html",
+   "DetailStatus": "error: This operation was aborted",
    "Key": "tiktok|machine learning engineer intern global e commerce search",
    "Locations": [
     "Seattle, WA"
    ],
    "URLs": [
-    "https://lifeattiktok.com/search/7668396597746862341"
+    "https://go.vansh.nyc/18r"
    ],
    "FirstSeen": "2026-11-03",
    "New": false
@@ -8506,7 +8542,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-07T10:52:47.164Z",
+   "PostedAt": "2026-11-07T11:02:49.342Z",
    "Terms": "Summer",
    "DetailStatus": "workday",
    "Key": "samsung|business intelligence data analytics intern",
@@ -9036,7 +9072,7 @@
     "https://job-boards.greenhouse.io/ecjobb/jobs/8230777"
    ],
    "FirstSeen": "2026-11-30",
-   "New": true
+   "New": false
   },
   {
    "Company": "PACCAR",
@@ -9810,7 +9846,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-19T10:52:47.206Z",
+   "PostedAt": "2026-11-19T11:02:49.313Z",
    "Terms": "Summer",
    "DetailStatus": "workday",
    "Key": "kla|software applications engineering intern",
@@ -9961,7 +9997,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-20T10:52:47.206Z",
+   "PostedAt": "2026-11-20T11:02:49.313Z",
    "Terms": "Summer",
    "DetailStatus": "workday",
    "Key": "cadence|software engineering intern circuit simulation infrastructure",
@@ -10000,7 +10036,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-20T10:52:47.206Z",
+   "PostedAt": "2026-11-20T11:02:49.313Z",
    "Terms": "Summer",
    "DetailStatus": "workday",
    "Key": "ptc|full stack engineering intern cloud data management cad",
@@ -10522,7 +10558,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-25T10:52:47.206Z",
+   "PostedAt": "2026-11-25T11:02:49.313Z",
    "Terms": "Summer",
    "DetailStatus": "workday",
    "Key": "hewlett packard enterprise|cloud security engagement intern",
@@ -10635,7 +10671,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-26T10:52:47.164Z",
+   "PostedAt": "2026-11-26T11:02:49.342Z",
    "Terms": "Summer",
    "DetailStatus": "html",
    "Key": "sambanova|ai performance engineer intern",
@@ -10712,7 +10748,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-26T10:52:47.164Z",
+   "PostedAt": "2026-11-26T11:02:49.342Z",
    "Terms": "Summer",
    "DetailStatus": "html",
    "Key": "sambanova|ml infrastructure engineer intern",
@@ -10789,7 +10825,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-26T10:52:47.164Z",
+   "PostedAt": "2026-11-26T11:02:49.342Z",
    "Terms": "Summer",
    "DetailStatus": "html",
    "Key": "sambanova|machine learning engineer intern",
@@ -11035,43 +11071,6 @@
    "New": false
   },
   {
-   "Company": "Barclays",
-   "Category": "Investment Banks",
-   "Tier": 4,
-   "Track": "Finance",
-   "Title": "Markets Quantitative Analyst Intern",
-   "Location": "New York, NY",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated; 10-week program",
-   "Weeks": "10 wks",
-   "Evidence": "",
-   "Pay": "$53/hr",
-   "PayMin": 53,
-   "Python": "yes",
-   "Undergrad": "",
-   "DegreeEvidence": "",
-   "EducationNote": "We invite top-performing, eligible summer analysts to join us as full-time Sales and Trading analysts after graduation.",
-   "URL": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049",
-   "CanonicalURL": "https://go.vansh.nyc/1LV",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-23T00:00:00.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "workday",
-   "Key": "barclays|markets quantitative analyst intern",
-   "Locations": [
-    "New York, NY"
-   ],
-   "URLs": [
-    "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049"
-   ],
-   "FirstSeen": "2026-11-28",
-   "New": false
-  },
-  {
    "Company": "NVIDIA",
    "Category": "Big Tech",
    "Tier": 0,
@@ -11095,7 +11094,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-25T10:52:47.206Z",
+   "PostedAt": "2026-11-25T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "nvidia|developer technology intern ai summer",
@@ -11132,7 +11131,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-25T10:52:47.206Z",
+   "PostedAt": "2026-11-25T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "nvidia|software engineering intern simulation technology summer",
@@ -11169,7 +11168,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-21T10:52:47.206Z",
+   "PostedAt": "2026-11-21T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "jsonld",
    "Key": "rivian|software engineering intern ai platform autonomy summer",
@@ -11207,7 +11206,7 @@
     "speedyapply SWE",
     "ATS Workday:nvidia/NVIDIAExternalCareerSite"
    ],
-   "PostedAt": "2026-11-25T10:54:52.257Z",
+   "PostedAt": "2026-11-25T11:04:57.500Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "nvidia|nvidia internships systems software engineering",
@@ -11246,7 +11245,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-08-20T10:52:47.206Z",
+   "PostedAt": "2026-08-20T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "nvidia|nvidia internships software engineering",
@@ -11283,7 +11282,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-26T10:52:47.206Z",
+   "PostedAt": "2026-11-26T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "asml|internship software engineer",
@@ -11320,7 +11319,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-26T10:52:47.206Z",
+   "PostedAt": "2026-11-26T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "asml|internship timing and energy software",
@@ -11357,7 +11356,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-26T10:52:47.206Z",
+   "PostedAt": "2026-11-26T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "sambanova|cloud platform engineer intern san jose",
@@ -11394,7 +11393,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-25T10:52:47.206Z",
+   "PostedAt": "2026-11-25T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "motorola solutions|software engineering intern internship program",
@@ -11431,7 +11430,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-25T10:52:47.206Z",
+   "PostedAt": "2026-11-25T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "rtx|software engineering intern summer",
@@ -11468,7 +11467,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-24T10:52:47.206Z",
+   "PostedAt": "2026-11-24T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "kla|software engineering intern",
@@ -11506,7 +11505,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-24T10:52:47.206Z",
+   "PostedAt": "2026-11-24T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "motorola solutions|mission critical networks software engineer summer internship",
@@ -11543,7 +11542,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-24T10:52:47.206Z",
+   "PostedAt": "2026-11-24T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "northrop grumman|software engineering intern boulder co",
@@ -11580,7 +11579,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-24T10:52:47.206Z",
+   "PostedAt": "2026-11-24T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "northrop grumman|software engineer intern linthicum maryland",
@@ -11617,7 +11616,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-24T10:52:47.206Z",
+   "PostedAt": "2026-11-24T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "rockwell automation|intern software engineer",
@@ -11655,7 +11654,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-24T10:52:47.206Z",
+   "PostedAt": "2026-11-24T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "t mobile|summer database platform engineering site reliability engineering sre internship",
@@ -11693,7 +11692,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-24T10:52:47.206Z",
+   "PostedAt": "2026-11-24T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "t mobile|summer software engineering internship",
@@ -11730,7 +11729,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-21T10:52:47.206Z",
+   "PostedAt": "2026-11-21T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "smartrecruiters",
    "Key": "lawrence livermore national laboratory|computing undergraduate student intern devops internship program summer",
@@ -11768,7 +11767,7 @@
     "speedyapply SWE",
     "ATS Greenhouse:lucidmotors"
    ],
-   "PostedAt": "2026-11-21T10:52:47.206Z",
+   "PostedAt": "2026-11-21T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "greenhouse",
    "Key": "lucid motors|intern software engineer sdet summer",
@@ -11806,7 +11805,7 @@
     "speedyapply SWE",
     "ATS Greenhouse:lucidmotors"
    ],
-   "PostedAt": "2026-11-21T10:52:47.206Z",
+   "PostedAt": "2026-11-21T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "greenhouse",
    "Key": "lucid motors|intern software qa engineer infotainment summer",
@@ -11843,7 +11842,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-21T10:52:47.206Z",
+   "PostedAt": "2026-11-21T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "rockwell automation|intern content ide software development lcs",
@@ -11880,7 +11879,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-19T10:52:47.206Z",
+   "PostedAt": "2026-11-19T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "copart|software engineering intern",
@@ -11919,7 +11918,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-19T10:52:47.206Z",
+   "PostedAt": "2026-11-19T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "greenhouse",
    "Key": "galaxy|site reliability engineer intern afton texas",
@@ -11956,7 +11955,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-18T10:52:47.206Z",
+   "PostedAt": "2026-11-18T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "eightfold",
    "Key": "lockheed martin|software engineering intern",
@@ -11993,7 +11992,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-17T10:52:47.206Z",
+   "PostedAt": "2026-11-17T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "asml|internship generative ai developer",
@@ -12030,7 +12029,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-16T10:52:47.206Z",
+   "PostedAt": "2026-11-16T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "rtx|summer intern software engineering onsite",
@@ -12067,7 +12066,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-13T10:52:47.206Z",
+   "PostedAt": "2026-11-13T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "jsonld",
    "Key": "general dynamics|software asset management intern administrative",
@@ -12104,7 +12103,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-13T10:52:47.206Z",
+   "PostedAt": "2026-11-13T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "jsonld",
    "Key": "general dynamics|software systems engineering intern summer",
@@ -12141,7 +12140,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-13T10:52:47.206Z",
+   "PostedAt": "2026-11-13T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "ptc|onshape site reliability engineering intern summer",
@@ -12178,7 +12177,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-13T10:52:47.206Z",
+   "PostedAt": "2026-11-13T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "smartrecruiters",
    "Key": "servicenow|assoc ai engineering cloud security automation intern",
@@ -12215,7 +12214,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-12T10:52:47.206Z",
+   "PostedAt": "2026-11-12T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "smartrecruiters",
    "Key": "western digital|summer intern software engineering",
@@ -12252,7 +12251,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-06T10:52:47.206Z",
+   "PostedAt": "2026-11-06T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "paypal|software engineer intern summer",
@@ -12289,7 +12288,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-04T10:52:47.206Z",
+   "PostedAt": "2026-11-04T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "trimble|software engineering intern",
@@ -12326,7 +12325,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-03T10:52:47.206Z",
+   "PostedAt": "2026-11-03T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "caci|software development intern summer",
@@ -12363,7 +12362,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-03T10:52:47.206Z",
+   "PostedAt": "2026-11-03T11:02:49.313Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "micron|intern front end materials category supplier manager csm",
@@ -12400,7 +12399,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-20T10:52:47.164Z",
+   "PostedAt": "2026-11-20T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "nvidia|finance ai engineering intern summer",
@@ -12437,7 +12436,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-07T10:52:47.164Z",
+   "PostedAt": "2026-11-07T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "jsonld",
    "Key": "rivian|uiuc research park intern ml ai motor controls algorithm",
@@ -12475,7 +12474,7 @@
     "speedyapply AI",
     "ATS Workday:adobe/external_experienced"
    ],
-   "PostedAt": "2026-11-23T10:54:52.258Z",
+   "PostedAt": "2026-11-23T11:04:57.502Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "adobe|intern applied and research scientist engineer",
@@ -12520,7 +12519,7 @@
     "speedyapply AI",
     "ATS Workday:nvidia/NVIDIAExternalCareerSite"
    ],
-   "PostedAt": "2026-11-25T10:54:52.257Z",
+   "PostedAt": "2026-11-25T11:04:57.500Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "nvidia|nvidia internships deep learning computer architecture",
@@ -12560,7 +12559,7 @@
     "speedyapply AI",
     "ATS Workday:nvidia/NVIDIAExternalCareerSite"
    ],
-   "PostedAt": "2026-11-25T10:54:52.258Z",
+   "PostedAt": "2026-11-25T11:04:57.500Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "nvidia|nvidia internships deep learning",
@@ -12599,7 +12598,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-26T10:52:47.164Z",
+   "PostedAt": "2026-11-26T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "northrop grumman|configuration management data analyst intern falls church va",
@@ -12636,7 +12635,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-25T10:52:47.164Z",
+   "PostedAt": "2026-11-25T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "sanofi|summer intern nces statistician expert in ai cambridge ma",
@@ -12673,7 +12672,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-24T10:52:47.164Z",
+   "PostedAt": "2026-11-24T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "asml|internship data ai controls",
@@ -12710,7 +12709,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-24T10:52:47.164Z",
+   "PostedAt": "2026-11-24T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "micron|intern advanced modeling and ai solutions",
@@ -12747,7 +12746,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-21T10:52:47.164Z",
+   "PostedAt": "2026-11-21T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "asml|internship contract management and ai",
@@ -12784,7 +12783,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-21T10:52:47.164Z",
+   "PostedAt": "2026-11-21T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "rockwell automation|intern ism cyber security and ai",
@@ -12823,7 +12822,7 @@
     "speedyapply AI",
     "ATS Workday:statestreet/Global"
    ],
-   "PostedAt": "2026-11-21T10:52:47.164Z",
+   "PostedAt": "2026-11-21T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "state street|state street model risk management quantitative analyst summer internship",
@@ -12862,7 +12861,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-21T10:52:47.164Z",
+   "PostedAt": "2026-11-21T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "state street|state street s model risk management quantitative analyst summer internship",
@@ -12899,7 +12898,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-20T10:52:47.164Z",
+   "PostedAt": "2026-11-20T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "bristol myers squibb|data quantitative sciences intern summer",
@@ -12936,7 +12935,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-20T10:52:47.164Z",
+   "PostedAt": "2026-11-20T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "greenhouse",
    "Key": "samsung|intern architecture research engineer agentic ai workload characterization",
@@ -12973,7 +12972,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-20T10:52:47.164Z",
+   "PostedAt": "2026-11-20T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "greenhouse",
    "Key": "samsung|intern llm inference acceleration architecture distributed memory centric accelerators",
@@ -13010,7 +13009,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-17T10:52:47.164Z",
+   "PostedAt": "2026-11-17T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "astrazeneca|finance ai data analytics intern undergraduate lift program",
@@ -13047,7 +13046,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-17T10:52:47.164Z",
+   "PostedAt": "2026-11-17T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "micron|intern data science smai",
@@ -13084,7 +13083,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-15T10:52:47.164Z",
+   "PostedAt": "2026-11-15T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "smartrecruiters",
    "Key": "servicenow|ai identity intern",
@@ -13121,7 +13120,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-14T10:52:47.164Z",
+   "PostedAt": "2026-11-14T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "micron|intern ai engineer platform",
@@ -13158,7 +13157,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-14T10:52:47.164Z",
+   "PostedAt": "2026-11-14T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "smartrecruiters",
    "Key": "servicenow|ai security engineer intern",
@@ -13195,7 +13194,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-14T10:52:47.164Z",
+   "PostedAt": "2026-11-14T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "walmart|summer corporate intern last mile delivery data science intern",
@@ -13232,7 +13231,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-13T10:52:47.164Z",
+   "PostedAt": "2026-11-13T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "astrazeneca|summer innovation and ai transformation intern",
@@ -13269,7 +13268,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-11T10:52:47.164Z",
+   "PostedAt": "2026-11-11T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "walmart|summer corporate intern data science data analytics last mile delivery",
@@ -13306,7 +13305,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-07T10:52:47.164Z",
+   "PostedAt": "2026-11-07T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "samsung|samsung care ai data analytic intern",
@@ -13343,7 +13342,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-06T10:52:47.164Z",
+   "PostedAt": "2026-11-06T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "paypal|machine learning engineer intern summer",
@@ -13380,7 +13379,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-06T10:52:47.164Z",
+   "PostedAt": "2026-11-06T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "paypal|data scientist intern summer",
@@ -13417,7 +13416,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-06T10:52:47.164Z",
+   "PostedAt": "2026-11-06T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "walmart|usa summer corporate intern last mile delivery data science intern",
@@ -13454,7 +13453,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-05T10:52:47.164Z",
+   "PostedAt": "2026-11-05T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "abb|ai engineering business systems intern summer",
@@ -13491,7 +13490,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-05T10:52:47.164Z",
+   "PostedAt": "2026-11-05T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "abb|ai engineering erp intern summer",
@@ -13528,7 +13527,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-04T10:52:47.164Z",
+   "PostedAt": "2026-11-04T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "jsonld",
    "Key": "general dynamics|ai engineering intern summer",
@@ -13565,7 +13564,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-03T10:52:47.164Z",
+   "PostedAt": "2026-11-03T11:02:49.342Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "booz allen hamilton|university summer games data scientist intern royal oak mi",
@@ -13640,7 +13639,7 @@
    "Sources": [
     "ATS Workday:intel/External"
    ],
-   "PostedAt": "2026-11-20T10:54:52.259Z",
+   "PostedAt": "2026-11-20T11:04:57.502Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "intel|signal integrity engineering intern",
@@ -13677,7 +13676,7 @@
    "Sources": [
     "ATS Workday:paypal/jobs"
    ],
-   "PostedAt": "2026-11-05T10:54:52.259Z",
+   "PostedAt": "2026-11-05T11:04:57.503Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "paypal|cybersecurity intern summer",
@@ -13714,7 +13713,7 @@
    "Sources": [
     "ATS Workday:bloomberg/Bloombergindustrygroup_External_Career_Site"
    ],
-   "PostedAt": "2026-11-13T10:54:52.259Z",
+   "PostedAt": "2026-11-13T11:04:57.511Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "bloomberg|engineering intern",
@@ -14084,7 +14083,7 @@
    "Sources": [
     "ATS Workday:arrowstreetcapital/Campus_Careers"
    ],
-   "PostedAt": "2026-11-11T10:54:52.270Z",
+   "PostedAt": "2026-11-11T11:04:57.515Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "arrowstreet capital|quantitative developer intern summer",
@@ -14121,7 +14120,7 @@
    "Sources": [
     "ATS Workday:raymondjames/RaymondJamesEarlyCareers"
    ],
-   "PostedAt": "2026-11-19T10:54:52.271Z",
+   "PostedAt": "2026-11-19T11:04:57.516Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "raymond james|investment banking summer analyst private capital advisory new york ny",
@@ -14158,7 +14157,7 @@
    "Sources": [
     "ATS Workday:statestreet/Global"
    ],
-   "PostedAt": "2026-11-17T10:54:52.271Z",
+   "PostedAt": "2026-11-17T11:04:57.517Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "state street|state street global credit finance client strategy summer internship",
@@ -14195,7 +14194,7 @@
    "Sources": [
     "ATS Workday:statestreet/Global"
    ],
-   "PostedAt": "2026-11-17T10:54:52.271Z",
+   "PostedAt": "2026-11-17T11:04:57.517Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "state street|state street investment management client portfolio management summer internship",
@@ -14232,7 +14231,7 @@
    "Sources": [
     "ATS Workday:statestreet/Global"
    ],
-   "PostedAt": "2026-11-20T10:54:52.272Z",
+   "PostedAt": "2026-11-20T11:04:57.517Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "state street|state street investment management business architecture summer internship",
@@ -14269,7 +14268,7 @@
    "Sources": [
     "ATS Workday:statestreet/Global"
    ],
-   "PostedAt": "2026-11-20T10:54:52.272Z",
+   "PostedAt": "2026-11-20T11:04:57.517Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "state street|state street product management team business analyst summer internship",
@@ -14306,7 +14305,7 @@
    "Sources": [
     "ATS Workday:rb/FRS"
    ],
-   "PostedAt": "2026-11-20T10:54:52.272Z",
+   "PostedAt": "2026-11-20T11:04:57.518Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "federal reserve|summer internship program credit risk management intern",
@@ -14343,7 +14342,7 @@
    "Sources": [
     "ATS Workday:spgi/SPGI_Careers"
    ],
-   "PostedAt": "2026-11-19T10:54:52.272Z",
+   "PostedAt": "2026-11-19T11:04:57.518Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "s and p|summer intern fixed income pricing",
@@ -14676,7 +14675,7 @@
    "Sources": [
     "ATS Workday:motorolasolutions/Careers"
    ],
-   "PostedAt": "2026-11-11T10:54:52.275Z",
+   "PostedAt": "2026-11-11T11:04:57.522Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "motorola solutions|program manager intern summer",
@@ -14713,7 +14712,7 @@
    "Sources": [
     "ATS Workday:motorolasolutions/Careers"
    ],
-   "PostedAt": "2026-11-06T10:54:52.275Z",
+   "PostedAt": "2026-11-06T11:04:57.522Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "motorola solutions|software presales enablement intern summer internship",
@@ -14750,7 +14749,7 @@
    "Sources": [
     "ATS Workday:motorolasolutions/Careers"
    ],
-   "PostedAt": "2026-11-16T10:54:52.275Z",
+   "PostedAt": "2026-11-16T11:04:57.522Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "motorola solutions|coee presales system engineer internship",

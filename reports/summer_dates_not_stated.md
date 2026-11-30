@@ -141,10 +141,10 @@ Scan: 2026-11-30 · 386 roles · ask the recruiter whether a start around late J
 | **Cadence** | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA | term dates not stated | $32-59/hr |  |  | 2026-11-19 | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) |
 | **Cadence** | Software Engineering Intern | Boston, MA | Summer 2027 dates not stated |  | ✓ | ✓ | 2026-11-20 | [Apply](https://cadence.wd1.myworkdayjobs.com/University_Talent_Intern/job/BOSTON-02/Software-Engineering-Intern_R57179) |
 | **Cadence** | Software Engineering Intern, Circuit Simulation Infrastructure | San Jose, CA | Summer 2027 dates not stated | $32-59/hr |  |  | 2026-11-20 | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) |
-| **CarGurus** | Data Governance Engineer Intern 🆕 | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230749) |
-| **CarGurus** | Data Platform Engineer Intern 🆕 | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230750) |
-| **CarGurus** | Software Development Engineer Intern 🆕 | Boston, MA | Summer 2027 dates not stated; 11-week program | $35/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) |
-| **CarGurus** | Software Development Engineer Intern, Full Stack 🆕 | Boston, MA | Summer 2027 dates not stated; 11-week program | $35/hr | ✗ java | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) |
+| **CarGurus** | Data Governance Engineer Intern | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230749) |
+| **CarGurus** | Data Platform Engineer Intern | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230750) |
+| **CarGurus** | Software Development Engineer Intern | Boston, MA | Summer 2027 dates not stated; 11-week program | $35/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) |
+| **CarGurus** | Software Development Engineer Intern, Full Stack | Boston, MA | Summer 2027 dates not stated; 11-week program | $35/hr | ✗ java | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) |
 | **Copart** | Software Engineer Intern | Dallas, TX | term dates not stated |  | ✓ | ✓ | 2026-11-18 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR111861) |
 | **Copart** | Software Engineering Intern | Dallas, TX | term dates not stated |  | ✗ java | ✓ | 2026-11-19 | [Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1) |
 | **Dell** | Software Engineering Undergraduate Intern, CSG | United States | Summer 2027 dates not stated |  |  | ✓ | 2026-11-03 | [Apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/298217) |
@@ -253,7 +253,7 @@ Scan: 2026-11-30 · 386 roles · ask the recruiter whether a start around late J
 | **DocuSign** | Product Manager Intern | SF | term dates not stated; 13+ weeks, so a late-July start would run into October |  |  | ✓ | 2026-11-06 | [Apply](https://careers.docusign.com/jobs/30625?icims=1&lang=en-us) |
 | **Motorola Solutions** | Program Manager Intern - Summer 2027 | Plantation, FL | Summer 2027 dates not stated |  |  | ✓ | 2026-11-11 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Program-Manager-Intern---Summer-2027_R69762) |
 
-## 📊 Data / Analytics / ML (123)
+## 📊 Data / Analytics / ML (124)
 
 | Company | Role | Location | Dates / note | Pay | Py | UG | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -286,6 +286,7 @@ Scan: 2026-11-30 · 386 roles · ask the recruiter whether a start around late J
 | **TikTok** | Data Engineer Intern - Monetization Data | San Jose, CA | Summer 2027 dates not stated; 12+ weeks, so a late-July start would run into October | $45-60/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7671232204182276405) |
 | **TikTok** | Data Engineer Intern, Data Platform TikTok BP | San Jose, CA | Summer 2027 dates not stated; 12+ weeks, so a late-July start would run into October | $45-60/hr |  | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7681783406632782085) |
 | **TikTok** | Data Engineering Project Intern, Ads Targeting | San Jose, CA | Summer 2027 dates not stated | $45-60/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7668533140146817333) |
+| **TikTok** | Data Operations Intern 🆕 | LA | Summer 2027 dates not stated |  |  | ? | 2026-11-07 | [Apply](https://lifeattiktok.com/search/7704912455690504453) |
 | **TikTok** | Data Science Intern, TikTok Integrity and Safety | San Jose, CA | Summer 2027 dates not stated; 12+ weeks, so a late-July start would run into October | $35/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7669682935444900149) |
 | **TikTok** | Data Science Project Intern, Advertisement | San Jose, CA | Summer 2027 dates not stated | $35/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7675080308216154373) |
 | **TikTok** | Data Scientist Intern - VOD Data | San Jose, CA | Summer 2027 dates not stated | $45/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7670287013157095733) |
@@ -299,13 +300,13 @@ Scan: 2026-11-30 · 386 roles · ask the recruiter whether a start around late J
 | **TikTok** | Machine Learning Engineer Intern, AML-Engine-Orchestration | San Jose, CA; Seattle, WA | Summer 2027 dates not stated | $45/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://joinbytedance.com/search/7671291260529821957) |
 | **TikTok** | Machine Learning Engineer Intern, Commerce Ads | San Jose, CA | Summer 2027 dates not stated; 12+ weeks, so a late-July start would run into October | $45/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7669711968043092229) |
 | **TikTok** | Machine Learning Engineer Intern, Data-Global E-Commerce-Search | San Jose, CA | Summer 2027 dates not stated | $45/hr | ✓ | ✓ | 2026-11-13 | [Apply](https://lifeattiktok.com/search/7698822572474583301) |
-| **TikTok** | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA | Summer 2027 dates not stated | $43-57/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7668396597746862341) |
+| **TikTok** | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA | Summer 2027 dates not stated |  |  | ? | 2026-11-01 | [Apply](https://go.vansh.nyc/18r) |
 | **TikTok** | Machine Learning Engineer Intern, Recommendation | San Jose, CA | Summer 2027 dates not stated | $45-60/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7667346576033777925) |
 | **TikTok** | Machine Learning Engineer Intern, Recommendation Global E-Commerce | Seattle, WA | Summer 2027 dates not stated | $43/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7668383643375257909) |
 | **TikTok** | Machine Learning Engineer Project Intern, Security-Data | San Jose, CA | Summer 2027 dates not stated; 13+ weeks, so a late-July start would run into October | $45/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://joinbytedance.com/search/7641703558211586309) |
 | **TikTok** | ML Infra Engineer Intern, Ads Infra | San Jose, CA | Summer 2027 dates not stated | $45-60/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7668881813744191749) |
 | **TikTok** | Research Engineer Intern, Agentic Systems & AI Infrastructure - TikTok-Generalized Arch | Seattle, WA | Summer 2027 dates not stated | $43/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7667934792727906565) |
-| **TikTok** | Research Scientist Intern - Monetization Technology - Business Integrity | San Jose, CA | Summer 2027 dates not stated | $45/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://lifeattiktok.com/search/7668202600147552517) |
+| **TikTok** | Research Scientist Intern - Monetization Technology - Business Integrity | San Jose, CA | Summer 2027 dates not stated | $45/hr | ✓ | ✓ | 2026-08-03 | [Apply](https://lifeattiktok.com/search/7668202600147552517) |
 | **TikTok** | Student Researcher Intern, Seed Model - AI Foundation Model Infrastructure | San Jose, CA; Seattle, WA | Summer 2027 dates not stated | $55/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://joinbytedance.com/search/7673274910202988805) |
 | **TikTok** | Student Researcher Intern, Seed Model - LLM | San Jose, CA | Summer 2027 dates not stated | $55/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://joinbytedance.com/search/7623541709721307445) |
 | **TikTok** | Student Researcher Intern, Seed Model - Speech | San Jose, CA | Summer 2027 dates not stated | $55/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://joinbytedance.com/search/7623551375612627253) |
@@ -332,8 +333,8 @@ Scan: 2026-11-30 · 386 roles · ask the recruiter whether a start around late J
 | **ASML** | Data & AI Intern - Controls | San Diego, CA | term dates not stated |  | ✓ | ✓ | 2026-11-23 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861) |
 | **ASML** | Internship - Contract Management and AI | San Diego, CA | term dates not stated | $17-53/hr | ✓ | ✓ | 2026-11-21 | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Contract-Management-and-AI_J-00357971) |
 | **ASML** | Internship-Data & AI - Controls | San Diego, CA | term dates not stated |  | ✓ | ✓ | 2026-11-24 | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861) |
-| **CarGurus** | Data Analytics Engineer Intern 🆕 | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8231510) |
-| **CarGurus** | Product Data Analyst Intern 🆕 | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ |  | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230677) |
+| **CarGurus** | Data Analytics Engineer Intern | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8231510) |
+| **CarGurus** | Product Data Analyst Intern | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ |  | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230677) |
 | **DocuSign** | Agentic AI Engineer Intern | SF; San Francisco, CA | term dates not stated; 13+ weeks, so a late-July start would run into October | $34-44/hr | ✓ | ✓ | 2026-11-08 | [Apply](https://careers.docusign.com/jobs/30587?icims=1&lang=en-us) |
 | **DocuSign** | Product Data Science Intern | SF; San Francisco, CA | term dates not stated; 13+ weeks, so a late-July start would run into October | $38-44/hr | ✓ | ✓ | 2026-11-20 | [Apply](https://careers.docusign.com/jobs/31092?icims=1&lang=en-us) |
 | **Garmin** | Data Scientist Intern | Louisville, CO; Olathe, KS | term dates not stated |  | ✓ |  | 2026-11-23 | [Apply](https://careers.garmin.com/jobs/19925?icims=1) |
@@ -381,12 +382,11 @@ Scan: 2026-11-30 · 386 roles · ask the recruiter whether a start around late J
 | **Walmart** | Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern | USA | Summer 2027 dates not stated | $21-40/hr | ✓ | ✓ | 2026-11-14 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435) |
 | **Walmart** | USA Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern | USA | Summer 2027 dates not stated | $21-40/hr |  |  | 2026-11-06 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-J-Street-Offices-Suite-2-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Last-Mile-Delivery-Data-Science-Intern_R-2686828) |
 
-## 📈 Finance / Investment / Quant (22)
+## 📈 Finance / Investment / Quant (21)
 
 | Company | Role | Location | Dates / note | Pay | Py | UG | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
 | **Tower Research Capital** | Finance Intern | New York | term dates not stated |  |  | ✓ | 2026-11-10 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8372658) |
-| **Barclays** | Markets Quantitative Analyst Intern | New York, NY | Summer 2027 dates not stated; 10-week program | $53/hr | ✓ |  | 2026-11-23 | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049) |
 | **Citi** | Markets Analyst Intern - Quantitative Analysis | NYC; New York, NY | Summer 2027 dates not stated | $53/hr | ✓ | ✓ | 2026-11-28 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747) |
 | **Goldman Sachs** | Summer Analyst Intern - Multiple Teams | Albany, NY | Summer 2027 dates not stated; 9-week program |  |  | ✓ | 2026-11-18 | [Apply](https://higher.gs.com/roles/189373?type=students) |
 | **Raymond James** | 2027 Investment Banking Summer Analyst Private Capital Advisory New York, NY | New York, New York - United States | Summer 2027 dates not stated | $30/hr |  | ✓ | 2026-11-19 | [Apply](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/New-York-New-York---United-States/XMLNAME-2027-Investment-Banking-Summer-Analyst-Private-Capital-Advisory-New-York--NY_R-0012143) |

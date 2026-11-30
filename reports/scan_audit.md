@@ -1,39 +1,39 @@
 # Scan audit
 
-Scan: 2026-11-30T10:52:47.068Z · 185s
+Scan: 2026-11-30T11:02:49.221Z · 201s
 
 ## Sources
 
 | Source | Status | Rows |
 |---|---|---|
-| speedyapply_ai | ok | 854 |
 | speedyapply_swe | ok | 832 |
+| speedyapply_ai | ok | 854 |
 | vanshb03 | ok | 2468 |
 | simplify | ok | 5265 |
-| Official ATS boards | 417 firms live | 630 |
+| Official ATS boards | 417 firms live | 629 |
 
 PTS seed sharing: loaded 233 firms
 
 ## Funnel
 
 - aggregatorRows: 9419
-- boardRows: 630
-- prefiltered: 3105
+- boardRows: 629
+- prefiltered: 3104
 - postedRecently: 1238
 - uniqueUrls: 1121
 - enriched: 1121
 - closed: 7
-- kept: 604
+- kept: 603
 - roles: 387
-- dateExcluded: 177
+- dateExcluded: 178
 
 ## Detail fetch results
 
-- html: 241
+- html: 234
+- error: 18
 - workday: 448
 - jsonld: 121
 - greenhouse: 119
-- error: 11
 - eightfold: 62
 - oracle: 14
 - lever: 35
@@ -45,7 +45,7 @@ PTS seed sharing: loaded 233 firms
 ## Rejections by reason
 
 - not on known-firm list: 2364
-- posted more than 30 days ago: 1867
+- posted more than 30 days ago: 1866
 - hardware: 821
 - outside SWE/PM/data/finance: 801
 - outside US: 680
@@ -55,7 +55,7 @@ PTS seed sharing: loaded 233 firms
 - term: spring term: 249
 - term: winter term: 222
 - dates: posted dates conflict: 133
-- pay below $30/hr: 130
+- pay below $30/hr: 129
 - not an internship: 122
 - no matching track: 99
 - requires PhD (description): 98
@@ -68,7 +68,7 @@ PTS seed sharing: loaded 233 firms
 - dates: fall-only term (usually runs past Oct 1): 22
 - dates: co-op with no dates (usually 4-6 months): 11
 - new grad / full-time: 10
-- research role, undergrad eligibility not stated: 7
+- research role, undergrad eligibility not stated: 8
 - dates: 26-week assignment: 7
 - requires MBA (description): 7
 - closed (verified): 7
@@ -80,6 +80,7 @@ PTS seed sharing: loaded 233 firms
 - term: 35-week assignment: 2
 - term: 26-week assignment: 2
 - term: posted dates Jun - Aug: 1
+- dates: posting URL names a 2028 program: 1
 - dates: 35-week assignment: 1
 
 ## Firms not on the known-firm list that had otherwise-matching roles
@@ -209,7 +210,7 @@ Add any you recognise to `inputs/known_firms.json`.
 | Tevora | 5 | [Cybersecurity Intern, Federal](https://go.vansh.nyc/12b) |
 | Cambridge Investment Research | 5 | [Software Engineering Intern](https://go.vansh.nyc/1ch) |
 
-## Dropped for pay below $30/hr (130)
+## Dropped for pay below $30/hr (129)
 
 The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json to keep these.
 
@@ -224,7 +225,6 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 | General Dynamics | [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75775/job?mobile=true&needsRedirect=false) | $21.50 | 22 |
 | Johns Hopkins Applied Physics Laboratory | [Maritime Software Development Intern - Maritime Software Development - Ocean Systems and Engineering](https://careers.jhuapl.edu/jobs/60820?icims=1&lang=en-us) | $22.60 Hour | 23 |
 | S&P Global | [Managed Data Services Intern - Ilevel - GP Mds](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--iLevel---GP-MDS_332651-1) | $20 to $25 per hour | 20 |
-| TikTok | [Data Operations Intern](https://lifeattiktok.com/search/7704912455690504453) | $23.75- $23.75 | 24 |
 | Federal Reserve | [Data Science Intern](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Minneapolis-MN/Summer-2027-Graduate-Internship---Data-Science_R-0000034056-1) | $27.00/hour | 27 |
 | Johns Hopkins Applied Physics Laboratory | [Artificial Intelligence Intern - Information Fusion](https://careers.jhuapl.edu/jobs/60673?icims=1&lang=en-us) | $22.60 Hour | 23 |
 | Voya | [Summer Student Intern - Mortgage Derivatives](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Mortgage-Derivatives_JR0033396) | $23.00-$27.00/hr | 23 |
@@ -352,7 +352,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Microsoft** (Big Tech): eightfold:apply.careers.microsoft.com/microsoft.com [local] 20
 - **Netflix** (Big Tech): eightfold:explore.jobs.netflix.net/netflix.com [pts] 6
 - **NVIDIA** (Big Tech): workday:nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite [pts] 1014
-- **Salesforce** (Big Tech): workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site [pts] 778
+- **Salesforce** (Big Tech): workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site [pts] 779
 - **Adobe** (Big Tech): workday:adobe.wd5.myworkdayjobs.com/external_experienced [pts] 125
 - **Intel** (Big Tech): workday:intel.wd1.myworkdayjobs.com/External [pts] 556
 - **Lyft** (Big Tech): greenhouse:lyft [pts] 143
@@ -369,7 +369,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **DoorDash** (Big Tech): greenhouse:doordashusa [pts] 400
 - **Instacart** (Big Tech): greenhouse:instacart [pts] 97
 - **Roblox** (Big Tech): greenhouse:roblox [pts] 256
-- **Snowflake** (Big Tech): ashby:snowflake [pts] 381
+- **Snowflake** (Big Tech): ashby:snowflake [pts] 382
 - **Databricks** (Big Tech): greenhouse:databricks [pts] 892
 - **Palantir** (Big Tech): lever:palantir [pts] 301
 - **Bloomberg** (Big Tech): workday:bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site [pts] 29
@@ -482,9 +482,9 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Morgan Stanley** (Investment Banks): eightfold:morganstanley.eightfold.ai/morganstanley.com [local] 20
 - **JPMorgan Chase** (Investment Banks): oracle:jpmc.fa.oraclecloud.com/CX_1001 [pts] 1000
 - **Bank of America** (Investment Banks): workday:ghr.wd1.myworkdayjobs.com/Lateral-US [pts] 894
-- **Wells Fargo** (Investment Banks): workday:wf.wd1.myworkdayjobs.com/wellsfargojobs [pts] 427
+- **Wells Fargo** (Investment Banks): workday:wf.wd1.myworkdayjobs.com/wellsfargojobs [pts] 428
 - **Barclays** (Investment Banks): workday:barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays [pts] 483
-- **Deutsche Bank** (Investment Banks): workday:db.wd3.myworkdayjobs.com/DBWebsite [pts] 609
+- **Deutsche Bank** (Investment Banks): workday:db.wd3.myworkdayjobs.com/DBWebsite [pts] 613
 - **BMO** (Investment Banks): workday:bmo.wd3.myworkdayjobs.com/External [pts] 452
 - **William Blair** (Investment Banks): greenhouse:williamblair [guessed] 48
 - **Lincoln International** (Investment Banks): greenhouse:lincolninternational [guessed] 42
@@ -506,7 +506,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **S&P Global** (Banks & Financial Services): workday:spgi.wd5.myworkdayjobs.com/SPGI_Careers [pts] 357
 - **FactSet** (Banks & Financial Services): workday:factset.wd108.myworkdayjobs.com/FactSetCareers [pts] 65
 - **Morningstar** (Banks & Financial Services): workday:morningstar.wd5.myworkdayjobs.com/morningstar [pts] 88, workday:morningstar.wd5.myworkdayjobs.com/Americas [pts] 0, workday:morningstar.wd5.myworkdayjobs.com/MorningstarDBRS [pts] 13
-- **Fidelity National Information Services** (Banks & Financial Services): workday:fis.wd5.myworkdayjobs.com/SearchJobs [pts] 339
+- **Fidelity National Information Services** (Banks & Financial Services): workday:fis.wd5.myworkdayjobs.com/SearchJobs [pts] 340
 - **Fiserv** (Banks & Financial Services): workday:fiserv.wd5.myworkdayjobs.com/EXT [pts] 190
 - **Global Payments** (Banks & Financial Services): workday:tsys.wd1.myworkdayjobs.com/TSYS [pts] 223
 - **LPL Financial** (Banks & Financial Services): workday:lplfinancial.wd1.myworkdayjobs.com/External [pts] 177
@@ -578,7 +578,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Betterment** (Fintech & Payments): greenhouse:betterment [pts] 22
 - **Addepar** (Fintech & Payments): greenhouse:addepar1 [pts] 119
 - **Carta** (Fintech & Payments): greenhouse:carta [guessed] 82
-- **Toast** (Fintech & Payments): greenhouse:toast [pts] 295
+- **Toast** (Fintech & Payments): greenhouse:toast [pts] 294
 - **Nubank** (Fintech & Payments): greenhouse:nubank [pts] 0, ashby:nubank [guessed] 106
 - **Kraken** (Fintech & Payments): ashby:kraken.com [pts] 93
 - **Gemini** (Fintech & Payments): greenhouse:gemini [pts] 22
@@ -591,7 +591,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Gusto** (Fintech & Payments): greenhouse:gusto [local] 86
 - **Deel** (Fintech & Payments): ashby:deel [pts] 0
 - **Bill.com** (Fintech & Payments): greenhouse:billcom [guessed] 38
-- **Adyen** (Fintech & Payments): greenhouse:adyen [guessed] 230
+- **Adyen** (Fintech & Payments): greenhouse:adyen [guessed] 232
 - **Payoneer** (Fintech & Payments): greenhouse:payoneer [guessed] 98
 - **Wise** (Fintech & Payments): greenhouse:wise [guessed] 18
 - **Dave** (Fintech & Payments): ashby:dave [guessed] 9
@@ -634,7 +634,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Lucid Software** (High-Growth Tech): greenhouse:lucidsoftware [pts] 23
 - **Workiva** (High-Growth Tech): workday:workiva.wd503.myworkdayjobs.com/careers [pts] 80
 - **Rubrik** (High-Growth Tech): greenhouse:rubrik [local] 237
-- **GitLab** (High-Growth Tech): greenhouse:gitlab [pts] 244
+- **GitLab** (High-Growth Tech): greenhouse:gitlab [pts] 243
 - **Elastic** (High-Growth Tech): greenhouse:elastic [guessed] 373
 - **Grafana Labs** (High-Growth Tech): greenhouse:grafanalabs [pts] 136
 - **Sentry** (High-Growth Tech): ashby:sentry [guessed] 40
@@ -648,7 +648,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Amplitude** (High-Growth Tech): ashby:amplitude [guessed] 47
 - **Mixpanel** (High-Growth Tech): greenhouse:mixpanel [guessed] 41
 - **Twilio** (High-Growth Tech): greenhouse:twilio [pts] 113
-- **MongoDB** (High-Growth Tech): greenhouse:mongodb [pts] 423
+- **MongoDB** (High-Growth Tech): greenhouse:mongodb [pts] 424
 - **Datadog** (High-Growth Tech): greenhouse:datadog [pts] 390
 - **Cloudflare** (High-Growth Tech): greenhouse:cloudflare [pts] 538
 - **Zscaler** (High-Growth Tech): greenhouse:zscaler [guessed] 385
@@ -700,7 +700,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Collibra** (High-Growth Tech): greenhouse:collibra [guessed] 22
 - **UiPath** (High-Growth Tech): ashby:uipath [guessed] 108
 - **Appian** (High-Growth Tech): greenhouse:appian [guessed] 159
-- **Squarespace** (High-Growth Tech): greenhouse:squarespace [local] 20
+- **Squarespace** (High-Growth Tech): greenhouse:squarespace [local] 21
 - **GoDaddy** (High-Growth Tech): greenhouse:godaddy [guessed] 27
 - **Justworks** (High-Growth Tech): greenhouse:justworks [guessed] 100
 - **Remote.com** (High-Growth Tech): greenhouse:remotecom [guessed] 0
