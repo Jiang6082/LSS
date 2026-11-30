@@ -4,7 +4,7 @@ Scans for **US internships at well-known firms** in **software engineering, prod
 
 **Filters:** US only (incl. US-remote) · known firms only ([list](inputs/known_firms.json)) · pay ≥ $30/hr when the posting states pay · undergrad roles (PhD / MBA / master's-only excluded) · titles naming C++, Java, iOS/Android, embedded or hardware skipped (Python-friendly) · posted in the last 30 days (undated postings kept) · window 2027-07-13 → 2027-09-30 ([config](inputs/config.json))
 
-> **Last scan:** 2026-11-30 &nbsp;•&nbsp; **1 dates fit** &nbsp;•&nbsp; **1 flexible / near miss** &nbsp;•&nbsp; **380 summer, dates not stated** &nbsp;•&nbsp; **10 new** &nbsp;•&nbsp; 7 closed postings dropped
+> **Last scan:** 2026-11-30 &nbsp;•&nbsp; **0 dates fit** &nbsp;•&nbsp; **1 flexible / near miss** &nbsp;•&nbsp; **386 summer, dates not stated** &nbsp;•&nbsp; **6 new** &nbsp;•&nbsp; 7 closed postings dropped
 
 **Jump to:** [✅ Dates fit](#-dates-fit) · [🟡 Flexible](#-flexible-start--near-miss) · [⚪ Dates not stated](#-summer-2027--dates-not-stated) · [🆕 New](#-new-since-last-scan) · [How it works](#how-it-works) · [How to run](#how-to-run) · [CSV of everything](reports/roles.csv)
 
@@ -20,9 +20,7 @@ Posted: the most recent date the role was posted on any board. Py: ✓ = posting
 
 ## ✅ Dates fit
 
-| Company | Role | Track | Location | Dates | Pay | Py | UG | Posted | Link |
-|---|---|---|---|---|---|---|---|---|---|
-| **Charles Schwab** | Treasury Modeling Intern | Finance | Lone Tree, CO | Aug, 9 wks |  | ✓ | ✓ | 2026-11-24 | [Apply](https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false) |
+_None right now._
 
 ---
 
@@ -43,10 +41,10 @@ Posted: the most recent date the role was posted on any board. Py: ✓ = posting
 
 ## ⚪ Summer 2027 — dates not stated
 
-380 roles. The first 60 per track are below; the full list is in [reports/summer_dates_not_stated.md](reports/summer_dates_not_stated.md).
+386 roles. The first 60 per track are below; the full list is in [reports/summer_dates_not_stated.md](reports/summer_dates_not_stated.md).
 
 <details>
-<summary><strong>💻 Software Engineering</strong> (228)</summary>
+<summary><strong>💻 Software Engineering</strong> (232)</summary>
 
 | Company | Role | Location | Dates / note | Pay | Py | UG | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -111,7 +109,7 @@ Posted: the most recent date the role was posted on any board. Py: ✓ = posting
 | **TikTok** | Software Engineer Intern - Global Payment Infra and SRE | San Jose, CA | Summer 2027 dates not stated | $45/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://jobs.bytedance.com/en/position/7668315137242351925/detail) |
 | **TikTok** | Software Engineer Intern - Global Traffic Architecture | San Jose, CA | Summer 2027 dates not stated | $45/hr | ✓ | ✓ | 2026-11-01 | [Apply](https://jobs.bytedance.com/en/position/7672557061679483189/detail) |
 
-_+168 more in the full list._
+_+172 more in the full list._
 
 </details>
 
@@ -133,12 +131,11 @@ _+168 more in the full list._
 </details>
 
 <details>
-<summary><strong>📊 Data / Analytics / ML</strong> (122)</summary>
+<summary><strong>📊 Data / Analytics / ML</strong> (123)</summary>
 
 | Company | Role | Location | Dates / note | Pay | Py | UG | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
 | **Adobe** | 2027 Intern - Applied and Research Scientist/Engineer | College, AK +3; San Jose +5 | term dates not stated | $55/hr |  | ✓ | 2026-11-23 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064) |
-| **Amazon** | AI Workflows & Safety Decision Making Intern 🆕 | Foster City, CA | term dates not stated |  |  |  | 2026-11-08 | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1/apply) |
 | **NVIDIA** | Deep Learning Intern | Santa Clara, CA | Summer 2027 dates not stated; 12+ weeks, so a late-July start would run into October |  | ✓ | ✓ | 2026-10-31 | [Apply](https://jobs.nvidia.com/careers/job/893397026418) |
 | **NVIDIA** | Finance AI Engineer Intern | Canada; Santa Clara, CA +1 | Summer 2027 dates not stated |  | ✓ | ✓ | 2026-11-25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) |
 | **NVIDIA** | Finance AI Engineering Intern | Santa Clara, CA | Summer 2027 dates not stated |  | ✓ | ✓ | 2026-11-19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) |
@@ -197,13 +194,14 @@ _+168 more in the full list._
 | **SambaNova** | AI Performance Engineer Intern | Austin, TX; San Jose, CA +1 | Summer 2027 dates not stated |  |  |  | 2026-11-26 | [Apply](https://sambanova.ai/company/careers/job-openings?gh_jid=6271183004) |
 | **SambaNova** | Machine Learning Engineer Intern | Austin, TX; San Jose, CA +1 | Summer 2027 dates not stated |  |  |  | 2026-11-26 | [Apply](https://sambanova.ai/company/careers/job-openings?gh_jid=6271395004) |
 | **Nasdaq** | Data Engineer Intern | Denver, CO | Summer 2027 dates not stated; 10-week program |  | ✓ |  | 2026-11-24 | [Apply](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379) |
+| **Nasdaq** | Data Engineering Intern | Denver, CO | Summer 2027 dates not stated; 10-week program |  | ✓ |  | 2026-11-24 | [Apply](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379) |
 
-_+62 more in the full list._
+_+63 more in the full list._
 
 </details>
 
 <details>
-<summary><strong>📈 Finance / Investment / Quant</strong> (21)</summary>
+<summary><strong>📈 Finance / Investment / Quant</strong> (22)</summary>
 
 | Company | Role | Location | Dates / note | Pay | Py | UG | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -212,6 +210,7 @@ _+62 more in the full list._
 | **Citi** | Markets Analyst Intern - Quantitative Analysis | NYC; New York, NY | Summer 2027 dates not stated | $53/hr | ✓ | ✓ | 2026-11-28 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747) |
 | **Goldman Sachs** | Summer Analyst Intern - Multiple Teams | Albany, NY | Summer 2027 dates not stated; 9-week program |  |  | ✓ | 2026-11-18 | [Apply](https://higher.gs.com/roles/189373?type=students) |
 | **Raymond James** | 2027 Investment Banking Summer Analyst Private Capital Advisory New York, NY | New York, New York - United States | Summer 2027 dates not stated | $30/hr |  | ✓ | 2026-11-19 | [Apply](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/New-York-New-York---United-States/XMLNAME-2027-Investment-Banking-Summer-Analyst-Private-Capital-Advisory-New-York--NY_R-0012143) |
+| **Charles Schwab** | Treasury Modeling Intern | Lone Tree, CO | Summer 2027 dates not stated; 9-week program |  | ✓ | ✓ | 2026-11-24 | [Apply](https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false) |
 | **Federal Reserve** | 2027 Summer Internship Program - Credit Risk Management Intern | Atlanta, GA | Summer 2027 dates not stated; 10-week program |  |  | ✓ | 2026-11-20 | [Apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Credit-Risk-Management-Intern_R-0000033874) |
 | **S&P Global** | Summer Intern, Fixed Income Pricing | New York, NY | Summer 2027 dates not stated |  |  | ✓ | 2026-11-19 | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-Intern--Fixed-Income-Pricing_332613-2) |
 | **State Street** | Quantitative Analyst Intern | Boston, MA | Summer 2027 dates not stated |  | ✓ | ✓ | 2026-11-20 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-s-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801342) |
@@ -237,32 +236,13 @@ _+62 more in the full list._
 
 | Company | Role | Track | Location | Dates / note | Pay | Py | UG | Posted | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| **ASML** | Generative AI Developer Intern 🆕 | Software | San Jose, CA | term dates not stated |  |  | ? | 2026-11-16 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Generative-AI-developer_J-00355346) |
-| **ASML** | Internship-Generative AI developer 🆕 | Software | San Jose, CA | term dates not stated |  |  | ? | 2026-11-17 | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Generative-AI-developer_J-00355346) |
-| **T-Mobile** | Site Reliability Engineering (SRE) Intern, Database Platform Engineering 🆕 | Software | Atlanta, GA | Summer 2027 dates not stated |  |  | ? | 2026-11-23 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923) |
-| **T-Mobile** | Summer 2027 Database Platform Engineering Site Reliability Engineering - SRE - Internship 🆕 | Software | Atlanta, GA | Summer 2027 dates not stated |  |  | ? | 2026-11-24 | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923) |
-| **Nucor** | Software Engineer Intern 🆕 | Software | Rock Hill, SC | term dates not stated |  |  |  | 2026-11-30 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors) |
-| **Amazon** | AI Workflows & Safety Decision Making Intern 🆕 | Data | Foster City, CA | term dates not stated |  |  |  | 2026-11-08 | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1/apply) |
-| **Micron** | Product Development AI Intern 🆕 | Data | Boise, ID | term dates not stated |  | ✓ | ✓ | 2026-11-29 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) |
-| **ABB** | AI Engineering - Business Systems Intern- Summer 2027 🆕 | Data | Cary, NC | Summer 2027 dates not stated |  |  | ? | 2026-11-05 | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) |
-| **ABB** | AI Engineering - ERP Intern- Summer 2027 🆕 | Data | Cary, NC | Summer 2027 dates not stated |  |  | ? | 2026-11-05 | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) |
-| **AstraZeneca** | Summer 2027 Innovation and AI Transformation Intern 🆕 | Data | Boston, MA | Summer 2027 dates not stated |  |  | ? | 2026-11-13 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Boston---MA/Summer-2027-Innovation-and-AI-Transformation-Intern_R-264282-1) |
+| **CarGurus** | Data Governance Engineer Intern 🆕 | Software | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230749) |
+| **CarGurus** | Data Platform Engineer Intern 🆕 | Software | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230750) |
+| **CarGurus** | Software Development Engineer Intern 🆕 | Software | Boston, MA | Summer 2027 dates not stated; 11-week program | $35/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) |
+| **CarGurus** | Software Development Engineer Intern, Full Stack 🆕 | Software | Boston, MA | Summer 2027 dates not stated; 11-week program | $35/hr | ✗ java | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) |
+| **CarGurus** | Data Analytics Engineer Intern 🆕 | Data | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ | ✓ | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8231510) |
+| **CarGurus** | Product Data Analyst Intern 🆕 | Data | Boston, MA | Summer 2027 dates not stated; 11-week program | $30/hr | ✓ |  | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230677) |
 
-
-<details>
-<summary>9 roles no longer found this scan</summary>
-
-- General Dynamics — DevOps Engineer Intern (ask; first seen 2026-11-03)
-- Intercontinental Exchange — Software Developer Intern (ask; first seen 2026-11-03)
-- Intercontinental Exchange — Software Development Engineer in Test Intern (ask; first seen 2026-11-03)
-- Intercontinental Exchange — Cybersecurity Architect Intern (ask; first seen 2026-11-03)
-- ZipRecruiter — Software Engineer Intern (ask; first seen 2026-11-03)
-- Chubb — Technology Intern (ask; first seen 2026-11-03)
-- Northrop Grumman — AI/ML Engineering Intern (ask; first seen 2026-11-23)
-- Cisco — Security Engineer I Intern (ask; first seen 2026-11-26)
-- PwC — Software Engineering Intern, Tax Innovation Delivery Experience (TIDE) (ask; first seen 2026-11-27)
-
-</details>
 
 ---
 

@@ -15077,7 +15077,7 @@
  "charles schwab|treasury modeling intern": {
   "firstSeen": "2026-11-25",
   "lastSeen": "2026-11-30",
-  "bucket": "fit",
+  "bucket": "ask",
   "company": "Charles Schwab",
   "title": "Treasury Modeling Intern",
   "url": "https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false"
@@ -15627,5 +15627,53 @@
   "company": "ABB",
   "title": "AI Engineering - ERP Intern- Summer 2027",
   "url": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711"
+ },
+ "cargurus|data governance engineer intern": {
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "bucket": "ask",
+  "company": "CarGurus",
+  "title": "Data Governance Engineer Intern",
+  "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230749"
+ },
+ "cargurus|data analytics engineer intern": {
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "bucket": "ask",
+  "company": "CarGurus",
+  "title": "Data Analytics Engineer Intern",
+  "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231510"
+ },
+ "cargurus|product data analyst intern": {
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "bucket": "ask",
+  "company": "CarGurus",
+  "title": "Product Data Analyst Intern",
+  "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230677"
+ },
+ "cargurus|data platform engineer intern": {
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "bucket": "ask",
+  "company": "CarGurus",
+  "title": "Data Platform Engineer Intern",
+  "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230750"
+ },
+ "cargurus|software development engineer intern": {
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "bucket": "ask",
+  "company": "CarGurus",
+  "title": "Software Development Engineer Intern",
+  "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231504"
+ },
+ "cargurus|software development engineer intern full stack": {
+  "firstSeen": "2026-11-30",
+  "lastSeen": "2026-11-30",
+  "bucket": "ask",
+  "company": "CarGurus",
+  "title": "Software Development Engineer Intern, Full Stack",
+  "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777"
  }
 }

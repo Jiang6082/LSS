@@ -1,6 +1,6 @@
 # Excluded because the posted dates conflict with the window
 
-Scan: 2026-11-30 · 187 postings at known firms whose own dates fall outside 2027-07-13 → 2027-09-30 (e.g. a June start or an end in December). Listed so you can spot a misread date; the quoted sentence is what the parser used.
+Scan: 2026-11-30 · 177 postings at known firms whose own dates fall outside 2027-07-13 → 2027-09-30 (e.g. a June start or an end in December). Listed so you can spot a misread date; the quoted sentence is what the parser used.
 
 | Company | Role | Dates read | Why | Evidence | Link |
 |---|---|---|---|---|---|
@@ -59,13 +59,6 @@ Scan: 2026-11-30 · 187 postings at known firms whose own dates fall outside 202
 | Bose | Digital Signal Processing ML Software Development Co-op | Jan - Jun 25 | posted dates Jan - Jun 25 | . Fall Co-op: Candidates must be available to work full-time (40 hours per week) in a hybrid, in-office format from January - June 25,2027 | [link](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372) |
 | Bose | Software Engineer Co-op | Feb - Jun | posted dates Feb - Jun | Candidates must be available to work full-time (40 hours per week) in a hybrid, in-office format from Jan/Feb 2027 to June 2027. | [link](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387) |
 | Bose | Software/DSP Research Engineer Co-op | Jan, 26 wks | posted dates Jan, 26 wks | The duration of this position is 6 months starting January 2027 (full-time 40 hours/week, in-person). | [link](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369) |
-| CarGurus | Data Governance Engineer Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8230749) |
-| CarGurus | Data Governance Engineer Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8230749) |
-| CarGurus | Data Platform Engineer Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8230750) |
-| CarGurus | Data Platform Engineer Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8230750) |
-| CarGurus | Software Development Engineer Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) |
-| CarGurus | Software Development Engineer Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) |
-| CarGurus | Software Development Engineer Intern, Full Stack | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) |
 | Comcast | Cybersecurity, Governance & Security Engineering Intern, Media Tech | Jun 7 - Aug 13 | posted dates Jun 7 - Aug 13 | Program Dates: June 7 – August 13, 2027 | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000160654878) |
 | Comcast | Digital Transformation AR/VR Intern | Jun 7 - Aug 13 | posted dates Jun 7 - Aug 13 | Program Dates: June 7 – August 13, 2027 | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000160647460) |
 | Comcast | Digital Transformation AR/VR Intern | Jun 7 - Aug 13 | posted dates Jun 7 - Aug 13 | Program Dates: June 7 – August 13, 2027 | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000161879279) |
@@ -120,6 +113,7 @@ Scan: 2026-11-30 · 187 postings at known firms whose own dates fall outside 202
 | DocuSign | Product Manager Intern |  | 22-week assignment |  | [link](https://careers.docusign.com/careers-home/jobs/32541?icims=1&lang=en-us) |
 | DocuSign | Product Manager Intern - Abuse Protection |  | 22-week assignment |  | [link](https://careers.docusign.com/jobs/32212?icims=1&lang=en-us) |
 | General Motors | Product Owner Intern | May 26 - Aug 6 | posted dates May 26 - Aug 6 | 11 weeks of work experience (May 26, 2027 - August 6, 2027) | [link](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261247) |
+| Amazon | AI Workflows & Safety Decision Making Intern | May, 12 wks | posted dates May, 12 wks | Able to commit to a full-time, 12-week internship beginning in May/June 2027 | [link](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1/apply) |
 | Amazon | Data Science Intern | May, 12 wks | posted dates May, 12 wks | Able to commit to a full-time, 12-week internship beginning in May/June 2027 | [link](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
 | Amazon | Data Scientist Intern | May, 12 wks | posted dates May, 12 wks | Able to commit to a full-time, 12-week internship beginning in May/June 2027 | [link](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97/apply) |
 | Meta | Visiting Researcher Intern - AI Mentorship Program |  | fall-only term (usually runs past Oct 1) |  | [link](https://www.metacareers.com/jobs/4529244430625751) |
@@ -153,10 +147,6 @@ Scan: 2026-11-30 · 187 postings at known firms whose own dates fall outside 202
 | ASML | Internship/Co-Op: AI Engineer |  | co-op with no dates (usually 4-6 months) |  | [link](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00358475) |
 | ASML | Internship/Co-Op: AI Engineer |  | co-op with no dates (usually 4-6 months) |  | [link](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477) |
 | Bose | Data Science Co-Op - NLP & GenAI |  | co-op with no dates (usually 4-6 months) |  | [link](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251) |
-| CarGurus | Data Analytics Engineer Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8231510) |
-| CarGurus | Data Analytics Engineer Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8231510) |
-| CarGurus | Product Data Analyst Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8230677) |
-| CarGurus | Product Data Analyst Intern | Jun - Aug | posted dates Jun - Aug | This full-time opportunity (40 hours per week) runs from June through August 2027. | [link](https://job-boards.greenhouse.io/ecjobb/jobs/8230677) |
 | Comcast | Advertising & Partnerships: Data Science Internship - Summer 2027 | Jun 7 - Aug 13 | posted dates Jun 7 - Aug 13 | Program Dates: June 7 – August 13, 2027 | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000160689930-advertising-partnerships-data-science-internship-summer-2027?oga=true) |
 | Comcast | Data Science Intern, Advertising & Partnerships | Jun 7 - Aug 13 | posted dates Jun 7 - Aug 13 | Program Dates: June 7 – August 13, 2027 | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000160680539) |
 | Comcast | Data, AI & Machine Learning Intern, Media Tech | Jun 7 - Aug 13 | posted dates Jun 7 - Aug 13 | Program Dates: June 7 – August 13, 2027 | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000160649935) |
