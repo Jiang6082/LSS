@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=817, speedyapply_ai=840, vanshb03=2446, simplify=5248
-[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: speedyapply_swe=804, speedyapply_ai=825, vanshb03=2485, simplify=5171
+[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,31 +15,27 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[185s] ATS: 416 firms with live boards, 626 postings
-[185s] pre-screen: 1222 candidate postings (1848 older than 30 days dropped)
-[185s] detail fetch: 1109 unique postings
-details 50/1109
-details 100/1109
-details 150/1109
-details 200/1109
-details 250/1109
-details 300/1109
-details 350/1109
-details 400/1109
-details 450/1109
-details 500/1109
-details 550/1109
-details 600/1109
-details 650/1109
-details 700/1109
-details 750/1109
-details 800/1109
-details 850/1109
-details 900/1109
-details 950/1109
-details 1000/1109
-details 1050/1109
-details 1100/1109
-[247s] detail results: html=223, workday=444, jsonld=121, greenhouse=128, error=14, eightfold=60, oracle=17, lever=34, ashby=17, smartrecruiters=44, embedded=1, closed=6
-[247s] classified: 597 kept, 172 excluded by dates, 6 closed
-[247s] done: 0 fit, 1 flexible, 381 ask-about-dates
+[34s] ATS: 355 firms with live boards, 397 postings
+[34s] pre-screen: 1038 candidate postings (1836 older than 30 days dropped)
+[34s] detail fetch: 943 unique postings
+details 50/943
+details 100/943
+details 150/943
+details 200/943
+details 250/943
+details 300/943
+details 350/943
+details 400/943
+details 450/943
+details 500/943
+details 550/943
+details 600/943
+details 650/943
+details 700/943
+details 750/943
+details 800/943
+details 850/943
+details 900/943
+[61s] detail results: html=101, error=349, jsonld=125, greenhouse=133, workday=42, eightfold=61, oracle=19, lever=37, ashby=20, smartrecruiters=49, embedded=1, closed=6
+[62s] classified: 603 kept, 109 excluded by dates, 6 closed
+[62s] done: 0 fit, 2 flexible, 392 ask-about-dates
