@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=804, speedyapply_ai=825, vanshb03=2485, simplify=5171
-[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: vanshb03=2564, speedyapply_ai=832, speedyapply_swe=793, simplify=5134
+[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,27 +15,27 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[34s] ATS: 355 firms with live boards, 397 postings
-[34s] pre-screen: 1038 candidate postings (1836 older than 30 days dropped)
-[34s] detail fetch: 943 unique postings
-details 50/943
-details 100/943
-details 150/943
-details 200/943
-details 250/943
-details 300/943
-details 350/943
-details 400/943
-details 450/943
-details 500/943
-details 550/943
-details 600/943
-details 650/943
-details 700/943
-details 750/943
-details 800/943
-details 850/943
-details 900/943
-[61s] detail results: html=101, error=349, jsonld=125, greenhouse=133, workday=42, eightfold=61, oracle=19, lever=37, ashby=20, smartrecruiters=49, embedded=1, closed=6
-[62s] classified: 603 kept, 109 excluded by dates, 6 closed
-[62s] done: 0 fit, 2 flexible, 392 ask-about-dates
+[93s] ATS: 349 firms with live boards, 381 postings
+[94s] pre-screen: 1020 candidate postings (1843 older than 30 days dropped)
+[94s] detail fetch: 928 unique postings
+details 50/928
+details 100/928
+details 150/928
+details 200/928
+details 250/928
+details 300/928
+details 350/928
+details 400/928
+details 450/928
+details 500/928
+details 550/928
+details 600/928
+details 650/928
+details 700/928
+details 750/928
+details 800/928
+details 850/928
+details 900/928
+[135s] detail results: html=93, jsonld=141, error=351, greenhouse=125, workday=25, eightfold=56, lever=41, ashby=22, smartrecruiters=50, oracle=18, embedded=1, closed=5
+[135s] classified: 603 kept, 108 excluded by dates, 5 closed
+[135s] done: 0 fit, 2 flexible, 393 ask-about-dates
