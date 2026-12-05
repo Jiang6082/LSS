@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=775, speedyapply_ai=834, vanshb03=2558, simplify=4834
-[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: speedyapply_swe=765, speedyapply_ai=829, vanshb03=2584, simplify=5076
+[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,26 +15,27 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[60s] ATS: 330 firms with live boards, 398 postings
-[61s] pre-screen: 987 candidate postings (1679 older than 30 days dropped)
-[61s] detail fetch: 891 unique postings
-details 50/891
-details 100/891
-details 150/891
-details 200/891
-details 250/891
-details 300/891
-details 350/891
-details 400/891
-details 450/891
-details 500/891
-details 550/891
-details 600/891
-details 650/891
-details 700/891
-details 750/891
-details 800/891
-details 850/891
-[97s] detail results: error=334, jsonld=131, workday=35, html=115, oracle=22, eightfold=57, lever=44, ashby=23, smartrecruiters=40, embedded=1, closed=6, greenhouse=83
-[97s] classified: 577 kept, 110 excluded by dates, 6 closed
-[97s] done: 0 fit, 2 flexible, 389 ask-about-dates
+[62s] ATS: 357 firms with live boards, 427 postings
+[62s] pre-screen: 1010 candidate postings (1830 older than 30 days dropped)
+[62s] detail fetch: 913 unique postings
+details 50/913
+details 100/913
+details 150/913
+details 200/913
+details 250/913
+details 300/913
+details 350/913
+details 400/913
+details 450/913
+details 500/913
+details 550/913
+details 600/913
+details 650/913
+details 700/913
+details 750/913
+details 800/913
+details 850/913
+details 900/913
+[99s] detail results: html=161, error=312, jsonld=125, oracle=26, workday=69, lever=44, ashby=23, eightfold=48, smartrecruiters=27, embedded=2, greenhouse=73, closed=3
+[100s] classified: 575 kept, 106 excluded by dates, 3 closed
+[100s] done: 0 fit, 1 flexible, 377 ask-about-dates
