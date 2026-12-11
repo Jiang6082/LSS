@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=771, speedyapply_ai=827, vanshb03=2650, simplify=5078
-[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: speedyapply_swe=776, speedyapply_ai=833, vanshb03=2664, simplify=5043
+[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,27 +15,27 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[56s] ATS: 363 firms with live boards, 397 postings
-[56s] pre-screen: 1017 candidate postings (1835 older than 30 days dropped)
-[56s] detail fetch: 915 unique postings
-details 50/915
-details 100/915
-details 150/915
-details 200/915
-details 250/915
-details 300/915
-details 350/915
-details 400/915
-details 450/915
-details 500/915
-details 550/915
-details 600/915
-details 650/915
-details 700/915
-details 750/915
-details 800/915
-details 850/915
-details 900/915
-[99s] detail results: html=88, jsonld=155, error=317, oracle=29, greenhouse=140, workday=64, lever=27, smartrecruiters=22, ashby=19, eightfold=50, embedded=1, closed=3
-[100s] classified: 599 kept, 94 excluded by dates, 3 closed
-[100s] done: 0 fit, 0 flexible, 396 ask-about-dates
+[41s] ATS: 330 firms with live boards, 377 postings
+[42s] pre-screen: 1000 candidate postings (1853 older than 30 days dropped)
+[42s] detail fetch: 917 unique postings
+details 50/917
+details 100/917
+details 150/917
+details 200/917
+details 250/917
+details 300/917
+details 350/917
+details 400/917
+details 450/917
+details 500/917
+details 550/917
+details 600/917
+details 650/917
+details 700/917
+details 750/917
+details 800/917
+details 850/917
+details 900/917
+[82s] detail results: html=75, error=368, jsonld=153, oracle=29, greenhouse=129, workday=46, lever=21, eightfold=56, smartrecruiters=19, embedded=1, ashby=18, closed=2
+[83s] classified: 624 kept, 89 excluded by dates, 2 closed
+[83s] done: 0 fit, 0 flexible, 416 ask-about-dates
