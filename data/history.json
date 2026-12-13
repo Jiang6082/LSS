@@ -266,7 +266,8 @@
   "bucket": "ask",
   "company": "TikTok",
   "title": "Machine Learning Engineer Intern",
-  "url": "https://lifeattiktok.com/search/7667338938890930437"
+  "url": "https://lifeattiktok.com/search/7667338938890930437",
+  "goneOn": "2026-12-13"
  },
  "tiktok|software engineer intern trust and safety engineering": {
   "firstSeen": "2026-11-03",
@@ -468,7 +469,7 @@
  },
  "microsoft|software engineer intern coreai": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Microsoft",
   "title": "Software Engineer Intern - CoreAI",
@@ -1214,7 +1215,7 @@
  },
  "garmin|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Garmin",
   "title": "Software Engineer Intern",
@@ -1546,7 +1547,7 @@
  },
  "northrop grumman|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Northrop Grumman",
   "title": "Software Engineer Intern",
@@ -1851,7 +1852,7 @@
  },
  "rtx|software engineer co op": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Software Engineer Co-op",
@@ -2246,11 +2247,11 @@
  },
  "rtx|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Software Engineer Intern",
-  "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020"
+  "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055"
  },
  "viking global investors|data science intern": {
   "firstSeen": "2026-11-03",
@@ -2344,7 +2345,7 @@
  },
  "illinois tool works|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Illinois Tool Works",
   "title": "Software Engineer Intern",
@@ -2469,7 +2470,7 @@
  },
  "waymo|intern multiple teams": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Waymo",
   "title": "Intern - Multiple Teams",
@@ -2495,7 +2496,7 @@
  },
  "pinterest|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Pinterest",
   "title": "Software Engineer Intern",
@@ -2701,7 +2702,7 @@
  },
  "hewlett packard enterprise|cloud developer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hewlett Packard Enterprise",
   "title": "Cloud Developer Intern",
@@ -2727,7 +2728,7 @@
  },
  "waymo|intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Waymo",
   "title": "Intern",
@@ -2825,12 +2826,11 @@
  },
  "docusign|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-11-19",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "DocuSign",
   "title": "Software Engineer Intern",
-  "url": "https://careers.docusign.com/jobs/30481?icims=1",
-  "goneOn": "2026-11-20"
+  "url": "https://careers.docusign.com/jobs/30513?icims=1"
  },
  "kla|applications development engineer intern": {
   "firstSeen": "2026-11-03",
@@ -3563,7 +3563,7 @@
  },
  "keysight|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Keysight",
   "title": "Software Engineer Intern",
@@ -3877,7 +3877,7 @@
  },
  "waymo|summer intern multiple teams": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Waymo",
   "title": "2027 Summer Intern - Multiple Teams",
@@ -4317,7 +4317,7 @@
  },
  "kla|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Software Engineer Intern",
@@ -4685,7 +4685,7 @@
  },
  "motorola solutions|software engineer cybersecurity services intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Software Engineer Cybersecurity Services Intern",
@@ -4963,7 +4963,7 @@
  },
  "palantir|software engineer intern production infrastructure": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Palantir",
   "title": "Software Engineer Intern, Production Infrastructure",
@@ -5070,7 +5070,7 @@
  },
  "microsoft|software engineer intern fullstack product web + services": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Microsoft",
   "title": "Software Engineer Intern, Fullstack Product (Web + Services)",
@@ -5600,7 +5600,7 @@
  },
  "kla|software engineering intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Software Engineering Intern",
@@ -5995,7 +5995,7 @@
  },
  "micron|data science intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Micron",
   "title": "Data Science Intern",
@@ -6039,7 +6039,7 @@
  },
  "amazon|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Amazon",
   "title": "Software Engineer Intern",
@@ -6713,7 +6713,7 @@
  },
  "rtx|software engineering intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Software Engineering Intern",
@@ -6955,7 +6955,7 @@
  },
  "northrop grumman|software engineer intern linthicum maryland": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Northrop Grumman",
   "title": "2027 Software Engineer Intern - Linthicum Maryland",
@@ -6972,7 +6972,7 @@
  },
  "rtx|software engineering intern summer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Software Engineering Intern - Summer 2027",
@@ -7079,7 +7079,7 @@
  },
  "micron|intern it software engineer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Micron",
   "title": "Intern - IT Software Engineer",
@@ -7096,7 +7096,7 @@
  },
  "trimble|software engineering intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Trimble",
   "title": "Software Engineering Intern",
@@ -7149,7 +7149,7 @@
  },
  "danaher|software engineering intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Danaher",
   "title": "Software Engineering Intern",
@@ -7697,7 +7697,7 @@
  },
  "skydio|autonomy engineer intern autonomy infrastructure systems and tools hq": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Skydio",
   "title": "Autonomy Engineer Intern - Autonomy Infrastructure - Systems and Tools - 2027 - HQ",
@@ -7804,7 +7804,7 @@
  },
  "danaher|it data analyst intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Danaher",
   "title": "IT Data Analyst Intern",
@@ -7938,7 +7938,7 @@
  },
  "amazon|associate engagement manager intern national security aws professional services": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Amazon",
   "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
@@ -8229,7 +8229,8 @@
   "bucket": "ask",
   "company": "Shield AI",
   "title": "Summer 2027 - Software Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a"
+  "url": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a",
+  "goneOn": "2026-12-13"
  },
  "skydio|flight test intern summer": {
   "firstSeen": "2026-11-03",
@@ -8980,12 +8981,11 @@
  },
  "motorola solutions|coee presales system engineer internship": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-01",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "COEE Presales System Engineer (2027 Internship)",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/COEE-Presales-System-Engineer--2027-Internship-_R68359",
-  "goneOn": "2026-12-02"
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/COEE-Presales-System-Engineer--2027-Internship-_R68359"
  },
  "motorola solutions|presales systems engineering summer internship": {
   "firstSeen": "2026-11-03",
@@ -9079,7 +9079,7 @@
  },
  "motorola solutions|software engineering intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Software Engineering Intern",
@@ -9231,7 +9231,7 @@
  },
  "copart|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Copart",
   "title": "Software Engineer Intern",
@@ -9554,7 +9554,7 @@
  },
  "copart|software engineering intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Copart",
   "title": "Software Engineering Intern",
@@ -9706,7 +9706,7 @@
  },
  "caterpillar|corporate intern autonomy intelligent systems engineering": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Caterpillar",
   "title": "Corporate Intern - Autonomy & Intelligent Systems Engineering",
@@ -10146,7 +10146,7 @@
  },
  "lockheed martin|software engineer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "Software Engineer Intern",
@@ -10280,7 +10280,7 @@
  },
  "caci|cleared software engineer intern summer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CACI",
   "title": "Cleared Software Engineer Intern - Summer 2027",
@@ -10297,7 +10297,7 @@
  },
  "lawrence livermore national laboratory|computing undergraduate student intern devops internship program summer": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lawrence Livermore National Laboratory",
   "title": "Computing Undergraduate Student Intern: DevOps Internship Program - Summer 2027",
@@ -10440,7 +10440,7 @@
  },
  "crowe|ai engineering intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Crowe",
   "title": "AI Engineering Intern",
@@ -10664,7 +10664,7 @@
  },
  "trimble|ai developer intern": {
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Trimble",
   "title": "AI Developer Intern",
@@ -10726,7 +10726,7 @@
  },
  "trimble|product management intern": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Trimble",
   "title": "Product Management Intern",
@@ -10734,7 +10734,7 @@
  },
  "trimble|software engineer intern": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Trimble",
   "title": "Software Engineer Intern",
@@ -10832,7 +10832,7 @@
  },
  "zebra|software engineer intern": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Zebra Technologies",
   "title": "Software Engineer Intern",
@@ -11020,12 +11020,11 @@
  },
  "motorola solutions|software engineer cybersecurity services summer internship": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-11-05",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Software Engineer Cybersecurity Services - 2027 Summer Internship",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Virginia-Remote-Work/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R69250",
-  "goneOn": "2026-11-06"
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1"
  },
  "northrop grumman|engineering intern software mission assurance quality chandler az": {
   "firstSeen": "2026-11-04",
@@ -11038,12 +11037,11 @@
  },
  "zebra|summer internship us software engineer": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Zebra Technologies",
   "title": "2027 Summer Internship - US - Software Engineer",
-  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626",
-  "goneOn": "2026-12-12"
+  "url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651"
  },
  "northrop grumman|software test engineering intern roy ut": {
   "firstSeen": "2026-11-04",
@@ -11056,11 +11054,11 @@
  },
  "t mobile|summer software engineering internship": {
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "Summer 2027 Software Engineering Internship",
-  "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602"
+  "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437"
  },
  "visa|sophomore internship program software engineer intern foster city": {
   "firstSeen": "2026-11-04",
@@ -11896,7 +11894,8 @@
   "bucket": "ask",
   "company": "General Motors",
   "title": "2027 Summer Intern - Software Engineer - AV/AI Platform",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
+  "goneOn": "2026-12-13"
  },
  "mckesson|software installation it support intern summer": {
   "firstSeen": "2026-11-06",
@@ -11999,7 +11998,7 @@
  },
  "docusign|product manager intern": {
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "DocuSign",
   "title": "Product Manager Intern",
@@ -12052,7 +12051,7 @@
  },
  "rtx|digital technology intern": {
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Digital Technology Intern",
@@ -12204,7 +12203,7 @@
  },
  "caci|software engineering intern summer": {
   "firstSeen": "2026-11-09",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CACI",
   "title": "Software Engineering Intern - Summer 2027",
@@ -12356,7 +12355,7 @@
  },
  "general dynamics|software engineer intern": {
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Software Engineer Intern",
@@ -12526,7 +12525,7 @@
  },
  "cisco|software engineer full stack backend i intern united states": {
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cisco",
   "title": "Software Engineer Full Stack Backend I - Intern - United States",
@@ -12565,7 +12564,8 @@
   "bucket": "ask",
   "company": "RTX",
   "title": "Software Engineering Intern - E2D-IN-1",
-  "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020"
+  "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020",
+  "goneOn": "2026-12-13"
  },
  "tiktok|ai engineer intern tiktok client arch summer": {
   "firstSeen": "2026-11-10",
@@ -12798,7 +12798,8 @@
   "bucket": "ask",
   "company": "Keysight",
   "title": "R&D Software Engineering Intern",
-  "url": "https://jobs.keysight.com/external/jobs/54388?lang=en-us"
+  "url": "https://jobs.keysight.com/external/jobs/54388?lang=en-us",
+  "goneOn": "2026-12-13"
  },
  "garmin|software engineering intern": {
   "firstSeen": "2026-11-11",
@@ -12820,7 +12821,7 @@
  },
  "rivian|uiuc research park intern ml ai motor controls algorithm": {
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Rivian",
   "title": "UIUC Research Park Intern - ML AI Motor Controls Algorithm",
@@ -13021,7 +13022,8 @@
   "bucket": "ask",
   "company": "PTC",
   "title": "Site Reliability Engineering Intern, Onshape",
-  "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Site-Reliability-Engineering-Intern--Summer-2027-_JR112926"
+  "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Site-Reliability-Engineering-Intern--Summer-2027-_JR112926",
+  "goneOn": "2026-12-13"
  },
  "t mobile|summer software engineer hr data products internship": {
   "firstSeen": "2026-11-12",
@@ -13173,7 +13175,8 @@
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Software/Systems Engineering Intern",
-  "url": "https://careers-gdms.icims.com/jobs/75808/job?mobile=true&needsRedirect=false"
+  "url": "https://careers-gdms.icims.com/jobs/75808/job?mobile=true&needsRedirect=false",
+  "goneOn": "2026-12-13"
  },
  "costar|vision learning intern": {
   "firstSeen": "2026-11-13",
@@ -13235,7 +13238,8 @@
   "bucket": "ask",
   "company": "Keysight",
   "title": "Software Development Intern",
-  "url": "https://jobs.keysight.com/external/jobs/54671?lang=en-us"
+  "url": "https://jobs.keysight.com/external/jobs/54671?lang=en-us",
+  "goneOn": "2026-12-13"
  },
  "tiktok|machine learning engineer intern data global e commerce search": {
   "firstSeen": "2026-11-13",
@@ -13243,11 +13247,12 @@
   "bucket": "ask",
   "company": "TikTok",
   "title": "Machine Learning Engineer Intern, Data-Global E-Commerce-Search",
-  "url": "https://lifeattiktok.com/search/7698822572474583301"
+  "url": "https://lifeattiktok.com/search/7698822572474583301",
+  "goneOn": "2026-12-13"
  },
  "bloomberg industry|engineering intern": {
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bloomberg Industry Group",
   "title": "Engineering Intern",
@@ -13331,7 +13336,8 @@
   "bucket": "ask",
   "company": "Shield AI",
   "title": "2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)",
-  "url": "https://jobs.ashbyhq.com/shield/354d464d-ca91-4ce3-bd3f-d811b13755be"
+  "url": "https://jobs.ashbyhq.com/shield/354d464d-ca91-4ce3-bd3f-d811b13755be",
+  "goneOn": "2026-12-13"
  },
  "fifth third|summer commercial middle market internship costa mesa": {
   "firstSeen": "2026-11-13",
@@ -13344,7 +13350,7 @@
  },
  "ramp|risk strategy intern": {
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Ramp",
   "title": "Risk Strategy Intern",
@@ -13518,7 +13524,8 @@
   "bucket": "ask",
   "company": "Micron",
   "title": "AI Engineer Platform Intern",
-  "url": "https://micron.eightfold.ai/careers/job/45166482"
+  "url": "https://micron.eightfold.ai/careers/job/45166482",
+  "goneOn": "2026-12-13"
  },
  "crowdstrike|insider risk engineering intern": {
   "firstSeen": "2026-11-14",
@@ -13657,7 +13664,7 @@
  },
  "robinhood|corporate finance intern summer": {
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Robinhood",
   "title": "Corporate Finance Intern (Summer 2027)",
@@ -13665,7 +13672,7 @@
  },
  "motorola solutions|software system technologist intern summer internship": {
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Software System Technologist Intern - Summer 2027 Internship",
@@ -13673,7 +13680,7 @@
  },
  "amazon|data scientist intern": {
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Amazon",
   "title": "Data Scientist Intern",
@@ -13717,7 +13724,7 @@
  },
  "micron|data science intern smai": {
   "firstSeen": "2026-11-16",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Micron",
   "title": "Data Science Intern, SMAI",
@@ -13761,7 +13768,7 @@
  },
  "s and p|machine learning engineer summer intern": {
   "firstSeen": "2026-11-16",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "S&P Global",
   "title": "Machine Learning Engineer - Summer Intern 2027",
@@ -13814,7 +13821,7 @@
  },
  "t mobile|software engineer intern": {
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "Software Engineer Intern",
@@ -13831,7 +13838,7 @@
  },
  "schonfeld|platform engineering intern": {
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Schonfeld",
   "title": "Platform Engineering Intern",
@@ -13866,7 +13873,7 @@
  },
  "shield ai|program manager intern experience": {
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Shield AI",
   "title": "Program Manager, Intern Experience",
@@ -13874,7 +13881,7 @@
  },
  "skydio|systems engineering intern": {
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Skydio",
   "title": "Systems Engineering Intern",
@@ -13936,7 +13943,7 @@
  },
  "ptc|onshape performance engineering intern": {
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "PTC",
   "title": "Onshape Performance Engineering Intern",
@@ -13944,7 +13951,7 @@
  },
  "anduril|machine learning engineer intern": {
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Anduril",
   "title": "Machine Learning Engineer Intern",
@@ -13979,7 +13986,7 @@
  },
  "micron|intern data science smai": {
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Micron",
   "title": "Intern - Data Science - SMAI",
@@ -13991,7 +13998,8 @@
   "bucket": "ask",
   "company": "Micron",
   "title": "Intern - AI Engineer Platform",
-  "url": "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---Main-Site/Intern----AI-Engineer-Platform_JR115934"
+  "url": "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---Main-Site/Intern----AI-Engineer-Platform_JR115934",
+  "goneOn": "2026-12-13"
  },
  "walmart|summer corporate intern last mile delivery data science intern": {
   "firstSeen": "2026-11-17",
@@ -13999,7 +14007,8 @@
   "bucket": "ask",
   "company": "Walmart",
   "title": "Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern",
-  "url": "https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435"
+  "url": "https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435",
+  "goneOn": "2026-12-13"
  },
  "hudson river trading|internship program manager": {
   "firstSeen": "2026-11-17",
@@ -14066,7 +14075,7 @@
  },
  "paccar|data scientist intern": {
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "PACCAR",
   "title": "Data Scientist Intern",
@@ -14146,7 +14155,7 @@
  },
  "caci|cybersecurity intern": {
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CACI",
   "title": "Cybersecurity Intern",
@@ -14154,7 +14163,7 @@
  },
  "samsung|architecture research engineer intern moe placement for serving at scale": {
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "Architecture Research Engineer Intern - MoE Placement for Serving at Scale",
@@ -14162,7 +14171,7 @@
  },
  "booz allen hamilton|university summer games software developer intern mclean va": {
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Booz Allen Hamilton",
   "title": "University - 2027 Summer Games Software Developer Intern - McLean - VA",
@@ -14206,7 +14215,7 @@
  },
  "anduril|business systems engineer intern": {
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Anduril",
   "title": "Business Systems Engineer Intern",
@@ -14223,7 +14232,7 @@
  },
  "goldman sachs|summer analyst intern multiple teams": {
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Goldman Sachs",
   "title": "Summer Analyst Intern - Multiple Teams",
@@ -14276,7 +14285,7 @@
  },
  "galaxy|site reliability engineer intern afton texas": {
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Galaxy",
   "title": "2027 Site Reliability Engineer Intern-Afton - Texas",
@@ -14284,7 +14293,7 @@
  },
  "kla|software applications engineering intern": {
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Software Applications Engineering Intern",
@@ -14292,7 +14301,7 @@
  },
  "samsung|intern architecture research engineer agentic ai workload characterization": {
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "Intern - Architecture Research Engineer - Agentic AI Workload Characterization",
@@ -14327,7 +14336,7 @@
  },
  "anduril|engineering systems intern": {
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Anduril",
   "title": "2027 Engineering Systems Intern",
@@ -14353,7 +14362,7 @@
  },
  "lucid motors|infotainment software intern": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "Infotainment Software Intern",
@@ -14370,7 +14379,7 @@
  },
  "honeywell|software engineer intern": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Honeywell",
   "title": "Software Engineer Intern",
@@ -14387,7 +14396,7 @@
  },
  "lucid motors|software engineer intern sdet": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "Software Engineer Intern, SDET",
@@ -14395,7 +14404,7 @@
  },
  "lucid motors|software qa engineer intern infotainment": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "Software QA Engineer Intern, Infotainment",
@@ -14403,7 +14412,7 @@
  },
  "lawrence livermore national laboratory|computing undergraduate student intern devops": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lawrence Livermore National Laboratory",
   "title": "Computing Undergraduate Student Intern, DevOps",
@@ -14429,7 +14438,7 @@
  },
  "nvidia|finance ai engineering intern": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Finance AI Engineering Intern",
@@ -14437,7 +14446,7 @@
  },
  "cadence|software engineering intern": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cadence",
   "title": "Software Engineering Intern",
@@ -14445,7 +14454,7 @@
  },
  "draftkings|data engineer intern": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "DraftKings",
   "title": "Data Engineer Intern",
@@ -14453,7 +14462,7 @@
  },
  "illinois tool works|software engineering intern": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Illinois Tool Works",
   "title": "Software Engineering Intern",
@@ -14461,7 +14470,7 @@
  },
  "lucid motors|ai ml intern vehicle infotainment": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "AI/ML Intern, Vehicle Infotainment",
@@ -14478,7 +14487,7 @@
  },
  "cadence|software engineering intern circuit simulation infrastructure": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cadence",
   "title": "Software Engineering Intern, Circuit Simulation Infrastructure",
@@ -14486,7 +14495,7 @@
  },
  "hewlett packard enterprise|ai engineering technical intern": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hewlett Packard Enterprise",
   "title": "AI Engineering Technical Intern",
@@ -14494,7 +14503,7 @@
  },
  "lucid motors|intern software qa engineer infotainment summer": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "Intern - Software QA Engineer - Infotainment - Summer 2027",
@@ -14520,7 +14529,7 @@
  },
  "ptc|full stack engineering intern cloud data management cad": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "PTC",
   "title": "Full-Stack Engineering Intern, Cloud Data Management (CAD)",
@@ -14546,7 +14555,7 @@
  },
  "nvidia|finance ai engineering intern summer": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Finance AI Engineering Intern - Summer 2027",
@@ -14581,7 +14590,7 @@
  },
  "draftkings|data engineer intern summer": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "DraftKings",
   "title": "Data Engineer Intern - Summer 2027",
@@ -14706,7 +14715,7 @@
  },
  "lucid motors|intern software engineer sdet summer": {
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "Intern - Software Engineer - SDET - Summer 2027",
@@ -14723,7 +14732,7 @@
  },
  "lucid motors|ai ml intern vehicle infotainment summer": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "AI/ML Intern - Vehicle Infotainment - Summer 2027",
@@ -14749,7 +14758,7 @@
  },
  "john deere|data analytics student intern data and analytics": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "John Deere",
   "title": "Data Analytics Student Intern - Data and Analytics",
@@ -14757,7 +14766,7 @@
  },
  "calamos|information technology research development intern": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Calamos",
   "title": "Information Technology Research Development Intern",
@@ -14765,7 +14774,7 @@
  },
  "cadence|software engineer intern circuit simulation infrastructure": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cadence",
   "title": "Software Engineer Intern - Circuit Simulation infrastructure",
@@ -14782,7 +14791,7 @@
  },
  "rivian|software engineering intern ai platform autonomy": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Rivian",
   "title": "Software Engineering Intern, AI Platform, Autonomy",
@@ -14790,7 +14799,7 @@
  },
  "john deere|data analytics student intern": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "John Deere",
   "title": "Data Analytics Student Intern",
@@ -14798,7 +14807,7 @@
  },
  "calamos|information security intern": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Calamos",
   "title": "Information Security Intern",
@@ -14806,7 +14815,7 @@
  },
  "calamos|cloud engineer intern": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Calamos",
   "title": "Cloud Engineer Intern",
@@ -14814,7 +14823,7 @@
  },
  "calamos|data engineering intern": {
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Calamos",
   "title": "Data Engineering Intern",
@@ -14858,7 +14867,7 @@
  },
  "rivian|software engineering intern ai platform autonomy summer": {
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Rivian",
   "title": "Software Engineering Intern - AI Platform - Autonomy - Summer 2027",
@@ -14929,7 +14938,7 @@
  },
  "benchling|software engineer intern": {
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Benchling",
   "title": "Software Engineer Intern",
@@ -15000,7 +15009,7 @@
  },
  "zebra|wwan cellular engineer intern": {
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Zebra Technologies",
   "title": "WWAN Cellular Engineer Intern",
@@ -15026,7 +15035,7 @@
  },
  "oscar health|software engineering intern": {
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Oscar Health",
   "title": "Software Engineering Intern",
@@ -15047,7 +15056,8 @@
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Mission Critical Networks Software Engineer Intern",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631"
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631",
+  "goneOn": "2026-12-13"
  },
  "garmin|software engineer intern real time aviation data": {
   "firstSeen": "2026-11-23",
@@ -15114,7 +15124,7 @@
  },
  "shield ai|software engineering intern": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Shield AI",
   "title": "Software Engineering Intern",
@@ -15122,7 +15132,7 @@
  },
  "illinois tool works|software or computer engineer intern": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Illinois Tool Works",
   "title": "Software or Computer Engineer Intern",
@@ -15130,7 +15140,7 @@
  },
  "oscar health|software engineer intern": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Oscar Health",
   "title": "Software Engineer Intern",
@@ -15147,7 +15157,7 @@
  },
  "rockwell automation|software engineer intern": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Rockwell Automation",
   "title": "Software Engineer Intern",
@@ -15155,7 +15165,7 @@
  },
  "juniper networks|networking cybersecurity intern": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Juniper Networks",
   "title": "Networking & Cybersecurity Intern",
@@ -15163,7 +15173,7 @@
  },
  "nvidia|developer technology intern ai": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Developer Technology Intern, AI",
@@ -15180,7 +15190,7 @@
  },
  "rockwell automation|intern software engineer": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Rockwell Automation",
   "title": "Intern - Software Engineer",
@@ -15188,7 +15198,7 @@
  },
  "samsung|software development engineer intern": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "Software Development Engineer Intern",
@@ -15223,7 +15233,7 @@
  },
  "samsung|data engineer intern": {
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "Data Engineer Intern",
@@ -15267,7 +15277,7 @@
  },
  "samsung|llm inference acceleration architecture intern moe attention ffn disaggregation": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "LLM Inference Acceleration Architecture Intern - Moe & Attention-FFN Disaggregation",
@@ -15275,7 +15285,7 @@
  },
  "charles schwab|treasury modeling intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Charles Schwab",
   "title": "Treasury Modeling Intern",
@@ -15283,7 +15293,7 @@
  },
  "sambanova|runtime engineer intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "SambaNova",
   "title": "Runtime Engineer Intern",
@@ -15300,7 +15310,7 @@
  },
  "hewlett packard enterprise|cloud security engagement intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hewlett Packard Enterprise",
   "title": "Cloud Security Engagement Intern",
@@ -15308,7 +15318,7 @@
  },
  "nvidia|software engineering intern simulation technology": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Software Engineering Intern, Simulation Technology",
@@ -15316,7 +15326,7 @@
  },
  "sambanova|ai performance engineer intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "SambaNova",
   "title": "AI Performance Engineer Intern",
@@ -15324,7 +15334,7 @@
  },
  "nasdaq|data engineering intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Nasdaq",
   "title": "Data Engineering Intern",
@@ -15332,7 +15342,7 @@
  },
  "sambanova|ml infrastructure engineer intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "SambaNova",
   "title": "ML Infrastructure Engineer Intern",
@@ -15340,7 +15350,7 @@
  },
  "sambanova|cloud platform engineer intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "SambaNova",
   "title": "Cloud Platform Engineer Intern",
@@ -15348,7 +15358,7 @@
  },
  "sambanova|machine learning engineer intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "SambaNova",
   "title": "Machine Learning Engineer Intern",
@@ -15356,7 +15366,7 @@
  },
  "coinbase|security engineer intern": {
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Coinbase",
   "title": "Security Engineer Intern",
@@ -15400,7 +15410,7 @@
  },
  "veeva|software engineer intern": {
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Veeva",
   "title": "Software Engineer Intern",
@@ -15417,7 +15427,7 @@
  },
  "sambanova|dft engineer intern": {
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "SambaNova",
   "title": "DFT Engineer Intern",
@@ -15425,7 +15435,7 @@
  },
  "asml|internship software engineer": {
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Internship - Software Engineer",
@@ -15437,11 +15447,12 @@
   "bucket": "ask",
   "company": "ASML",
   "title": "Internship-Timing and Energy Software",
-  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478"
+  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478",
+  "goneOn": "2026-12-13"
  },
  "sambanova|cloud platform engineer intern san jose": {
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "SambaNova",
   "title": "Cloud Platform Engineer Intern - San Jose",
@@ -15467,7 +15478,7 @@
  },
  "shield ai|summer intern x bat engineering avionics 5923": {
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Shield AI",
   "title": "2027 Summer Intern - X-BAT Engineering Avionics - 5923",
@@ -15484,7 +15495,7 @@
  },
  "asml|software engineer intern": {
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Software Engineer Intern",
@@ -15501,7 +15512,7 @@
  },
  "asml|timing and energy software intern": {
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Timing and Energy Software Intern",
@@ -15509,7 +15520,7 @@
  },
  "asml|data ai intern controls": {
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Data & AI Intern, Controls",
@@ -15535,7 +15546,7 @@
  },
  "lockheed martin|software engineering intern": {
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "Software Engineering Intern",
@@ -15552,7 +15563,7 @@
  },
  "general dynamics|artificial intelligence machine learning software development and engineer intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
@@ -15560,7 +15571,7 @@
  },
  "nvidia|finance ai engineer intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Finance AI Engineer Intern",
@@ -15568,7 +15579,7 @@
  },
  "nvidia|software engineer intern simulation technology": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Software Engineer Intern, Simulation Technology",
@@ -15576,7 +15587,7 @@
  },
  "nvidia|developer technology intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Developer Technology Intern",
@@ -15584,7 +15595,7 @@
  },
  "kla|computational electromagnetics intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Computational & Electromagnetics Intern",
@@ -15592,7 +15603,7 @@
  },
  "kla|software applications engineer intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Software Applications Engineer Intern",
@@ -15600,7 +15611,7 @@
  },
  "kla|prolith applications intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "PROLITH Applications Intern",
@@ -15626,7 +15637,7 @@
  },
  "state street|software engineer intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "State Street",
   "title": "Software Engineer Intern",
@@ -15670,7 +15681,7 @@
  },
  "marvell|ai infrastructure engineer intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Marvell",
   "title": "AI Infrastructure Engineer Intern",
@@ -15696,7 +15707,7 @@
  },
  "applied materials|data analyst intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Applied Materials",
   "title": "Data Analyst Intern",
@@ -15713,7 +15724,7 @@
  },
  "citi|markets analyst intern quantitative analysis": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Citi",
   "title": "Markets Analyst Intern - Quantitative Analysis",
@@ -15739,7 +15750,7 @@
  },
  "ptc|performance engineer intern": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "PTC",
   "title": "Performance Engineer Intern",
@@ -15747,7 +15758,7 @@
  },
  "ptc|full stack engineer intern cloud data management cad": {
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "PTC",
   "title": "Full-Stack Engineer Intern - Cloud Data Management - CAD",
@@ -15782,7 +15793,7 @@
  },
  "micron|product development ai intern": {
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Micron",
   "title": "Product Development AI Intern",
@@ -15808,7 +15819,7 @@
  },
  "t mobile|summer database platform engineering site reliability engineering sre internship": {
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "Summer 2027 Database Platform Engineering Site Reliability Engineering - SRE - Internship",
@@ -15834,7 +15845,7 @@
  },
  "abb|ai engineering business systems intern summer": {
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ABB",
   "title": "AI Engineering - Business Systems Intern- Summer 2027",
@@ -15842,7 +15853,7 @@
  },
  "abb|ai engineering erp intern summer": {
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ABB",
   "title": "AI Engineering - ERP Intern- Summer 2027",
@@ -15913,7 +15924,7 @@
  },
  "docusign|product manager intern abuse protection": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "DocuSign",
   "title": "Product Manager Intern - Abuse Protection",
@@ -15930,7 +15941,7 @@
  },
  "keysight|signal monitoring signal intelligence intern": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Keysight",
   "title": "Signal Monitoring & Signal Intelligence Intern",
@@ -15938,7 +15949,7 @@
  },
  "keysight|applied ai intern rag agents": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Keysight",
   "title": "Applied AI Intern - RAG & Agents",
@@ -15964,7 +15975,7 @@
  },
  "amazon|software developer engineer intern": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Amazon",
   "title": "Software Developer Engineer Intern",
@@ -16017,7 +16028,7 @@
  },
  "rtx|software development intern": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Software Development Intern",
@@ -16025,7 +16036,7 @@
  },
  "cisco|data engineer i intern": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cisco",
   "title": "Data Engineer I Intern",
@@ -16033,7 +16044,7 @@
  },
  "keysight|r d software engineer intern ai developer tooling": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Keysight",
   "title": "R&D Software Engineer Intern, AI Developer Tooling",
@@ -16041,7 +16052,7 @@
  },
  "anduril|business systems engineer intern aes": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Anduril",
   "title": "Business Systems Engineer Intern, AES",
@@ -16049,7 +16060,7 @@
  },
  "at and t|cybersecurity intern": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "AT&T",
   "title": "Cybersecurity Intern",
@@ -16066,7 +16077,7 @@
  },
  "micron|intern product development ai": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Micron",
   "title": "Intern - Product Development AI",
@@ -16074,7 +16085,7 @@
  },
  "genentech|summer intern ai for drug discovery": {
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "Summer Intern - AI for Drug Discovery",
@@ -16221,11 +16232,12 @@
   "bucket": "ask",
   "company": "ASML",
   "title": "Data Scientist Intern",
-  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462"
+  "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462",
+  "goneOn": "2026-12-13"
  },
  "philips|upstream product management intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Philips",
   "title": "Upstream Product Management Intern",
@@ -16233,7 +16245,7 @@
  },
  "piper sandler|data engineering intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Piper Sandler",
   "title": "Data Engineering Intern",
@@ -16241,7 +16253,7 @@
  },
  "activision blizzard|data platform engineering intern data platform engineering": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Activision Blizzard",
   "title": "Data Platform Engineering Intern - Data Platform Engineering",
@@ -16249,7 +16261,7 @@
  },
  "transunion|data science and analytics intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TransUnion",
   "title": "Data Science and Analytics Intern",
@@ -16257,12 +16269,11 @@
  },
  "cme|quantitative data ai analytics intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CME Group",
   "title": "Quantitative Data & AI Analytics Intern",
-  "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061",
-  "goneOn": "2026-12-12"
+  "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061"
  },
  "genentech|ai for drug discovery intern ai for drug discovery aidd": {
   "firstSeen": "2026-12-02",
@@ -16275,7 +16286,7 @@
  },
  "transunion|data analyst intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TransUnion",
   "title": "Data Analyst Intern",
@@ -16292,12 +16303,11 @@
  },
  "nvidia|ai and quant devtech engineering intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "AI and Quant Devtech Engineering Intern",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
-  "goneOn": "2026-12-12"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517"
  },
  "state street|agentic ai engineer intern": {
   "firstSeen": "2026-12-02",
@@ -16328,12 +16338,11 @@
  },
  "cadence|software engineer intern circuit simulation": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cadence",
   "title": "Software Engineer Intern - Circuit Simulation",
-  "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251",
-  "goneOn": "2026-12-12"
+  "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251"
  },
  "mckesson|cmm technology intern": {
   "firstSeen": "2026-12-02",
@@ -16346,7 +16355,7 @@
  },
  "asml|data analyst intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Data Analyst Intern",
@@ -16354,7 +16363,7 @@
  },
  "analog devices|robot learning engineer intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Analog Devices",
   "title": "Robot Learning Engineer Intern",
@@ -16362,7 +16371,7 @@
  },
  "regeneron|environment intern health safety training analytics": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Regeneron",
   "title": "Environment Intern - Health & Safety Training & Analytics",
@@ -16370,7 +16379,7 @@
  },
  "regeneron|workplace strategy planning analytics intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Regeneron",
   "title": "Workplace Strategy & Planning Analytics Intern",
@@ -16378,16 +16387,15 @@
  },
  "hewlett packard enterprise|ai enablement intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hewlett Packard Enterprise",
   "title": "AI Enablement Intern",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---AI-Enablement-Intern_1217939",
-  "goneOn": "2026-12-12"
+  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---AI-Enablement-Intern_1217939"
  },
  "leidos|software developer intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Leidos",
   "title": "Software Developer Intern",
@@ -16395,7 +16403,7 @@
  },
  "cvs health|store brands corporate internship": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CVS Health",
   "title": "Store Brands Corporate Internship",
@@ -16412,7 +16420,7 @@
  },
  "nike|computational materials innovation intern apparel innovation": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Nike",
   "title": "Computational Materials Innovation Intern - Apparel - Innovation",
@@ -16420,7 +16428,7 @@
  },
  "samsung|5g vran automation intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "5G vRAN Automation Intern",
@@ -16428,7 +16436,7 @@
  },
  "genentech|software engineer intern robotics lab automation": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "Software Engineer Intern, Robotics Lab Automation",
@@ -16436,12 +16444,11 @@
  },
  "travelers|data science leadership development program intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Travelers",
   "title": "Data Science Leadership Development Program Intern",
-  "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
-  "goneOn": "2026-12-12"
+  "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1"
  },
  "voya|summer student intern risk analytics and reporting": {
   "firstSeen": "2026-12-02",
@@ -16454,7 +16461,7 @@
  },
  "asml|ai computational science intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "AI & Computational Science Intern",
@@ -16462,7 +16469,7 @@
  },
  "roche|computational science intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Roche",
   "title": "Computational Science Intern",
@@ -16470,7 +16477,7 @@
  },
  "zebra|product management intern gen ai": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Zebra Technologies",
   "title": "Product Management Intern, Gen AI",
@@ -16478,7 +16485,7 @@
  },
  "state street|enterprise risk management interest rate risk intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "State Street",
   "title": "Enterprise Risk Management – Interest Rate Risk Intern",
@@ -16486,7 +16493,7 @@
  },
  "blackrock|cuny sophomore intern technology data analytics modeling": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "BlackRock",
   "title": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
@@ -16494,7 +16501,7 @@
  },
  "asml|virtual training simulation engineering intern virtual training development": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Virtual Training Simulation Engineering Intern - Virtual Training Development",
@@ -16502,11 +16509,11 @@
  },
  "proofpoint|software engineer intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Proofpoint",
   "title": "Software Engineer Intern",
-  "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069"
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093"
  },
  "centene|data analyst intern": {
   "firstSeen": "2026-12-02",
@@ -16537,7 +16544,7 @@
  },
  "ge|enterprise optimization intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "GE",
   "title": "Enterprise Optimization Intern",
@@ -16554,7 +16561,7 @@
  },
  "tesla|manufacturing test and engineering software intern manufacturing test engineering software": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Tesla",
   "title": "Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software",
@@ -16571,7 +16578,7 @@
  },
  "vanguard|investment management fintech strategies intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Vanguard",
   "title": "Investment Management Fintech Strategies Intern",
@@ -16588,7 +16595,7 @@
  },
  "asml|operational efficiency engineer intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Operational Efficiency Engineer Intern",
@@ -16627,11 +16634,12 @@
   "bucket": "ask",
   "company": "Cboe",
   "title": "DevOps Intern",
-  "url": "https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/Overland-Park-OPX/Trade-Desk-Intern_R-4659"
+  "url": "https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/Overland-Park-OPX/Trade-Desk-Intern_R-4659",
+  "goneOn": "2026-12-13"
  },
  "activision blizzard|game systems engineering intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Activision Blizzard",
   "title": "Game Systems Engineering Intern",
@@ -16639,7 +16647,7 @@
  },
  "leidos|cybersecurity intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Leidos",
   "title": "Cybersecurity Intern",
@@ -16647,7 +16655,7 @@
  },
  "transunion|data science analytics intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TransUnion",
   "title": "Data Science & Analytics Intern",
@@ -16655,16 +16663,15 @@
  },
  "activision blizzard|data platform engineering intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Activision Blizzard",
   "title": "Data Platform Engineering Intern",
-  "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358",
-  "goneOn": "2026-12-12"
+  "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358"
  },
  "trimble|ai software developer engineer in test intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Trimble",
   "title": "AI Software Developer Engineer in Test Intern",
@@ -16672,7 +16679,7 @@
  },
  "general motors|software verification engineer intern av ai platform": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Motors",
   "title": "Software Verification Engineer Intern, AV/AI Platform",
@@ -16680,7 +16687,7 @@
  },
  "genentech|service data and analytics intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "Service Data and Analytics Intern",
@@ -16688,7 +16695,7 @@
  },
  "activision blizzard|site reliability engineering intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Activision Blizzard",
   "title": "Site Reliability Engineering Intern",
@@ -16696,7 +16703,7 @@
  },
  "tiktok|software engineer intern cis": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TikTok",
   "title": "Software Engineer Intern, CIS",
@@ -16704,7 +16711,7 @@
  },
  "caterpillar|information technology intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Caterpillar",
   "title": "Information Technology Intern",
@@ -16712,7 +16719,7 @@
  },
  "cme|cyber defense monitoring intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CME Group",
   "title": "Cyber Defense Monitoring Intern",
@@ -16720,7 +16727,7 @@
  },
  "caci|digital signal processing intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CACI",
   "title": "Digital Signal Processing Intern",
@@ -16728,7 +16735,7 @@
  },
  "lucid motors|it infrastructure intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "IT Infrastructure Intern",
@@ -16736,7 +16743,7 @@
  },
  "centene|undergraduate software engineer intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Centene",
   "title": "Undergraduate Software Engineer Intern",
@@ -16744,7 +16751,7 @@
  },
  "centene|undergraduate security engineering intern ai automation": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Centene",
   "title": "Undergraduate Security Engineering Intern, AI & Automation",
@@ -16752,7 +16759,7 @@
  },
  "centene|undergraduate firewall security engineer intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Centene",
   "title": "Undergraduate Firewall Security Engineer Intern",
@@ -16760,7 +16767,7 @@
  },
  "centene|undergraduate ai security security architecture intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Centene",
   "title": "Undergraduate AI Security & Security Architecture Intern",
@@ -16768,7 +16775,7 @@
  },
  "centene|undergraduate data analyst intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Centene",
   "title": "Undergraduate Data Analyst Intern",
@@ -16776,7 +16783,7 @@
  },
  "motorola solutions|soc analyst intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "SOC Analyst Intern",
@@ -16784,7 +16791,7 @@
  },
  "t mobile|ai platform engineering intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "AI Platform Engineering Intern",
@@ -16792,7 +16799,7 @@
  },
  "proofpoint|software engineering intern agentic security": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Proofpoint",
   "title": "Software Engineering Intern, Agentic Security",
@@ -16800,7 +16807,7 @@
  },
  "samsung|ai storage systems engineering intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "AI Storage Systems Engineering Intern",
@@ -16808,7 +16815,7 @@
  },
  "verition|technology intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Verition",
   "title": "Technology Intern",
@@ -16816,7 +16823,7 @@
  },
  "john deere|part time student intern data science and analytics": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "John Deere",
   "title": "Part-Time Student Intern, Data Science and Analytics",
@@ -16824,7 +16831,7 @@
  },
  "nvidia|developer relationship management intern nvidia drive automotive summer": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027",
@@ -16850,7 +16857,7 @@
  },
  "kla|software quality engineering intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Software Quality Engineering Intern",
@@ -16876,7 +16883,7 @@
  },
  "cadence|software engineering intern circuit simulation": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cadence",
   "title": "Software Engineering Intern - Circuit Simulation",
@@ -16893,7 +16900,7 @@
  },
  "nvidia|ai and quant devtech engineering intern summer": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "AI and Quant DevTech Engineering Intern - Summer 2027",
@@ -16901,7 +16908,7 @@
  },
  "samsung|intern ai storage systems engineering": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "Intern - AI Storage Systems Engineering",
@@ -16909,7 +16916,7 @@
  },
  "hartford|intern model ai risk management": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "The Hartford",
   "title": "Intern - Model & AI Risk Management",
@@ -16926,7 +16933,7 @@
  },
  "asml|internship ai computational science virtual source": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Internship: AI & Computational Science- Virtual Source",
@@ -16943,7 +16950,7 @@
  },
  "travelers|data science leadership development program dsldp intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Travelers",
   "title": "Data Science Leadership Development Program - DSLDP Intern",
@@ -16964,7 +16971,8 @@
   "bucket": "ask",
   "company": "ASML",
   "title": "Internship - Data Analyst",
-  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833"
+  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833",
+  "goneOn": "2026-12-13"
  },
  "genentech|summer intern ai for drug discovery aidd": {
   "firstSeen": "2026-12-02",
@@ -16977,7 +16985,7 @@
  },
  "hewlett packard enterprise|hpe labs business analyst intern ai and data science": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hewlett Packard Enterprise",
   "title": "HPE Labs - Business Analyst Intern - AI and Data Science",
@@ -16994,7 +17002,7 @@
  },
  "transunion|data science analytics internship summer": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TransUnion",
   "title": "Data Science & Analytics Internship - Summer 2027",
@@ -17002,7 +17010,7 @@
  },
  "marsh mclennan|data science intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Marsh McLennan",
   "title": "Data Science Intern",
@@ -17010,7 +17018,7 @@
  },
  "hewlett packard enterprise|hpe labs ai enablement intern": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hewlett Packard Enterprise",
   "title": "HPE Labs - AI Enablement Intern",
@@ -17018,7 +17026,7 @@
  },
  "robinhood|capital markets intern summer": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Robinhood",
   "title": "Capital Markets Intern (Summer 2027)",
@@ -17026,7 +17034,7 @@
  },
  "robinhood|investor relations intern summer": {
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Robinhood",
   "title": "Investor Relations Intern (Summer 2027)",
@@ -17052,7 +17060,7 @@
  },
  "hartford|model ai risk management intern": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "The Hartford",
   "title": "Model & AI Risk Management Intern",
@@ -17060,7 +17068,7 @@
  },
  "m and t bank|technology intern": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "M&T Bank",
   "title": "Technology Intern",
@@ -17068,7 +17076,7 @@
  },
  "state street|liquidity product intern liquidity product team": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "State Street",
   "title": "Liquidity Product Intern - Liquidity Product Team",
@@ -17076,7 +17084,7 @@
  },
  "rtx|engineer intern agile software development": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Engineer Intern - Agile Software Development",
@@ -17084,7 +17092,7 @@
  },
  "tesla|cae engineer intern drive systems": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Tesla",
   "title": "CAE Engineer Intern - Drive Systems",
@@ -17092,7 +17100,7 @@
  },
  "bloomberg industry|engineer intern ai enablement": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bloomberg Industry Group",
   "title": "Engineer Intern - AI Enablement",
@@ -17100,7 +17108,7 @@
  },
  "atlassian|financial data analyst intern": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Atlassian",
   "title": "Financial Data Analyst Intern",
@@ -17108,7 +17116,7 @@
  },
  "kla|computer vision algorithm engineering intern": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Computer Vision / Algorithm Engineering Intern",
@@ -17116,7 +17124,7 @@
  },
  "t mobile|software engineering intern": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "Software Engineering Intern",
@@ -17133,7 +17141,7 @@
  },
  "roche|product definition intern multiple teams": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Roche",
   "title": "Product Definition Intern - Multiple Teams",
@@ -17150,7 +17158,7 @@
  },
  "eli lilly|technology intern": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Eli Lilly",
   "title": "Technology Intern",
@@ -17167,7 +17175,7 @@
  },
  "palantir|forward deployed software engineer intern us government": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Palantir",
   "title": "Forward Deployed Software Engineer Intern, US Government",
@@ -17184,7 +17192,7 @@
  },
  "samsung|architecture research engineer intern agentic ai workload characterization": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "Architecture Research Engineer Intern, Agentic AI Workload Characterization",
@@ -17192,7 +17200,7 @@
  },
  "calamos|information technology research and development intern": {
   "firstSeen": "2026-12-03",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Calamos",
   "title": "Information Technology Research and Development Intern",
@@ -17272,7 +17280,7 @@
  },
  "general dynamics|software development intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Software Development Intern",
@@ -17298,7 +17306,7 @@
  },
  "kla|scanning electron microscopy digital twin intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Scanning Electron Microscopy Digital Twin Intern",
@@ -17306,7 +17314,7 @@
  },
  "kla|machine learning ai intern physics informed modeling of wafer shape and": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
@@ -17323,7 +17331,7 @@
  },
  "elevance health|behavioral health product management intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Elevance Health",
   "title": "Behavioral Health Product Management Intern",
@@ -17331,7 +17339,7 @@
  },
  "hyundai|adas software engineer intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hyundai",
   "title": "ADAS Software Engineer Intern",
@@ -17343,11 +17351,12 @@
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Technical Writer / Data Analytics Analyst Intern",
-  "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170"
+  "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170",
+  "goneOn": "2026-12-13"
  },
  "cambridge associates|data science ai engineer intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cambridge Associates",
   "title": "Data Science & AI Engineer Intern",
@@ -17355,7 +17364,7 @@
  },
  "motorola solutions|data scientist intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Data Scientist Intern",
@@ -17363,7 +17372,7 @@
  },
  "tesla|software engineer intern robotaxi": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Tesla",
   "title": "Software Engineer Intern - Robotaxi",
@@ -17371,7 +17380,7 @@
  },
  "keysight|machine learning engineer intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Keysight",
   "title": "Machine Learning Engineer Intern",
@@ -17379,7 +17388,7 @@
  },
  "bloomberg industry|engineering intern news automation": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bloomberg Industry Group",
   "title": "Engineering Intern - News Automation",
@@ -17400,11 +17409,12 @@
   "bucket": "ask",
   "company": "HP",
   "title": "Software and Engineering Intern, Imaging and Print",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142"
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142",
+  "goneOn": "2026-12-13"
  },
  "ge|digital systems engineering intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "GE",
   "title": "Digital Systems Engineering Intern",
@@ -17412,7 +17422,7 @@
  },
  "illinois tool works|software engineering intern pws": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Illinois Tool Works",
   "title": "Software Engineering Intern, PWS",
@@ -17420,7 +17430,7 @@
  },
  "amazon|software engineering intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Amazon",
   "title": "Software Engineering Intern",
@@ -17428,7 +17438,7 @@
  },
  "visa|associate cybersecurity engineer intern": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Visa",
   "title": "Associate Cybersecurity Engineer Intern",
@@ -17481,7 +17491,7 @@
  },
  "bloomberg industry|engineering intern ai enablement": {
   "firstSeen": "2026-12-04",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bloomberg Industry Group",
   "title": "Engineering Intern - AI Enablement",
@@ -17534,7 +17544,7 @@
  },
  "cme|data analytics intern": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CME Group",
   "title": "Data & Analytics Intern",
@@ -17542,7 +17552,7 @@
  },
  "teza|quantitative research intern": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Teza Technologies",
   "title": "Quantitative Research Intern",
@@ -17550,7 +17560,7 @@
  },
  "asml|repair and reuse database intern": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Repair and Reuse Database Intern",
@@ -17558,7 +17568,7 @@
  },
  "general motors|ai acceleration engineering intern": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Motors",
   "title": "AI Acceleration Engineering Intern",
@@ -17575,7 +17585,7 @@
  },
  "applied materials|product line management intern": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Applied Materials",
   "title": "Product Line Management Intern",
@@ -17583,7 +17593,7 @@
  },
  "nvidia|agentic ai engineer intern summer": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "NVIDIA",
   "title": "Agentic AI Engineer Intern - Summer 2027",
@@ -17591,7 +17601,7 @@
  },
  "roche|computational science and informatics intern computational science and informatics pathology lab solution": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Roche",
   "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
@@ -17599,21 +17609,19 @@
  },
  "carrier|digital technology intern": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Carrier",
   "title": "Digital Technology Intern",
-  "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Intern---Summer_30222631",
-  "goneOn": "2026-12-12"
+  "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Intern---Summer_30222631"
  },
  "general dynamics|security technical intern": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Security Technical Intern",
-  "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1",
-  "goneOn": "2026-12-12"
+  "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1"
  },
  "t mobile|summer software engineering ai data intelligence internship": {
   "firstSeen": "2026-12-05",
@@ -17621,7 +17629,8 @@
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "Summer 2027 Software Engineering - AI & Data Intelligence Internship",
-  "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
+  "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+  "goneOn": "2026-12-13"
  },
  "t mobile|summer software engineering intern": {
   "firstSeen": "2026-12-05",
@@ -17643,7 +17652,7 @@
  },
  "rtx|engineering intern summer agile software development onsite": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Engineering Intern Summer 2027 - Agile Software Development - Onsite",
@@ -17651,7 +17660,7 @@
  },
  "general motors|summer intern ai acceleration engineering": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Motors",
   "title": "2027 Summer Intern - AI Acceleration Engineering",
@@ -17668,7 +17677,7 @@
  },
  "keysight|machine learning engineer internship": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Keysight",
   "title": "Machine Learning Engineer - Internship",
@@ -17676,7 +17685,7 @@
  },
  "cambridge associates|data science ai engineer internship program": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cambridge Associates",
   "title": "Data Science & AI Engineer Internship Program",
@@ -17684,7 +17693,7 @@
  },
  "motorola solutions|data scientist intern summer internship program": {
   "firstSeen": "2026-12-05",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Data Scientist Intern - Summer 2027 Internship Program",
@@ -17764,7 +17773,7 @@
  },
  "iheartmedia|digital product management intern": {
   "firstSeen": "2026-12-06",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "iHeartMedia",
   "title": "Digital Product Management Intern",
@@ -17772,7 +17781,7 @@
  },
  "kla|materials science data analytics r d intern": {
   "firstSeen": "2026-12-06",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Materials Science & Data Analytics R&D Intern",
@@ -17969,7 +17978,7 @@
  },
  "rtx|statistics data analytics intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Statistics & Data Analytics Intern",
@@ -17977,7 +17986,7 @@
  },
  "kla|ai and machine learning engineering intern multiple teams": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
@@ -17985,7 +17994,7 @@
  },
  "costar|product intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CoStar Group",
   "title": "Product Intern",
@@ -17993,7 +18002,7 @@
  },
  "textron|software engineer 1 intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Textron",
   "title": "Software Engineer 1 Intern",
@@ -18001,7 +18010,7 @@
  },
  "abbvie|rdqa external partner oversight intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "AbbVie",
   "title": "RDQA External Partner Oversight Intern",
@@ -18009,7 +18018,7 @@
  },
  "pnc|product innovation intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "PNC",
   "title": "Product Innovation Intern",
@@ -18017,7 +18026,7 @@
  },
  "pnc|data modeling and analytics intern modeling": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "PNC",
   "title": "Data, Modeling, and Analytics Intern - Modeling",
@@ -18025,7 +18034,7 @@
  },
  "ally|technology intern software engineering": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Ally",
   "title": "Technology Intern, Software Engineering",
@@ -18033,7 +18042,7 @@
  },
  "bristol myers squibb|deep learning foundation models for drug discovery intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bristol Myers Squibb",
   "title": "Deep Learning & Foundation Models for Drug Discovery Intern",
@@ -18041,7 +18050,7 @@
  },
  "northrop grumman|ai and data analyst intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Northrop Grumman",
   "title": "AI and Data Analyst Intern",
@@ -18049,7 +18058,7 @@
  },
  "proofpoint|ai engineer intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Proofpoint",
   "title": "AI Engineer Intern",
@@ -18057,7 +18066,7 @@
  },
  "pinterest|software engineer intern ai enablement": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Pinterest",
   "title": "Software Engineer Intern, AI Enablement",
@@ -18074,7 +18083,7 @@
  },
  "oracle|oci intern conversion undergrad software engineer full time nashville tn summer": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Oracle",
   "title": "OCI Intern Conversion - Undergrad Software Engineer Full-Time - Nashville - TN - Summer 2027",
@@ -18082,20 +18091,19 @@
  },
  "microsoft|applied scientist internship opportunities turing": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Microsoft",
   "title": "Applied Scientist: Internship Opportunities - Turing",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
-  "goneOn": "2026-12-12"
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150"
  },
  "kla|ai ml engineering intern model evaluation scalability agentic ai": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "AI/ML Engineering Intern - Model Evaluation - Scalability & Agentic AI",
-  "url": "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389"
+  "url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1"
  },
  "microsoft|software engineer fullstack product web + services intern opportunities for university students": {
   "firstSeen": "2026-12-08",
@@ -18126,7 +18134,7 @@
  },
  "jpmorgan chase|quantitative research markets summer internship analyst united states": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "JPMorgan Chase",
   "title": "2027 Quantitative Research – Markets – Summer Internship - Analyst – United States",
@@ -18152,7 +18160,7 @@
  },
  "bristol myers squibb|agentic ai enterprise workflow automation intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bristol Myers Squibb",
   "title": "Agentic AI & Enterprise Workflow Automation Intern",
@@ -18160,7 +18168,7 @@
  },
  "bristol myers squibb|spatial omics data platform ai agents intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bristol Myers Squibb",
   "title": "Spatial Omics Data Platform & AI Agents Intern",
@@ -18168,7 +18176,7 @@
  },
  "tiktok|software engineer intern infrastructure distributed storage": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TikTok",
   "title": "Software Engineer Intern - Infrastructure Distributed Storage",
@@ -18176,7 +18184,7 @@
  },
  "samsung|generative ai software engineer intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Samsung",
   "title": "Generative AI Software Engineer Intern",
@@ -18184,7 +18192,7 @@
  },
  "lucid motors|it ai engineering intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "IT AI Engineering Intern",
@@ -18192,7 +18200,7 @@
  },
  "keysight|ai and business analytics intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Keysight",
   "title": "AI and Business Analytics Intern",
@@ -18200,7 +18208,7 @@
  },
  "leidos|site reliability engineering metrics analyst intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Leidos",
   "title": "Site Reliability Engineering Metrics Analyst Intern",
@@ -18208,7 +18216,7 @@
  },
  "booz allen hamilton|corporate growth ai data intelligence intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Booz Allen Hamilton",
   "title": "Corporate Growth AI & Data Intelligence Intern",
@@ -18216,7 +18224,7 @@
  },
  "leidos|data engineer intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Leidos",
   "title": "Data Engineer Intern",
@@ -18224,7 +18232,7 @@
  },
  "waymo|machine learning engineer intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Waymo",
   "title": "Machine Learning Engineer Intern",
@@ -18232,7 +18240,7 @@
  },
  "abbvie|global patient safety advanced capabilities ai acceleration intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "AbbVie",
   "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
@@ -18240,7 +18248,7 @@
  },
  "microsoft|information security engineering intern detection and response": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Microsoft",
   "title": "Information Security Engineering Intern, Detection and Response",
@@ -18266,15 +18274,15 @@
  },
  "lockheed martin|software engineer oop intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "Software Engineer - OOP - Intern",
-  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226317"
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226120"
  },
  "lockheed martin|software engineer cyber information systems intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "Software Engineer - Cyber/Information Systems - Intern",
@@ -18291,16 +18299,15 @@
  },
  "asml|internship production data analyst": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Internship - Production Data Analyst",
-  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884",
-  "goneOn": "2026-12-12"
+  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884"
  },
  "bristol myers squibb|agentic ai knowledge graphs intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bristol Myers Squibb",
   "title": "Agentic AI & Knowledge Graphs Intern",
@@ -18312,11 +18319,12 @@
   "bucket": "ask",
   "company": "Northrop Grumman",
   "title": "2027 AI and Data Analyst Intern - Falls Church VA",
-  "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262"
+  "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262",
+  "goneOn": "2026-12-13"
  },
  "proofpoint|ai platform engineer intern enterprise ai enablement": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Proofpoint",
   "title": "AI Platform Engineer Intern, Enterprise AI Enablement",
@@ -18324,16 +18332,15 @@
  },
  "proofpoint|ai program intern": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Proofpoint",
   "title": "AI Program Intern",
-  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/AI-Program-Intern_R15095-1",
-  "goneOn": "2026-12-12"
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/AI-Program-Intern_R15095-1"
  },
  "rtx|statistics data analytics intern summer": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Statistics & Data Analytics Intern - Summer 2027",
@@ -18345,7 +18352,8 @@
   "bucket": "ask",
   "company": "RTX",
   "title": "Engine Diagnostics Analytics and Data Engineer - Intern Summer 2027 - Onsite/Remote",
-  "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
+  "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+  "goneOn": "2026-12-13"
  },
  "intel|automation and servicenow intern": {
   "firstSeen": "2026-12-08",
@@ -18385,7 +18393,7 @@
  },
  "tesla|software engineer intern engineering automation software engineer vehicle engineering": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Tesla",
   "title": "Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering",
@@ -18393,7 +18401,7 @@
  },
  "t mobile|product owner intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "Product Owner Intern",
@@ -18401,7 +18409,7 @@
  },
  "tesla|automated diagnostics intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Tesla",
   "title": "Automated Diagnostics Intern",
@@ -18409,7 +18417,7 @@
  },
  "amgen|r d business insights performance intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Amgen",
   "title": "R&D Business Insights & Performance Intern",
@@ -18417,7 +18425,7 @@
  },
  "geico|tdp software and ai intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "GEICO",
   "title": "TDP Software and AI Intern",
@@ -18425,7 +18433,7 @@
  },
  "emerson|cloud software engineer intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Emerson",
   "title": "Cloud Software Engineer Intern",
@@ -18433,7 +18441,7 @@
  },
  "booz allen hamilton|systems engineer intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Booz Allen Hamilton",
   "title": "Systems Engineer Intern",
@@ -18441,7 +18449,7 @@
  },
  "general motors|summer intern research and development connected experience and agentic systems research": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Motors",
   "title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
@@ -18449,7 +18457,7 @@
  },
  "sanofi|operational excellence digital analytics co op": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Sanofi",
   "title": "Operational Excellence Digital Analytics Co-op",
@@ -18457,16 +18465,15 @@
  },
  "booz allen hamilton|software developer intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Booz Allen Hamilton",
   "title": "Software Developer Intern",
-  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033",
-  "goneOn": "2026-12-12"
+  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033"
  },
  "genentech|fall intern multiple teams": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "2027 Fall Intern - Multiple Teams",
@@ -18474,7 +18481,7 @@
  },
  "lowes|data analytics intern merchandising trend development": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lowe's",
   "title": "Data Analytics Intern - Merchandising - Trend Development",
@@ -18482,7 +18489,7 @@
  },
  "lowes|data analytics analytics intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lowe's",
   "title": "Data Analytics & Analytics Intern",
@@ -18490,7 +18497,7 @@
  },
  "roche|rds sequencing network intern sequencing software chapter": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Roche",
   "title": "RDS Sequencing Network Intern - Sequencing Software Chapter",
@@ -18498,7 +18505,7 @@
  },
  "stifel|data analyst intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Stifel",
   "title": "Data Analyst Intern",
@@ -18506,7 +18513,7 @@
  },
  "baird|finance data analytics intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Baird",
   "title": "Finance Data & Analytics Intern",
@@ -18514,7 +18521,7 @@
  },
  "motorola solutions|edge ai engineer intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Edge AI Engineer Intern",
@@ -18522,7 +18529,7 @@
  },
  "motorola solutions|audio software engineering intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Audio Software Engineering Intern",
@@ -18530,7 +18537,7 @@
  },
  "stifel|data analyst intern summer": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Stifel",
   "title": "Data Analyst Intern - Summer 2027",
@@ -18547,7 +18554,7 @@
  },
  "waymo|software engineer intern multiple teams": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Waymo",
   "title": "Software Engineer Intern - Multiple Teams",
@@ -18555,7 +18562,7 @@
  },
  "asml|algorithm deep learning intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Algorithm/Deep Learning Intern",
@@ -18563,7 +18570,7 @@
  },
  "astrazeneca|research assistant intern ai drug discovery in preclinical hematology": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "AstraZeneca",
   "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
@@ -18571,7 +18578,7 @@
  },
  "t mobile|software engineering intern ai data intelligence": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "Software Engineering Intern, AI & Data Intelligence",
@@ -18588,7 +18595,7 @@
  },
  "waymo|infrastructure software engineer intern simulation": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Waymo",
   "title": "Infrastructure Software Engineer Intern, Simulation",
@@ -18596,7 +18603,7 @@
  },
  "lucid motors|it salesforce engineering intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "IT Salesforce Engineering Intern",
@@ -18604,24 +18611,23 @@
  },
  "asml|internship devops ai engineer": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Internship - DevOps AI Engineer",
-  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311",
-  "goneOn": "2026-12-12"
+  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311"
  },
  "leidos|software engineering intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Leidos",
   "title": "Software Engineering Intern",
-  "url": "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Huntsville-AL/Software-Engineering-Intern_R-00198842"
+  "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Software-Engineering-Intern_R-00198842"
  },
  "motorola solutions|audio software engineering intern summer": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Audio Software Engineering Intern - Summer 2027",
@@ -18629,16 +18635,15 @@
  },
  "roche|summer intern rds sequencing network sequencing software chapter": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-10",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Roche",
   "title": "2027 Summer Intern - RDS Sequencing Network - Sequencing Software Chapter",
-  "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253",
-  "goneOn": "2026-12-11"
+  "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253"
  },
  "geico|tdp software and ai internship": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "GEICO",
   "title": "TDP Software and AI Internship",
@@ -18646,7 +18651,7 @@
  },
  "lowes|internship data analytics analytics": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lowe's",
   "title": "Internship - Data Analytics & Analytics",
@@ -18654,7 +18659,7 @@
  },
  "lowes|internship merchandising data analytics trend development": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lowe's",
   "title": "Internship - Merchandising - Data Analytics & Trend Development",
@@ -18662,7 +18667,7 @@
  },
  "asml|internship algorithm deep learning": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "Internship-Algorithm/Deep Learning",
@@ -18670,7 +18675,7 @@
  },
  "caterpillar|summer corporate intern autonomy intelligent systems engineering aise": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Caterpillar",
   "title": "2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering - AISE",
@@ -18682,11 +18687,12 @@
   "bucket": "ask",
   "company": "Allstate",
   "title": "Supply Management & Data Analytics Intern - Summer 2027",
-  "url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Supply-Management---Data-Analytics-Intern--Summer-2027-_R36103"
+  "url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Supply-Management---Data-Analytics-Intern--Summer-2027-_R36103",
+  "goneOn": "2026-12-13"
  },
  "kla|installation opex intern systems modernization ai analytics": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Installation OpEx Intern - Systems Modernization & AI Analytics",
@@ -18694,7 +18700,7 @@
  },
  "marvell|machine learning engineer intern bs ms summer": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Marvell",
   "title": "Machine Learning Engineer Intern - BS/MS - Summer 2027",
@@ -18702,16 +18708,15 @@
  },
  "bristol myers squibb|summer intern ai for single cell spatial genomics in neurodegeneration": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bristol Myers Squibb",
   "title": "Summer Intern - AI for Single-Cell & Spatial Genomics in Neurodegeneration",
-  "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308",
-  "goneOn": "2026-12-12"
+  "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308"
  },
  "cerebras|system engineer intern": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cerebras",
   "title": "System Engineer Intern",
@@ -18737,7 +18742,7 @@
  },
  "leidos|software engineer intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Leidos",
   "title": "Software Engineer Intern",
@@ -18745,15 +18750,15 @@
  },
  "kla|edge ai smart sensors intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "KLA",
   "title": "Edge AI / Smart Sensors Intern",
-  "url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1"
+  "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530"
  },
  "johnson controls|software engineer intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Johnson Controls",
   "title": "Software Engineer Intern",
@@ -18761,7 +18766,7 @@
  },
  "rtx|networking research engineer intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "RTX",
   "title": "Networking Research Engineer Intern",
@@ -18769,7 +18774,7 @@
  },
  "john deere|student data science and engineering intern data science and engineering": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "John Deere",
   "title": "Student Data Science and Engineering Intern - Data Science and Engineering",
@@ -18777,7 +18782,7 @@
  },
  "general dynamics|artificial intelligence machine learning intern defense agencies": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Artificial Intelligence/Machine Learning Intern, Defense Agencies",
@@ -18785,7 +18790,7 @@
  },
  "general dynamics|systems engineer intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Systems Engineer Intern",
@@ -18797,11 +18802,12 @@
   "bucket": "ask",
   "company": "AstraZeneca",
   "title": "Process Development AI & Data Science Engineer Intern",
-  "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331"
+  "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
+  "goneOn": "2026-12-13"
  },
  "hyundai|adas perception machine learning engineering intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hyundai",
   "title": "ADAS Perception & Machine Learning Engineering Intern",
@@ -18809,7 +18815,7 @@
  },
  "bosch|ai integration intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Bosch",
   "title": "AI Integration Intern",
@@ -18817,7 +18823,7 @@
  },
  "crowdstrike|it launch intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CrowdStrike",
   "title": "IT Launch Intern",
@@ -18825,7 +18831,7 @@
  },
  "genentech|summer intern multimodal ai lab automation": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "2027 Summer Intern - Multimodal AI - Lab Automation",
@@ -18837,11 +18843,12 @@
   "bucket": "ask",
   "company": "Genentech",
   "title": "Agentic AI Intern - AI for Drug Discovery",
-  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324"
+  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
+  "goneOn": "2026-12-13"
  },
  "genentech|ai for drug discovery intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "AI for Drug Discovery Intern",
@@ -18849,7 +18856,7 @@
  },
  "general dynamics|artificial intelligence machine learning associate intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Artificial Intelligence/Machine Learning Associate Intern",
@@ -18857,7 +18864,7 @@
  },
  "general dynamics|data analytics associate internship": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Data Analytics Associate Internship",
@@ -18865,7 +18872,7 @@
  },
  "general dynamics|cloud developer intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Cloud Developer Intern",
@@ -18873,7 +18880,7 @@
  },
  "lucid motors|adas product benchmarking analytics intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lucid Motors",
   "title": "ADAS Product Benchmarking & Analytics Intern",
@@ -18885,11 +18892,12 @@
   "bucket": "ask",
   "company": "Planet",
   "title": "Software Engineer Intern - Enterprise AI",
-  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489"
+  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+  "goneOn": "2026-12-13"
  },
  "conocophillips|information technology intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ConocoPhillips",
   "title": "Information Technology Intern",
@@ -18897,7 +18905,7 @@
  },
  "lockheed martin|ai intern it health digital solutions": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "AI Intern, IT Health Digital Solutions",
@@ -18905,7 +18913,7 @@
  },
  "salesforce|devops engineer intern security government": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Salesforce",
   "title": "DevOps Engineer Intern, Security & Government",
@@ -18913,7 +18921,7 @@
  },
  "general dynamics|software test engineering intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Software Test Engineering Intern",
@@ -18921,7 +18929,7 @@
  },
  "john deere|data science and engineering student intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "John Deere",
   "title": "Data Science and Engineering Student Intern",
@@ -18929,7 +18937,7 @@
  },
  "lockheed martin|classified cyber security intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "Classified Cyber Security Intern",
@@ -18937,7 +18945,7 @@
  },
  "seagate|software engineering intern edge engineering client software": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Seagate",
   "title": "Software Engineering Intern, Edge Engineering Client Software",
@@ -18945,7 +18953,7 @@
  },
  "lockheed martin|software engineer intern simulation": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "Software Engineer Intern, Simulation",
@@ -18953,7 +18961,7 @@
  },
  "tiktok|machine learning engineer intern global monetization product and technology": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TikTok",
   "title": "Machine Learning Engineer Intern, Global Monetization Product and Technology",
@@ -18961,7 +18969,7 @@
  },
  "salesforce|summer intern devops engineer security government": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Salesforce",
   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
@@ -18969,7 +18977,7 @@
  },
  "booz allen hamilton|university summer games software developer intern atlanta ga": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Booz Allen Hamilton",
   "title": "University - 2027 Summer Games Software Developer Intern - Atlanta - GA",
@@ -18977,15 +18985,15 @@
  },
  "ge|ge vernova gridos software test engineer intern summer": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "GE",
   "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-1"
+  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2"
  },
  "home depot|summer internship software engineering": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "The Home Depot",
   "title": "2027 Summer Internship - Software Engineering",
@@ -18993,7 +19001,7 @@
  },
  "johnson controls|software engineering intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Johnson Controls",
   "title": "Software Engineering Intern",
@@ -19005,11 +19013,12 @@
   "bucket": "ask",
   "company": "RTX",
   "title": "Software Engineering Co-op - Spring/Summer 2027",
-  "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineering-Co-op--Spring-Summer-2027-_01881996"
+  "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineering-Co-op--Spring-Summer-2027-_01881996",
+  "goneOn": "2026-12-13"
  },
  "trimble|software testing engineer intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Trimble",
   "title": "Software Testing Engineer Intern",
@@ -19021,11 +19030,12 @@
   "bucket": "ask",
   "company": "Trimble",
   "title": "DevOps Engineering Intern",
-  "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844"
+  "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844",
+  "goneOn": "2026-12-13"
  },
  "cisco|software engineer data ai i intern united states": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Cisco",
   "title": "Software Engineer Data & AI I - Intern - United States",
@@ -19033,7 +19043,7 @@
  },
  "lockheed martin|software engineer simulation intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "Software Engineer - Simulation - Intern",
@@ -19041,7 +19051,7 @@
  },
  "hewlett packard enterprise|ai efficiency intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Hewlett Packard Enterprise",
   "title": "AI Efficiency Intern",
@@ -19049,7 +19059,7 @@
  },
  "proofpoint|ai intern education": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Proofpoint",
   "title": "AI Intern — Education",
@@ -19061,11 +19071,12 @@
   "bucket": "ask",
   "company": "Trimble",
   "title": "AI Quality Assurance Intern",
-  "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840"
+  "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840",
+  "goneOn": "2026-12-13"
  },
  "motorola solutions|edge ai engineering intern summer": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Motorola Solutions",
   "title": "Edge AI Engineering Intern - Summer 2027",
@@ -19073,7 +19084,7 @@
  },
  "asana|software engineer intern": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Asana",
   "title": "Software Engineer Intern",
@@ -19081,7 +19092,7 @@
  },
  "tiktok|machine learning engineer project intern global monetization product and technology": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TikTok",
   "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
@@ -19089,7 +19100,7 @@
  },
  "tiktok|machine learning engineer intern tiktok privacy and security": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TikTok",
   "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
@@ -19097,7 +19108,7 @@
  },
  "bnsf|tech intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "BNSF",
   "title": "Tech Intern",
@@ -19105,7 +19116,7 @@
  },
  "genentech|scientific reasoning agents intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "Scientific Reasoning & Agents Intern",
@@ -19113,7 +19124,7 @@
  },
  "elevance health|commercial product development intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Elevance Health",
   "title": "Commercial Product Development Intern",
@@ -19121,7 +19132,7 @@
  },
  "tiktok|ai product manager intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "TikTok",
   "title": "AI Product Manager Intern",
@@ -19129,7 +19140,7 @@
  },
  "genentech|technical development intern pharma engineering and computer science focus": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "Technical Development Intern - Pharma - Engineering and Computer Science Focus",
@@ -19137,7 +19148,7 @@
  },
  "genentech|summer intern aibt": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Genentech",
   "title": "2027 Summer Intern - AIBT",
@@ -19145,7 +19156,7 @@
  },
  "t mobile|fintech platforms software engineer intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "T-Mobile",
   "title": "Fintech Platforms Software Engineer Intern",
@@ -19153,7 +19164,7 @@
  },
  "asml|euv end to end industrialization intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "EUV End to End Industrialization Intern",
@@ -19161,7 +19172,7 @@
  },
  "asml|euv software engineer intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "ASML",
   "title": "EUV Software Engineer Intern",
@@ -19169,7 +19180,7 @@
  },
  "general dynamics|artificial intelligence software developer intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Artificial Intelligence / Software Developer Intern",
@@ -19177,7 +19188,7 @@
  },
  "carmax|technology intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CarMax",
   "title": "Technology Intern",
@@ -19185,7 +19196,7 @@
  },
  "carmax|software engineer intern hr platform": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CarMax",
   "title": "Software Engineer Intern - HR Platform",
@@ -19193,7 +19204,7 @@
  },
  "carmax|software engineer intern pay platform": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CarMax",
   "title": "Software Engineer Intern - Pay Platform",
@@ -19201,7 +19212,7 @@
  },
  "carmax|software engineering ai intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "CarMax",
   "title": "Software Engineering & AI Intern",
@@ -19209,7 +19220,7 @@
  },
  "pinterest|product manager intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Pinterest",
   "title": "Product Manager Intern",
@@ -19217,7 +19228,7 @@
  },
  "tesla|product engineer intern applications engineering": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Tesla",
   "title": "Product Engineer Intern - Applications Engineering",
@@ -19229,11 +19240,12 @@
   "bucket": "ask",
   "company": "NetApp",
   "title": "Data Analyst Intern",
-  "url": "https://career4.successfactors.com/schedmaintenance.html?career_ns=job_listing&company=netappinc&career_job_req_id=137221"
+  "url": "https://career4.successfactors.com/schedmaintenance.html?career_ns=job_listing&company=netappinc&career_job_req_id=137221",
+  "goneOn": "2026-12-13"
  },
  "general dynamics|data analytics associate intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "General Dynamics",
   "title": "Data Analytics Associate Intern",
@@ -19241,7 +19253,7 @@
  },
  "lockheed martin|software engineer intern oop": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Lockheed Martin",
   "title": "Software Engineer Intern, OOP",
@@ -19249,7 +19261,7 @@
  },
  "saic|soc ai cybersecurity intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "SAIC",
   "title": "SOC AI Cybersecurity Intern",
@@ -19257,7 +19269,7 @@
  },
  "rivian|uiuc research park intern data analytics intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "Rivian",
   "title": "UIUC Research Park Intern - Data Analytics Intern",
@@ -19265,10 +19277,82 @@
  },
  "astrazeneca|process development ai data science engineering intern": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2026-12-13",
   "bucket": "ask",
   "company": "AstraZeneca",
   "title": "Process Development AI & Data Science Engineering Intern",
   "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331"
+ },
+ "docusign|product manager intern innovation": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "DocuSign",
+  "title": "Product Manager Intern, Innovation",
+  "url": "https://uscareers-docusign.icims.com/jobs/32541/product-manager-intern---innovation/job?hub=9"
+ },
+ "asml|internship euv software engineer": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "ASML",
+  "title": "Internship-EUV Software Engineer",
+  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439"
+ },
+ "northrop grumman|software engineer intern chantilly va": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "Northrop Grumman",
+  "title": "2027 Software Engineer Intern - Chantilly VA",
+  "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870"
+ },
+ "t mobile|summer site reliability engineering intern": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "T-Mobile",
+  "title": "Summer 2027 Site Reliability Engineering Intern",
+  "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621"
+ },
+ "asml|internship ai supply planning intern": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "ASML",
+  "title": "Internship - AI Supply Planning Intern",
+  "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893"
+ },
+ "nationwide|summer e risk cyber underwriting intern": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "Nationwide",
+  "title": "Summer 2027 E-Risk Cyber Underwriting Intern",
+  "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777"
+ },
+ "oaktree|summer internships investment": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "Oaktree",
+  "title": "2027 Summer Internships: Investment",
+  "url": "https://oaktree.wd1.myworkdayjobs.com/Oaktree/job/XMLNAME-2027-Summer-Internships--Investment_2026-599"
+ },
+ "motorola solutions|test engineering summer internship": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "Motorola Solutions",
+  "title": "Test Engineering Summer Internship 2027",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140"
+ },
+ "motorola solutions|cyber security summer internship chicago hybrid": {
+  "firstSeen": "2026-12-13",
+  "lastSeen": "2026-12-13",
+  "bucket": "ask",
+  "company": "Motorola Solutions",
+  "title": "Cyber Security - 2027 Summer Internship (Chicago Hybrid)",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344"
  }
 }
