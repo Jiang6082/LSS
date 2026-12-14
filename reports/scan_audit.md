@@ -1,78 +1,78 @@
 # Scan audit
 
-Scan: 2026-12-13T04:26:22.933Z · 58s
+Scan: 2026-12-14T03:46:45.371Z · 76s
 
 ## Sources
 
 | Source | Status | Rows |
 |---|---|---|
-| speedyapply_ai | ok | 818 |
-| speedyapply_swe | ok | 753 |
-| vanshb03 | ok | 2698 |
-| simplify | ok | 5046 |
-| Official ATS boards | 327 firms live | 383 |
+| speedyapply_ai | ok | 815 |
+| speedyapply_swe | ok | 752 |
+| vanshb03 | ok | 2716 |
+| simplify | ok | 5039 |
+| Official ATS boards | 356 firms live | 385 |
 
 PTS seed sharing: loaded 233 firms
 
 ## Funnel
 
-- aggregatorRows: 9315
-- boardRows: 383
-- prefiltered: 2879
-- postedRecently: 987
-- uniqueUrls: 901
-- enriched: 901
+- aggregatorRows: 9322
+- boardRows: 385
+- prefiltered: 2890
+- postedRecently: 979
+- uniqueUrls: 895
+- enriched: 895
 - closed: 2
-- kept: 629
-- roles: 417
-- dateExcluded: 81
+- kept: 619
+- roles: 409
+- dateExcluded: 83
 
 ## Detail fetch results
 
-- jsonld: 168
-- html: 78
-- error: 379
+- jsonld: 158
+- error: 346
 - oracle: 30
-- workday: 38
+- greenhouse: 126
+- workday: 57
+- html: 76
 - lever: 18
-- eightfold: 55
-- smartrecruiters: 18
+- eightfold: 50
+- smartrecruiters: 17
 - embedded: 1
-- ashby: 15
-- greenhouse: 99
+- ashby: 14
 - closed: 2
 
 ## Rejections by reason
 
-- not on known-firm list: 2522
-- posted more than 30 days ago: 1892
-- hardware: 829
-- outside SWE/PM/data/finance: 765
-- outside US: 698
-- term: term year ####: 549
-- PhD / MBA / law / medical: 382
+- not on known-firm list: 2526
+- posted more than 30 days ago: 1911
+- hardware: 827
+- outside SWE/PM/data/finance: 767
+- outside US: 696
+- term: term year ####: 544
+- PhD / MBA / law / medical: 381
 - non-Python stack in title: 308
 - term: winter term: 199
-- term: spring term: 193
+- term: spring term: 194
 - not an internship: 113
-- no matching track: 111
-- dates: posted dates conflict: 65
-- pay below $30/hr: 62
-- requires PhD (description): 60
-- requires Master's/PhD (description): 46
-- graduate/professional degree (title): 45
+- no matching track: 112
+- dates: posted dates conflict: 67
+- requires PhD (description): 61
+- pay below $30/hr: 59
+- requires Master's/PhD (description): 50
+- graduate/professional degree (title): 46
 - senior / manager title: 33
-- master's only: 30
+- master's only: 29
 - term: winter/spring term: 19
-- research role, undergrad eligibility not stated: 16
+- research role, undergrad eligibility not stated: 15
 - new grad / full-time: 10
-- dates: co-op with no dates (usually 4-6 months): 9
-- requires MBA (description): 5
+- dates: co-op with no dates (usually 4-6 months): 8
+- requires MBA (description): 6
 - term: posted dates Jun - Dec: 3
 - term: posted dates Jan - Jun: 3
 - term: posted dates May - Aug: 3
 - outside US (title): 3
-- dates: 22-week assignment: 2
+- dates: 22-week assignment: 3
 - dates: fall-only term (usually runs past Oct 1): 2
 - dates: 26-week assignment: 2
 - closed (verified): 2
@@ -110,13 +110,11 @@ Add any you recognise to `inputs/known_firms.json`.
 | CAS | 11 | [Cheminformatics Scientist Intern](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337) |
 | National Interstate Insurance | 11 | [Data Engineering Intern](https://go.vansh.nyc/Wd) |
 | Bask | 11 | [Backend Engineering Intern](https://go.vansh.nyc/1vi) |
-| Persona AI | 10 | [Machine Learning Intern - Manipulation](https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630/application?embed=true) |
 | Blackhawk Network Holdings | 10 | [Technology Intern](https://careers-blackhawknetwork.icims.com/jobs/26867/job?mobile=true&needsRedirect=false) |
 | IDEMIA | 10 | [Software Engineer Intern](https://uscareers-idemia.icims.com/jobs/8650/job?mobile=true&needsRedirect=false) |
 | First PREMIER Bank | 10 | [Digital Innovation & Strategy Intern](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) |
 | Constellation Brands | 10 | [Data Science Intern](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Science_R-41527) |
 | Arkansas Blue Cross | 10 | [Health Economics Intern](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Northwest-Arkansas-Corporate-Building/Health-Economics-Intern_R0013898) |
-| Pennsylvania State University | 9 | [CSE Researcher-Narayanan Intern - V](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/CSE-Part-Time-Researcher-Narayanan--V_REQ_0000078135-1) |
 | Shure | 9 | [Artificial Intelligence Engineer Intern](https://careersus-shure.icims.com/jobs/4966/job?mobile=true&needsRedirect=false) |
 | Lennox International | 9 | [AI & Analytics Intern](https://uscareers-lennox.icims.com/jobs/54804/job?mobile=true&needsRedirect=false) |
 | SageSure | 9 | [Software Product Management Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719520006) |
@@ -126,6 +124,7 @@ Add any you recognise to `inputs/known_firms.json`.
 | Crane Co. | 9 | [Data Analytics Intern - IT programs](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | RAVE Aerospace | 9 | [Engineering Analytics Intern](https://apply.workable.com/raveaerospace/j/181611F66A/apply) |
 | Lutron | 9 | [Software Engineering Intern](https://go.vansh.nyc/1Df) |
+| Pennsylvania State University | 8 | [CSE Researcher-Narayanan Intern - V](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/CSE-Part-Time-Researcher-Narayanan--V_REQ_0000078135-1) |
 | Marmon Holdings | 8 | [Data Engineering Intern Co-op](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1) |
 | Hermeus | 8 | [Software Engineer Intern - Modeling & Simulation - Multiple Teams](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936/apply) |
 | The Toro Company | 8 | [Spatial Data R&D Intern](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Spatial-Data-R-D-Intern---The-Toro-Company_JR17187) |
@@ -187,6 +186,8 @@ Add any you recognise to `inputs/known_firms.json`.
 | GoFundMe | 6 | [Decision Science Intern](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | Moloco | 6 | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | TerraPower | 6 | [AI Developer Intern - Finance](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
+| Menasha | 6 | [Data Analytics Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) |
+| Persona AI | 5 | [Machine Learning Intern - Manipulation](https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630/application?embed=true) |
 | The Nuclear Company | 5 | [AI/ML Engineer Intern](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383231008) |
 | InfiniteQuant | 5 | [Quantitative Researcher Intern - Summer 2027](https://jobs.smartrecruiters.com/InfiniteQuant/744000143307421) |
 | Saronic | 5 | [Forward Deployed Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce/application?embed=true) |
@@ -196,7 +197,6 @@ Add any you recognise to `inputs/known_firms.json`.
 | Thrivent | 5 | [Associate Software Engineer Intern](https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334) |
 | TRC Companies | 5 | [GIS Intern](https://careers.trccompanies.com/jobs/26961?icims=1) |
 | Acuity | 5 | [Finance AI Engineering Intern](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Engineering-Intern-Onsite-GA-30309/1434878900/?ats=successfactors) |
-| Parsons | 5 | [Software Engineer Co-op](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147) |
 | Robert Bosch Venture Capital | 5 | [AI Research Intern: Wireless Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000156323136) |
 | TruStage | 5 | [Information Technology Development and Infrastructure Intern](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155) |
 | Highmark Health | 5 | [Enterprise Data Governance Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807) |
@@ -206,7 +206,7 @@ Add any you recognise to `inputs/known_firms.json`.
 | Martin Marietta | 5 | [Telematics Intern](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Dallas-TX/Intern--Telematics--Summer-2027-_JR024021-1) |
 | Reliable Robotics | 5 | [Flight Software Engineer Intern](https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed/application?embed=true) |
 
-## Dropped for pay below $30/hr (62)
+## Dropped for pay below $30/hr (59)
 
 The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json to keep these.
 
@@ -216,15 +216,14 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 | General Dynamics | [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75626/job?mobile=true&needsRedirect=false) | $29.00 /Hr | 29 |
 | General Dynamics | [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75775/job?mobile=true&needsRedirect=false) | $21.50 | 22 |
 | General Dynamics | [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75637/job?mobile=true&needsRedirect=false) | $23.50 | 24 |
-| StepStone | [Junior Analyst Intern - Client Services](https://boards.greenhouse.io/embed/job_app?token=8386648) | $22 / hour | 22 |
-| Fanatics | [Product Management Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009) | $27 - $27 USD | 27 |
-| Fanatics | [People Intelligence Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009) | $27 - $27 USD | 27 |
+| Fanatics | [Product Management Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009) | $27 - $27 | 27 |
+| Fanatics | [People Intelligence Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009) | $27 - $27 | 27 |
 | Honeywell | [AI Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880) | $26.00/hr | 26 |
 | Honeywell | [AI Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119899) | $26.00/hr | 26 |
 | Honeywell | [Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119718) | $26.00/hr | 26 |
 | Honeywell | [Information Systems Data Science Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238) | $23.00/hr | 23 |
 | Honeywell | [Information Systems Data Science Intern - IT](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120471) | $23.00/hr | 23 |
-| Fanatics | [Product Management Intern - Card Tech](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | $27 - $27 USD | 27 |
+| Fanatics | [Product Management Intern - Card Tech](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | $27 - $27 | 27 |
 | Johns Hopkins Applied Physics Laboratory | [Artificial Intelligence and Complex Systems Intern](https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us) | $22.60 Hour | 23 |
 | Honeywell | [Software Engineer Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336) | $20/hr | 20 |
 | PACCAR | [Summer Internship - Advanced Controls - Automated Vehicle Diagnostics](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors) | $25/hour | 25 |
@@ -244,29 +243,27 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 | General Dynamics | [Software Engineer Intern](https://go.vansh.nyc/1hX) | $24.70/Hr | 25 |
 | Boston Scientific | [AI Engineering Intern, Generative and Agentic AI](https://go.vansh.nyc/1A8) | $ 44616 | 21 |
 | Boston Scientific | [AI Acceleration Intern](https://go.vansh.nyc/1Aa) | $ 44616 | 21 |
-| Illinois Tool Works | [Software Engineering Intern](https://go.vansh.nyc/1EG) | $19-29/hr | 19 |
 | Piper Sandler | [Equities Trading Technology Intern](https://go.vansh.nyc/1G3) | $21 per hour | 21 |
 | MITRE | [Generative and Agentic AI Intern](https://go.vansh.nyc/1GB) | $46,500 - $58,000 | 22 |
 | MITRE | [Cybersecurity and Information Security Intern](https://go.vansh.nyc/1GC) | $46,500 - $58,000 | 22 |
-| Illinois Tool Works | [Software or Computer Engineer Intern](https://go.vansh.nyc/1Hv) | $17.80 - $25.65 | 18 |
 | Pinterest | [Software Engineer Intern](https://go.vansh.nyc/1M4) | $20/hr | 20 |
 | Honeywell | [Software Engineer Intern](https://go.vansh.nyc/1MJ) | $20/hr | 20 |
 | Schneider Electric | [Digital Security Intern](https://go.vansh.nyc/1OI) | $23.00 - $27.50 per hour | 23 |
 | General Dynamics | [Cybersecurity Defense and Resilience Intern](https://go.vansh.nyc/1Pl) | $26.25 /Hr | 26 |
 | General Dynamics | [Data Engineering and Analytics Intern](https://go.vansh.nyc/1PP) | $29.25 /Hr | 29 |
-| Tapestry | [IT, Digital & Data Analytics Intern](https://go.vansh.nyc/1QE) | $20/hour | 20 |
 | MITRE | [TECH Futures Intern](https://go.vansh.nyc/1QU) | $46,500 - $58,000 | 22 |
+| Carrier | [Digital Technology Intern](https://go.vansh.nyc/1RO) | $43,500 | 21 |
 | Honeywell | [Product Management Intern](https://go.vansh.nyc/1RS) | $20/hr | 20 |
 | Boston Scientific | [Software Engineer Intern](https://go.vansh.nyc/1Vk) | $ 43368 | 21 |
 | Johns Hopkins Applied Physics Laboratory | [Security Analyst Intern](https://go.vansh.nyc/1W5) | $17.40 Hour | 17 |
 | General Dynamics | [Software Engineer Intern](https://go.vansh.nyc/1Wk) | $27.50 /Hr | 28 |
 | Emerson | [Technology Intern, CRM AI Enablement](https://go.vansh.nyc/1WJ) | $25 per hour | 25 |
-| Johnson Controls | [Software Engineer Intern](https://go.vansh.nyc/1WW) | $20.00 - $23.50/hour | 20 |
 | Johns Hopkins Applied Physics Laboratory | [Software Development Intern, Multi-Mission Planning Development](https://go.vansh.nyc/1Yr) | $22.60 Hour | 23 |
+| PACCAR | [Vehicle Software and Diagnostics Engineer Intern](https://go.vansh.nyc/1Z3) | $25/hr | 25 |
 | General Dynamics | [Enterprise Software Asset Management Data Quality - Intern](https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job) | $29.25 /Hr | 29 |
-| General Dynamics | [Network Developer Intern](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job) | $29.25 /Hr | 29 |
-| General Dynamics | [Full-Stack Application Development Intern - Summer 2027](https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job) | $26.25 /Hr | 26 |
 | General Dynamics | [Full-Stack Software Engineering Intern - Summer 2027](https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job) | $29.25 /Hr | 29 |
+| General Dynamics | [Full-Stack Application Development Intern - Summer 2027](https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job) | $26.25 /Hr | 26 |
+| General Dynamics | [Network Developer Intern](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job) | $29.25 /Hr | 29 |
 | Honeywell | [Intern Bachelors Software Engineer](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158336) | $20/hr | 20 |
 | General Dynamics | [Data Engineering and Analytics Intern](https://careers-gdms.icims.com/jobs/78113/data-engineering-and-analytics-intern/job) | $29.25 /Hr | 29 |
 | Tapestry | [Data Analyst Intern](https://tapestry.wd108.myworkdayjobs.com/en-US/tapestry_careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | $20/hr | 20 |
@@ -278,48 +275,48 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 ## Live ATS boards
 
 - **Amazon** (Big Tech): amazon:intern [local] 115, amazon:internship [local] 1000
-- **Microsoft** (Big Tech): eightfold:apply.careers.microsoft.com/microsoft.com [local] 20
 - **Netflix** (Big Tech): eightfold:explore.jobs.netflix.net/netflix.com [pts] 6
-- **Salesforce** (Big Tech): workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site [pts] 721
+- **Salesforce** (Big Tech): workday:salesforce.wd12.myworkdayjobs.com/External_Career_Site [pts] 716
 - **Lyft** (Big Tech): greenhouse:lyft [pts] 147
-- **Airbnb** (Big Tech): greenhouse:airbnb [pts] 179
+- **Airbnb** (Big Tech): greenhouse:airbnb [pts] 178
 - **Pinterest** (Big Tech): greenhouse:pinterest [pts] 130
 - **Reddit** (Big Tech): greenhouse:reddit [pts] 183
 - **Spotify** (Big Tech): lever:spotify [pts] 0
-- **SpaceX** (Big Tech): greenhouse:spacex [guessed] 3481
-- **Waymo** (Big Tech): greenhouse:waymo [local] 332
-- **Stripe** (Big Tech): greenhouse:stripe [pts] 732
-- **Dropbox** (Big Tech): greenhouse:dropbox [pts] 91
-- **DoorDash** (Big Tech): greenhouse:doordashusa [pts] 401
+- **SpaceX** (Big Tech): greenhouse:spacex [guessed] 3484
+- **Waymo** (Big Tech): greenhouse:waymo [local] 333
+- **Stripe** (Big Tech): greenhouse:stripe [pts] 730
+- **Dropbox** (Big Tech): greenhouse:dropbox [pts] 89
+- **DoorDash** (Big Tech): greenhouse:doordashusa [pts] 400
 - **Instacart** (Big Tech): greenhouse:instacart [pts] 109
 - **Roblox** (Big Tech): greenhouse:roblox [pts] 259
 - **Snowflake** (Big Tech): ashby:snowflake [pts] 411
-- **Databricks** (Big Tech): greenhouse:databricks [pts] 802
+- **Databricks** (Big Tech): greenhouse:databricks [pts] 801
 - **Palantir** (Big Tech): lever:palantir [pts] 309
+- **Zillow** (Big Tech): workday:zillow.wd5.myworkdayjobs.com/Zillow_Group_External [local] 40
 - **Epic Games** (Big Tech): greenhouse:epicgames [guessed] 106
 - **Riot Games** (Big Tech): greenhouse:riotgames [guessed] 196
 - **Nintendo** (Big Tech): greenhouse:nintendo [guessed] 57
 - **OpenAI** (AI & ML): ashby:openai [pts] 904
-- **Anthropic** (AI & ML): greenhouse:anthropic [pts] 718
+- **Anthropic** (AI & ML): greenhouse:anthropic [pts] 719
 - **Scale AI** (AI & ML): greenhouse:scaleai [pts] 162
-- **Perplexity** (AI & ML): ashby:perplexity [pts] 146
+- **Perplexity** (AI & ML): ashby:perplexity [pts] 147
 - **Cohere** (AI & ML): ashby:cohere [pts] 117
 - **Hugging Face** (AI & ML): workable:huggingface [pts] 7
 - **Character.AI** (AI & ML): ashby:character [guessed] 13
 - **Cognition** (AI & ML): ashby:cognition [pts] 147
 - **Glean** (AI & ML): greenhouse:gleanwork [pts] 108
-- **Harvey** (AI & ML): ashby:harvey [pts] 337
-- **Sierra** (AI & ML): ashby:sierra [pts] 201
+- **Harvey** (AI & ML): ashby:harvey [pts] 334
+- **Sierra** (AI & ML): ashby:sierra [pts] 200
 - **Decagon** (AI & ML): ashby:decagon [pts] 88
 - **Runway** (AI & ML): ashby:runway [guessed] 3
-- **ElevenLabs** (AI & ML): ashby:elevenlabs [pts] 84
+- **ElevenLabs** (AI & ML): ashby:elevenlabs [pts] 83
 - **Together AI** (AI & ML): greenhouse:togetherai [guessed] 83
-- **CoreWeave** (AI & ML): greenhouse:coreweave [pts] 330
+- **CoreWeave** (AI & ML): greenhouse:coreweave [pts] 329
 - **Snorkel AI** (AI & ML): greenhouse:snorkelai [pts] 40
 - **Figure** (AI & ML): greenhouse:figure [guessed] 29
 - **Nuro** (AI & ML): greenhouse:nuro [guessed] 90
-- **Anduril** (AI & ML): greenhouse:andurilindustries [pts] 2635
-- **Shield AI** (AI & ML): greenhouse:shield [guessed] 1, ashby:shield [guessed] 706
+- **Anduril** (AI & ML): greenhouse:andurilindustries [pts] 2634
+- **Shield AI** (AI & ML): greenhouse:shield [guessed] 1, ashby:shield [guessed] 707
 - **Skydio** (AI & ML): ashby:skydio [guessed] 189
 - **Abridge** (AI & ML): ashby:abridge [guessed] 34
 - **Mercor** (AI & ML): ashby:mercor [pts] 100
@@ -349,10 +346,10 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Exa** (AI & ML): ashby:exa [pts] 73
 - **Jane Street** (Quant & Trading): greenhouse:janestreet [pts] 220, ashby:jane [pts] 12
 - **Hudson River Trading** (Quant & Trading): greenhouse:wehrtyou [pts] 84
-- **Jump Trading** (Quant & Trading): greenhouse:jumptrading [pts] 71, ashby:jump [pts] 3
+- **Jump Trading** (Quant & Trading): greenhouse:jumptrading [pts] 70, ashby:jump [pts] 3
 - **DRW** (Quant & Trading): greenhouse:drweng [pts] 144, greenhouse:drwfr [pts] 6
 - **Optiver** (Quant & Trading): greenhouse:optiverprivate [pts] 7, greenhouse:optiverus [pts] 138, greenhouse:optiver [guessed] 0
-- **IMC Trading** (Quant & Trading): greenhouse:imc [pts] 138
+- **IMC Trading** (Quant & Trading): greenhouse:imc [pts] 139
 - **Virtu Financial** (Quant & Trading): greenhouse:virtu [pts] 39
 - **Tower Research Capital** (Quant & Trading): greenhouse:towerresearchcapital [pts] 90
 - **Five Rings** (Quant & Trading): greenhouse:fiveringsllc [pts] 21
@@ -360,7 +357,7 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Chicago Trading Company** (Quant & Trading): greenhouse:ctccampusboard [pts] 2, greenhouse:chicagotrading [pts] 20
 - **Old Mission Capital** (Quant & Trading): ashby:old-mission-capital [pts] 38
 - **Belvedere Trading** (Quant & Trading): lever:belvederetrading [pts] 10
-- **Flow Traders** (Quant & Trading): greenhouse:flowtraders [pts] 43
+- **Flow Traders** (Quant & Trading): greenhouse:flowtraders [pts] 42
 - **Jump Crypto** (Quant & Trading): greenhouse:jumpcrypto [guessed] 2
 - **Geneva Trading** (Quant & Trading): greenhouse:genevatrading [pts] 10
 - **Gelber Group** (Quant & Trading): greenhouse:gelbergroup [pts] 14
@@ -375,18 +372,17 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Teza Technologies** (Quant & Trading): ashby:teza-technologies [guessed] 10
 - **Simplex Trading** (Quant & Trading): greenhouse:simplextrading [guessed] 5
 - **Ansatz Capital** (Quant & Trading): lever:ansatzcapital [guessed] 5
-- **Arrowstreet Capital** (Quant & Trading): workday:arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet [pts] 0
 - **PDT Partners** (Quant & Trading): greenhouse:pdtpartners [guessed] 15
 - **Engineers Gate** (Quant & Trading): greenhouse:engineersgate [pts] 9
 - **Walleye Capital** (Quant & Trading): greenhouse:walleyecapital-external-students [pts] 0, greenhouse:walleyecapital-external-fulltime [pts] 13, greenhouse:walleyecapital [guessed] 0
 - **Voleon** (Quant & Trading): ashby:voleon [pts] 61
-- **Qube Research & Technologies** (Quant & Trading): greenhouse:quberesearchandtechnologies [pts] 211
+- **Qube Research & Technologies** (Quant & Trading): greenhouse:quberesearchandtechnologies [pts] 210
 - **Squarepoint Capital** (Quant & Trading): greenhouse:squarepointcapital [pts] 86
 - **WorldQuant** (Quant & Trading): greenhouse:worldquant [pts] 81
 - **Graham Capital Management** (Quant & Trading): greenhouse:grahamcapitalmanagement [pts] 12
-- **Man Group** (Quant & Trading): greenhouse:mangroup [pts] 55
+- **Man Group** (Quant & Trading): greenhouse:mangroup [pts] 54
 - **Quantbot Technologies** (Quant & Trading): greenhouse:quantbot-technologies [guessed] 2
-- **Point72** (Hedge Funds): greenhouse:point72 [pts] 199
+- **Point72** (Hedge Funds): greenhouse:point72 [pts] 198
 - **Bridgewater Associates** (Hedge Funds): greenhouse:bridgewater89 [pts] 17
 - **AQR** (Hedge Funds): greenhouse:aqr [pts] 49
 - **Schonfeld** (Hedge Funds): greenhouse:schonfeld [pts] 64
@@ -395,38 +391,32 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Verition** (Hedge Funds): greenhouse:veritiongroupllc [pts] 12
 - **Viking Global Investors** (Hedge Funds): greenhouse:vikingglobalinvestors [pts] 1
 - **Lone Pine Capital** (Hedge Funds): greenhouse:lonepinecapital [guessed] 0
-- **Jain Global** (Hedge Funds): workday:jainglobal.wd5.myworkdayjobs.com/ExternalSite [pts] 6
 - **Magnetar Capital** (Hedge Funds): greenhouse:magnetar [guessed] 4
 - **Dragoneer Investment Group** (Hedge Funds): greenhouse:dragoneerinvestmentgroup [guessed] 0
-- **Morgan Stanley** (Investment Banks): eightfold:morganstanley.eightfold.ai/morganstanley.com [local] 19
+- **Morgan Stanley** (Investment Banks): eightfold:morganstanley.eightfold.ai/morganstanley.com [local] 20
 - **JPMorgan Chase** (Investment Banks): oracle:jpmc.fa.oraclecloud.com/CX_1001 [pts] 1000
-- **Wells Fargo** (Investment Banks): workday:wf.wd1.myworkdayjobs.com/wellsfargojobs [pts] 13
 - **William Blair** (Investment Banks): greenhouse:williamblair [guessed] 56
 - **Lincoln International** (Investment Banks): greenhouse:lincolninternational [guessed] 40
+- **Raymond James** (Investment Banks): workday:raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers [pts] 2
 - **LionTree** (Investment Banks): greenhouse:liontree [guessed] 2
 - **Ducera Partners** (Investment Banks): greenhouse:ducerapartners [guessed] 3
 - **Capital One** (Banks & Financial Services): workday:capitalone.wd12.myworkdayjobs.com/Capital_One [pts] 1013
-- **Synchrony** (Banks & Financial Services): workday:synchronyfinancial.wd5.myworkdayjobs.com/University [pts] 4
-- **Fifth Third** (Banks & Financial Services): workday:fifththird.wd5.myworkdayjobs.com/53careers [pts] 20
-- **M&T Bank** (Banks & Financial Services): workday:mtb.wd5.myworkdayjobs.com/MTB [pts] 20
 - **FactSet** (Banks & Financial Services): workday:factset.wd108.myworkdayjobs.com/FactSetCareers [pts] 78
-- **LPL Financial** (Banks & Financial Services): workday:lplfinancial.wd1.myworkdayjobs.com/External [pts] 4
-- **Nationwide** (Banks & Financial Services): workday:nationwide.wd1.myworkdayjobs.com/Nationwide_Career [pts] 80
-- **Pacific Life** (Banks & Financial Services): workday:pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers [pts] 4
-- **Dimensional** (Asset Management): ashby:dimensional [guessed] 15
+- **T. Rowe Price** (Asset Management): workday:troweprice.wd5.myworkdayjobs.com/TRowePrice [pts] 20, workday:troweprice.wd5.myworkdayjobs.com/TRowePriceInternational [pts] 15
+- **PGIM** (Asset Management): workday:pru.wd5.myworkdayjobs.com/PGIM_Careers [pts] 20
+- **Capital Group** (Asset Management): workday:capgroup.wd1.myworkdayjobs.com/capitalgroupcareers [pts] 5
+- **Dimensional** (Asset Management): workday:dimensional.wd5.myworkdayjobs.com/DFA_Careers [pts] 20, ashby:dimensional [guessed] 15
+- **Wellington Management** (Asset Management): workday:wellington.wd5.myworkdayjobs.com/External [pts] 20
 - **GMO** (Asset Management): lever:gmo [pts] 5
 - **Ariel Investments** (Asset Management): greenhouse:arielinvestments [guessed] 2
 - **Harris Associates** (Asset Management): greenhouse:harrisassociates [guessed] 10
 - **Connor Clark & Lunn** (Asset Management): greenhouse:cclfg [pts] 63, greenhouse:cclim [pts] 6
 - **StepStone** (Asset Management): greenhouse:stepstone [guessed] 65
 - **Adams Street Partners** (Asset Management): greenhouse:adamsstreetpartners [guessed] 10
-- **Apollo** (Private Equity & VC): greenhouse:apollo [guessed] 0, ashby:apollo [guessed] 28
+- **Apollo** (Private Equity & VC): workday:athene.wd5.myworkdayjobs.com/Apollo_Careers [pts] 33, greenhouse:apollo [guessed] 0, ashby:apollo [guessed] 28
 - **TPG** (Private Equity & VC): greenhouse:tpgcareers [pts] 9
-- **Ares** (Private Equity & VC): workday:aresmgmt.wd1.myworkdayjobs.com/External [pts] 20
-- **Blue Owl** (Private Equity & VC): workday:blueowl.wd1.myworkdayjobs.com/blueowl [pts] 38
 - **Warburg Pincus** (Private Equity & VC): greenhouse:warburgpincusllc [pts] 5
 - **General Atlantic** (Private Equity & VC): greenhouse:generalatlantic [pts] 14
-- **Oaktree** (Private Equity & VC): workday:oaktree.wd1.myworkdayjobs.com/Oaktree [pts] 2
 - **HPS Investment Partners** (Private Equity & VC): greenhouse:hpsinvestmentpartners [guessed] 2
 - **GCM Grosvenor** (Private Equity & VC): greenhouse:gcmgrosvenor [guessed] 7
 - **Insight Partners** (Private Equity & VC): greenhouse:insight [guessed] 7
@@ -440,23 +430,23 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **GTCR** (Private Equity & VC): greenhouse:gtcr [guessed] 0
 - **American Securities** (Private Equity & VC): greenhouse:americansecurities [guessed] 0
 - **Y Combinator** (Private Equity & VC): ashby:ycombinator [guessed] 3
-- **Point72 Ventures** (Private Equity & VC): greenhouse:point72 [guessed] 199
-- **Visa** (Fintech & Payments): workday:visa.wd5.myworkdayjobs.com/Visa [pts] 8
+- **Point72 Ventures** (Private Equity & VC): greenhouse:point72 [guessed] 198
+- **Visa** (Fintech & Payments): workday:visa.wd5.myworkdayjobs.com/Visa [pts] 8, workday:visa.wd5.myworkdayjobs.com/Visa_Early_Careers [pts] 20
 - **Plaid** (Fintech & Payments): ashby:plaid [pts] 139
-- **Chime** (Fintech & Payments): greenhouse:chime [pts] 74
-- **Robinhood** (Fintech & Payments): greenhouse:robinhood [pts] 188
+- **Chime** (Fintech & Payments): greenhouse:chime [pts] 75
+- **Robinhood** (Fintech & Payments): greenhouse:robinhood [pts] 181
 - **Coinbase** (Fintech & Payments): greenhouse:coinbase [pts] 245
 - **Affirm** (Fintech & Payments): greenhouse:affirm [pts] 222
 - **SoFi** (Fintech & Payments): greenhouse:sofi [local] 60
-- **Brex** (Fintech & Payments): greenhouse:brex [pts] 285
+- **Brex** (Fintech & Payments): greenhouse:brex [pts] 288
 - **Ramp** (Fintech & Payments): ashby:ramp [pts] 185
 - **Mercury** (Fintech & Payments): ashby:mercury [pts] 0
 - **Wealthfront** (Fintech & Payments): lever:wealthfront [pts] 14
 - **Betterment** (Fintech & Payments): greenhouse:betterment [pts] 19
 - **Addepar** (Fintech & Payments): greenhouse:addepar1 [pts] 110
 - **Carta** (Fintech & Payments): greenhouse:carta [guessed] 64
-- **Toast** (Fintech & Payments): greenhouse:toast [pts] 268
-- **Nubank** (Fintech & Payments): greenhouse:nubank [pts] 0, ashby:nubank [guessed] 98
+- **Toast** (Fintech & Payments): greenhouse:toast [pts] 267
+- **Nubank** (Fintech & Payments): greenhouse:nubank [pts] 0, ashby:nubank [guessed] 99
 - **Kraken** (Fintech & Payments): ashby:kraken.com [pts] 46
 - **Gemini** (Fintech & Payments): greenhouse:gemini [pts] 5
 - **Ripple** (Fintech & Payments): greenhouse:ripple [pts] 98
@@ -465,11 +455,11 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Fireblocks** (Fintech & Payments): greenhouse:fireblocks [guessed] 36
 - **Clear Street** (Fintech & Payments): greenhouse:clearstreet [pts] 27
 - **Upstart** (Fintech & Payments): greenhouse:upstart [pts] 72
-- **Gusto** (Fintech & Payments): greenhouse:gusto [local] 85
+- **Gusto** (Fintech & Payments): greenhouse:gusto [local] 84
 - **Deel** (Fintech & Payments): ashby:deel [pts] 0
 - **Bill.com** (Fintech & Payments): greenhouse:billcom [guessed] 42
-- **Adyen** (Fintech & Payments): greenhouse:adyen [guessed] 239
-- **Payoneer** (Fintech & Payments): greenhouse:payoneer [guessed] 93
+- **Adyen** (Fintech & Payments): greenhouse:adyen [guessed] 238
+- **Payoneer** (Fintech & Payments): greenhouse:payoneer [guessed] 92
 - **Wise** (Fintech & Payments): greenhouse:wise [guessed] 18
 - **Dave** (Fintech & Payments): ashby:dave [guessed] 8
 - **Acorns** (Fintech & Payments): ashby:acorns [guessed] 7
@@ -495,24 +485,24 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Grayscale** (Fintech & Payments): greenhouse:grayscale [guessed] 2
 - **Galaxy** (Fintech & Payments): greenhouse:galaxy [guessed] 2
 - **Figma** (High-Growth Tech): greenhouse:figma [pts] 147
-- **Notion** (High-Growth Tech): ashby:notion [pts] 172
+- **Notion** (High-Growth Tech): ashby:notion [pts] 171
 - **Discord** (High-Growth Tech): greenhouse:discord [pts] 28
-- **Asana** (High-Growth Tech): greenhouse:asana [pts] 116
-- **Samsara** (High-Growth Tech): greenhouse:samsara [pts] 315
+- **Asana** (High-Growth Tech): greenhouse:asana [pts] 118
+- **Samsara** (High-Growth Tech): greenhouse:samsara [pts] 317
 - **Airtable** (High-Growth Tech): greenhouse:airtable [pts] 11
 - **Linear** (High-Growth Tech): ashby:linear [pts] 30
 - **PostHog** (High-Growth Tech): ashby:posthog [pts] 11
 - **Supabase** (High-Growth Tech): ashby:supabase [pts] 80
 - **Benchling** (High-Growth Tech): ashby:benchling [pts] 55
-- **Verkada** (High-Growth Tech): greenhouse:verkada [pts] 350
+- **Verkada** (High-Growth Tech): greenhouse:verkada [pts] 349
 - **Flexport** (High-Growth Tech): greenhouse:flexport [pts] 227
 - **Faire** (High-Growth Tech): greenhouse:faire [pts] 71
 - **Lucid Software** (High-Growth Tech): greenhouse:lucidsoftware [pts] 19
-- **Workiva** (High-Growth Tech): workday:workiva.wd503.myworkdayjobs.com/careers [pts] 0
-- **Rubrik** (High-Growth Tech): greenhouse:rubrik [local] 230
-- **GitLab** (High-Growth Tech): greenhouse:gitlab [pts] 229
-- **Elastic** (High-Growth Tech): greenhouse:elastic [guessed] 347
-- **Grafana Labs** (High-Growth Tech): greenhouse:grafanalabs [pts] 118
+- **Workiva** (High-Growth Tech): workday:workiva.wd503.myworkdayjobs.com/careers [pts] 75
+- **Rubrik** (High-Growth Tech): greenhouse:rubrik [local] 229
+- **GitLab** (High-Growth Tech): greenhouse:gitlab [pts] 230
+- **Elastic** (High-Growth Tech): greenhouse:elastic [guessed] 341
+- **Grafana Labs** (High-Growth Tech): greenhouse:grafanalabs [pts] 116
 - **Sentry** (High-Growth Tech): ashby:sentry [guessed] 39
 - **Miro** (High-Growth Tech): ashby:miro [guessed] 11
 - **Webflow** (High-Growth Tech): greenhouse:webflow [guessed] 0, ashby:webflow [guessed] 25
@@ -524,20 +514,20 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Amplitude** (High-Growth Tech): ashby:amplitude [guessed] 48
 - **Mixpanel** (High-Growth Tech): greenhouse:mixpanel [guessed] 43
 - **Twilio** (High-Growth Tech): greenhouse:twilio [pts] 111
-- **MongoDB** (High-Growth Tech): greenhouse:mongodb [pts] 450
+- **MongoDB** (High-Growth Tech): greenhouse:mongodb [pts] 448
 - **Datadog** (High-Growth Tech): greenhouse:datadog [pts] 405
-- **Cloudflare** (High-Growth Tech): greenhouse:cloudflare [pts] 551
-- **Zscaler** (High-Growth Tech): greenhouse:zscaler [guessed] 348
-- **Okta** (High-Growth Tech): greenhouse:okta [local] 343
+- **Cloudflare** (High-Growth Tech): greenhouse:cloudflare [pts] 555
+- **Zscaler** (High-Growth Tech): greenhouse:zscaler [guessed] 346
+- **Okta** (High-Growth Tech): greenhouse:okta [local] 340
 - **Duolingo** (High-Growth Tech): greenhouse:duolingo [pts] 62
-- **Coursera** (High-Growth Tech): greenhouse:coursera [pts] 44
+- **Coursera** (High-Growth Tech): greenhouse:coursera [pts] 45
 - **Khan Academy** (High-Growth Tech): greenhouse:khanacademy [pts] 6
 - **Nextdoor** (High-Growth Tech): greenhouse:nextdoor [guessed] 26
 - **Peloton** (High-Growth Tech): greenhouse:peloton [guessed] 50
 - **Whoop** (High-Growth Tech): ashby:whoop [guessed] 101
 - **Strava** (High-Growth Tech): ashby:strava [guessed] 25
 - **Calm** (High-Growth Tech): greenhouse:calm [guessed] 1
-- **Zocdoc** (High-Growth Tech): greenhouse:zocdoc [guessed] 66
+- **Zocdoc** (High-Growth Tech): greenhouse:zocdoc [guessed] 65
 - **Hims & Hers** (High-Growth Tech): ashby:hims-and-hers [guessed] 144
 - **Flatiron Health** (High-Growth Tech): greenhouse:flatironhealth [guessed] 14
 - **Vanta** (High-Growth Tech): ashby:vanta [guessed] 49
@@ -559,9 +549,9 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Render** (High-Growth Tech): ashby:render [guessed] 40
 - **Fastly** (High-Growth Tech): greenhouse:fastly [guessed] 52
 - **Tanium** (High-Growth Tech): greenhouse:tanium [guessed] 70
-- **Chainguard** (High-Growth Tech): greenhouse:chainguard [guessed] 100
-- **Cribl** (High-Growth Tech): ashby:cribl [guessed] 74
-- **ClickHouse** (High-Growth Tech): ashby:clickhouse [guessed] 213
+- **Chainguard** (High-Growth Tech): greenhouse:chainguard [guessed] 97
+- **Cribl** (High-Growth Tech): ashby:cribl [guessed] 72
+- **ClickHouse** (High-Growth Tech): ashby:clickhouse [guessed] 214
 - **Starburst** (High-Growth Tech): greenhouse:starburst [guessed] 31
 - **SingleStore** (High-Growth Tech): greenhouse:singlestore [guessed] 38
 - **Cockroach Labs** (High-Growth Tech): greenhouse:cockroachlabs [guessed] 7
@@ -574,65 +564,106 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - **Sigma Computing** (High-Growth Tech): greenhouse:sigmacomputing [guessed] 78
 - **Collibra** (High-Growth Tech): greenhouse:collibra [guessed] 21
 - **UiPath** (High-Growth Tech): ashby:uipath [guessed] 108
+- **Appian** (High-Growth Tech): greenhouse:appian [guessed] 150
 - **ServiceTitan** (High-Growth Tech): ashby:servicetitan [guessed] 2
 - **Squarespace** (High-Growth Tech): greenhouse:squarespace [local] 22
+- **GoDaddy** (High-Growth Tech): greenhouse:godaddy [guessed] 20
+- **Justworks** (High-Growth Tech): greenhouse:justworks [guessed] 93
+- **Remote.com** (High-Growth Tech): greenhouse:remotecom [guessed] 0
 - **Oyster** (High-Growth Tech): ashby:oyster [guessed] 16
 - **Handshake** (High-Growth Tech): ashby:handshake [pts] 63
+- **Rocket Lab** (High-Growth Tech): greenhouse:rocketlab [guessed] 569
 - **Sila** (High-Growth Tech): lever:sila [guessed] 214
+- **Lucid Motors** (High-Growth Tech): greenhouse:lucidmotors [guessed] 562
+- **Motional** (High-Growth Tech): greenhouse:motional [guessed] 74
 - **Waabi** (High-Growth Tech): lever:waabi [guessed] 69
+- **Wing** (High-Growth Tech): greenhouse:wing [guessed] 39
+- **LaunchDarkly** (High-Growth Tech): greenhouse:launchdarkly [guessed] 31
+- **CircleCI** (High-Growth Tech): greenhouse:circleci [guessed] 16
+- **JFrog** (High-Growth Tech): greenhouse:jfrog [guessed] 86
 - **Docker** (High-Growth Tech): ashby:docker [guessed] 37
 - **Kong** (High-Growth Tech): ashby:kong [guessed] 139
-- **Lyra Health** (High-Growth Tech): lever:lyrahealth [guessed] 398
+- **Tailscale** (High-Growth Tech): greenhouse:tailscale [guessed] 90
+- **Lyra Health** (High-Growth Tech): lever:lyrahealth [guessed] 399
 - **Headway** (High-Growth Tech): ashby:headway [guessed] 76
+- **Komodo Health** (High-Growth Tech): greenhouse:komodohealth [guessed] 16
 - **Veeva** (High-Growth Tech): lever:veeva [guessed] 872
+- **Doximity** (High-Growth Tech): greenhouse:doximity [guessed] 13
 - **GoodRx** (High-Growth Tech): ashby:goodrx [guessed] 10
-- **Hinge Health** (High-Growth Tech): ashby:hinge-health [guessed] 73
+- **Hinge Health** (High-Growth Tech): ashby:hinge-health [guessed] 74
+- **Omada Health** (High-Growth Tech): greenhouse:omadahealth [guessed] 27
+- **Ginkgo Bioworks** (High-Growth Tech): greenhouse:ginkgobioworks [guessed] 16
 - **Insitro** (High-Growth Tech): ashby:insitro [guessed] 14
+- **Isomorphic Labs** (High-Growth Tech): greenhouse:isomorphiclabs [guessed] 41
+- **Generate Biomedicines** (High-Growth Tech): greenhouse:generatebiomedicines [guessed] 16
+- **Xaira Therapeutics** (High-Growth Tech): greenhouse:xairatherapeutics [guessed] 16
 - **Arcadia** (High-Growth Tech): lever:arcadia [guessed] 11
 - **Thumbtack** (High-Growth Tech): ashby:thumbtack [guessed] 42
+- **TaskRabbit** (High-Growth Tech): greenhouse:taskrabbit [guessed] 19
 - **Angi** (High-Growth Tech): ashby:angi [guessed] 24
 - **Gopuff** (High-Growth Tech): lever:gopuff [guessed] 758
+- **Uber Freight** (High-Growth Tech): greenhouse:uberfreight [guessed] 96
+- **project44** (High-Growth Tech): greenhouse:project44 [pts] 12
+- **Motive** (High-Growth Tech): greenhouse:motive [guessed] 6
 - **Hopper** (High-Growth Tech): ashby:hopper [guessed] 44
+- **Vacasa** (High-Growth Tech): greenhouse:vacasa [guessed] 0
 - **Sonder** (High-Growth Tech): ashby:sonder [guessed] 4
+- **Course Hero** (High-Growth Tech): greenhouse:coursehero [guessed] 0
 - **ClassDojo** (High-Growth Tech): ashby:classdojo [guessed] 11
 - **Outschool** (High-Growth Tech): ashby:outschool [guessed] 1
+- **Masterclass** (High-Growth Tech): greenhouse:masterclass [guessed] 0
 - **Patreon** (High-Growth Tech): ashby:patreon [guessed] 16
 - **Substack** (High-Growth Tech): ashby:substack [guessed] 21
+- **Medium** (High-Growth Tech): greenhouse:medium [guessed] 0
 - **Quora** (High-Growth Tech): ashby:quora [guessed] 7
+- **Mozilla** (High-Growth Tech): greenhouse:mozilla [pts] 135
+- **Wikimedia Foundation** (High-Growth Tech): greenhouse:wikimedia [pts] 16
 - **DuckDuckGo** (High-Growth Tech): ashby:duck-duck-go [pts] 7
+- **Proton** (High-Growth Tech): greenhouse:proton [guessed] 46
+- **Brave** (High-Growth Tech): greenhouse:brave [guessed] 10
+- **Scopely** (High-Growth Tech): greenhouse:scopely [guessed] 160
+- **Bungie** (High-Growth Tech): greenhouse:bungie [guessed] 2
 - **AllTrails** (High-Growth Tech): lever:alltrails [guessed] 1
+- **FanDuel** (High-Growth Tech): greenhouse:fanduel [guessed] 111
+- **PrizePicks** (High-Growth Tech): greenhouse:prizepicks [guessed] 22
 - **Sleeper** (High-Growth Tech): ashby:sleeper [pts] 6
-- **Poshmark** (High-Growth Tech): ashby:poshmark [guessed] 27
-- **Motorola Solutions** (Enterprise & Consumer Tech): workday:motorolasolutions.wd5.myworkdayjobs.com/Careers [pts] 38
+- **StockX** (High-Growth Tech): greenhouse:stockx [guessed] 18
+- **Poshmark** (High-Growth Tech): greenhouse:poshmark [guessed] 0, ashby:poshmark [guessed] 27
+- **Groupon** (Enterprise & Consumer Tech): greenhouse:groupon [pts] 24
 
 ## Seeded boards that failed
 
+- Microsoft eightfold:apply.careers.microsoft.com/microsoft.com
 - NVIDIA workday:nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
 - Adobe workday:adobe.wd5.myworkdayjobs.com/external_experienced
 - Intel workday:intel.wd1.myworkdayjobs.com/External
 - Workday workday:workday.wd5.myworkdayjobs.com/Workday
 - PayPal workday:paypal.wd1.myworkdayjobs.com/jobs
 - Bloomberg workday:bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site
-- Zillow workday:zillow.wd5.myworkdayjobs.com/Zillow_Group_External
 - Mistral AI lever:mistral
 - Anysphere ashby:anysphere
 - Tempus greenhouse:tempus
 - Peak6 workday:peak6group.wd1.myworkdayjobs.com/PEAK6
+- Arrowstreet Capital workday:arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet
 - Arrowstreet Capital workday:arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers
 - Man Group workday:mangroupplc.wd3.myworkdayjobs.com/Man_Group_Careers
 - Millennium workday:mlp.wd5.myworkdayjobs.com/mlpcareers
 - Brevan Howard workday:brevanhoward.wd3.myworkdayjobs.com/BH_ExternalCareers
+- Jain Global workday:jainglobal.wd5.myworkdayjobs.com/ExternalSite
 - Bank of America workday:ghr.wd1.myworkdayjobs.com/Lateral-US
+- Wells Fargo workday:wf.wd1.myworkdayjobs.com/wellsfargojobs
 - Barclays workday:barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays
 - Deutsche Bank workday:db.wd3.myworkdayjobs.com/DBWebsite
 - BMO workday:bmo.wd3.myworkdayjobs.com/External
 - Macquarie workday:mq.wd3.myworkdayjobs.com/CareersatMQ
-- Raymond James workday:raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers
 - Raymond James workday:raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers
 - Synchrony workday:synchronyfinancial.wd5.myworkdayjobs.com/careers
+- Synchrony workday:synchronyfinancial.wd5.myworkdayjobs.com/University
 - U.S. Bank workday:usbank.wd1.myworkdayjobs.com/US_Bank_Careers
+- Fifth Third workday:fifththird.wd5.myworkdayjobs.com/53careers
 - KeyBank workday:keybank.wd5.myworkdayjobs.com/External_Career_Site
 - KeyBank workday:keybank.wd5.myworkdayjobs.com/Scout
+- M&T Bank workday:mtb.wd5.myworkdayjobs.com/MTB
 - M&T Bank workday:mtb.wd5.myworkdayjobs.com/Campus
 - State Street workday:statestreet.wd1.myworkdayjobs.com/Global
 - Northern Trust workday:ntrs.wd1.myworkdayjobs.com/northerntrust
@@ -646,30 +677,27 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - Fidelity National Information Services workday:fis.wd5.myworkdayjobs.com/SearchJobs
 - Fiserv workday:fiserv.wd5.myworkdayjobs.com/EXT
 - Global Payments workday:tsys.wd1.myworkdayjobs.com/TSYS
+- LPL Financial workday:lplfinancial.wd1.myworkdayjobs.com/External
 - Northwestern Mutual workday:northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS
 - MassMutual workday:massmutual.wd1.myworkdayjobs.com/MMINDCareersite
 - MassMutual workday:massmutual.wd1.myworkdayjobs.com/MMAscendCareers
 - Guardian Life workday:guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers
+- Nationwide workday:nationwide.wd1.myworkdayjobs.com/Nationwide_Career
 - Allstate workday:allstate.wd5.myworkdayjobs.com/allstate_careers
 - Travelers workday:travelers.wd5.myworkdayjobs.com/External
 - The Hartford workday:thehartford.wd5.myworkdayjobs.com/Careers_External
+- Pacific Life workday:pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers
 - BlackRock workday:blackrock.wd1.myworkdayjobs.com/BlackRock_Professional
 - Vanguard workday:vanguard.wd5.myworkdayjobs.com/vanguard_external
 - Fidelity workday:fil.wd3.myworkdayjobs.com/001
 - Fidelity workday:fmr.wd1.myworkdayjobs.com/fidelitycareers
-- T. Rowe Price workday:troweprice.wd5.myworkdayjobs.com/TRowePrice
-- T. Rowe Price workday:troweprice.wd5.myworkdayjobs.com/TRowePriceInternational
 - Invesco workday:invesco.wd1.myworkdayjobs.com/IVZ
 - Franklin Templeton workday:franklintempleton.wd5.myworkdayjobs.com/Primary-External-1
 - Franklin Templeton workday:franklintempleton.wd5.myworkdayjobs.com/Jobs-WAM
 - PIMCO workday:pimco.wd1.myworkdayjobs.com/pimco-careers
-- PGIM workday:pru.wd5.myworkdayjobs.com/PGIM_Careers
 - PGIM workday:pru.wd5.myworkdayjobs.com/Careers
 - Nuveen workday:tiaa.wd1.myworkdayjobs.com/Search
 - AllianceBernstein workday:abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers
-- Capital Group workday:capgroup.wd1.myworkdayjobs.com/capitalgroupcareers
-- Dimensional workday:dimensional.wd5.myworkdayjobs.com/DFA_Careers
-- Wellington Management workday:wellington.wd5.myworkdayjobs.com/External
 - Neuberger Berman workday:nb.wd1.myworkdayjobs.com/NBCareers
 - Neuberger Berman workday:nb.wd1.myworkdayjobs.com/PWM
 - MFS workday:mfs.wd1.myworkdayjobs.com/MFS-Careers
@@ -678,15 +706,13 @@ The pay text each drop was based on. Lower `minHourlyPay` in inputs/config.json 
 - Baillie Gifford workday:bailliegifford.wd3.myworkdayjobs.com/BaillieGiffordEarlyCareers
 - Blackstone workday:blackstone.wd1.myworkdayjobs.com/Blackstone_Careers
 - Blackstone workday:blackstone.wd1.myworkdayjobs.com/BX_External_Site
-- Apollo workday:athene.wd5.myworkdayjobs.com/Apollo_Careers
-- Visa workday:visa.wd5.myworkdayjobs.com/Visa_Early_Careers
+- Ares workday:aresmgmt.wd1.myworkdayjobs.com/External
+- Blue Owl workday:blueowl.wd1.myworkdayjobs.com/blueowl
+- Oaktree workday:oaktree.wd1.myworkdayjobs.com/Oaktree
 - Mastercard workday:mastercard.wd1.myworkdayjobs.com/CorporateCareers
 - Mastercard workday:mastercard.wd1.myworkdayjobs.com/Campus
 - Chainalysis greenhouse:chainalysis
 - Retool greenhouse:retool
 - HashiCorp greenhouse:hashicorp
 - dbt Labs greenhouse:dbtlabsinc
-- project44 greenhouse:project44
-- Mozilla greenhouse:mozilla
-- Wikimedia Foundation greenhouse:wikimedia
-- Groupon greenhouse:groupon
+- Motorola Solutions workday:motorolasolutions.wd5.myworkdayjobs.com/Careers
