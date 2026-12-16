@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=742, vanshb03=2811, speedyapply_ai=816, simplify=5104
-[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: speedyapply_ai=820, speedyapply_swe=730, vanshb03=2823, simplify=5118
+[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,27 +15,27 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[55s] ATS: 287 firms with live boards, 384 postings
-[55s] pre-screen: 1023 candidate postings (1870 older than 30 days dropped)
-[55s] detail fetch: 933 unique postings
-details 50/933
-details 100/933
-details 150/933
-details 200/933
-details 250/933
-details 300/933
-details 350/933
-details 400/933
-details 450/933
-details 500/933
-details 550/933
-details 600/933
-details 650/933
-details 700/933
-details 750/933
-details 800/933
-details 850/933
-details 900/933
-[88s] detail results: jsonld=168, oracle=30, greenhouse=114, html=75, error=357, workday=75, lever=18, eightfold=52, smartrecruiters=20, embedded=2, ashby=20, closed=2
-[88s] classified: 642 kept, 80 excluded by dates, 2 closed
-[88s] done: 0 fit, 0 flexible, 427 ask-about-dates
+[60s] ATS: 233 firms with live boards, 317 postings
+[60s] pre-screen: 998 candidate postings (1838 older than 30 days dropped)
+[60s] detail fetch: 918 unique postings
+details 50/918
+details 100/918
+details 150/918
+details 200/918
+details 250/918
+details 300/918
+details 350/918
+details 400/918
+details 450/918
+details 500/918
+details 550/918
+details 600/918
+details 650/918
+details 700/918
+details 750/918
+details 800/918
+details 850/918
+details 900/918
+[91s] detail results: jsonld=177, oracle=27, html=104, error=309, workday=99, lever=17, eightfold=54, smartrecruiters=20, embedded=1, ashby=20, greenhouse=87, closed=3
+[91s] classified: 626 kept, 83 excluded by dates, 3 closed
+[91s] done: 0 fit, 0 flexible, 416 ask-about-dates
