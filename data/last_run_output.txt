@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_ai=820, speedyapply_swe=730, vanshb03=2823, simplify=5118
-[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: speedyapply_swe=708, speedyapply_ai=824, vanshb03=2844, simplify=5172
+[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,27 +15,28 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[60s] ATS: 233 firms with live boards, 317 postings
-[60s] pre-screen: 998 candidate postings (1838 older than 30 days dropped)
-[60s] detail fetch: 918 unique postings
-details 50/918
-details 100/918
-details 150/918
-details 200/918
-details 250/918
-details 300/918
-details 350/918
-details 400/918
-details 450/918
-details 500/918
-details 550/918
-details 600/918
-details 650/918
-details 700/918
-details 750/918
-details 800/918
-details 850/918
-details 900/918
-[91s] detail results: jsonld=177, oracle=27, html=104, error=309, workday=99, lever=17, eightfold=54, smartrecruiters=20, embedded=1, ashby=20, greenhouse=87, closed=3
-[91s] classified: 626 kept, 83 excluded by dates, 3 closed
-[91s] done: 0 fit, 0 flexible, 416 ask-about-dates
+[65s] ATS: 339 firms with live boards, 405 postings
+[66s] pre-screen: 1070 candidate postings (1887 older than 30 days dropped)
+[66s] detail fetch: 972 unique postings
+details 50/972
+details 100/972
+details 150/972
+details 200/972
+details 250/972
+details 300/972
+details 350/972
+details 400/972
+details 450/972
+details 500/972
+details 550/972
+details 600/972
+details 650/972
+details 700/972
+details 750/972
+details 800/972
+details 850/972
+details 900/972
+details 950/972
+[204s] detail results: workday=94, error=458, oracle=27, greenhouse=129, jsonld=74, lever=17, eightfold=61, smartrecruiters=20, embedded=1, html=61, ashby=27, closed=3
+[204s] classified: 708 kept, 79 excluded by dates, 3 closed
+[204s] done: 0 fit, 0 flexible, 463 ask-about-dates
