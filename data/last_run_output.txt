@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=688, speedyapply_ai=816, vanshb03=2935, simplify=5152
-[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: speedyapply_swe=685, speedyapply_ai=814, vanshb03=2937, simplify=5135
+[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,27 +15,27 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[52s] ATS: 300 firms with live boards, 369 postings
-[52s] pre-screen: 1038 candidate postings (1899 older than 30 days dropped)
-[52s] detail fetch: 949 unique postings
-details 50/949
-details 100/949
-details 150/949
-details 200/949
-details 250/949
-details 300/949
-details 350/949
-details 400/949
-details 450/949
-details 500/949
-details 550/949
-details 600/949
-details 650/949
-details 700/949
-details 750/949
-details 800/949
-details 850/949
-details 900/949
-[172s] detail results: html=117, error=375, oracle=30, jsonld=102, workday=128, lever=16, eightfold=54, ashby=28, smartrecruiters=14, greenhouse=81, closed=4
-[173s] classified: 680 kept, 99 excluded by dates, 4 closed
-[173s] done: 0 fit, 0 flexible, 440 ask-about-dates
+[62s] ATS: 336 firms with live boards, 400 postings
+[62s] pre-screen: 1023 candidate postings (1938 older than 30 days dropped)
+[63s] detail fetch: 940 unique postings
+details 50/940
+details 100/940
+details 150/940
+details 200/940
+details 250/940
+details 300/940
+details 350/940
+details 400/940
+details 450/940
+details 500/940
+details 550/940
+details 600/940
+details 650/940
+details 700/940
+details 750/940
+details 800/940
+details 850/940
+details 900/940
+[125s] detail results: html=117, error=447, oracle=28, jsonld=100, eightfold=48, workday=50, lever=16, ashby=28, smartrecruiters=16, greenhouse=83, closed=7
+[125s] classified: 712 kept, 80 excluded by dates, 7 closed
+[125s] done: 0 fit, 0 flexible, 459 ask-about-dates
