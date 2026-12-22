@@ -1,6 +1,6 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=685, speedyapply_ai=814, vanshb03=2937, simplify=5135
-[0s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+[0s] aggregators: speedyapply_swe=664, speedyapply_ai=798, vanshb03=2949, simplify=5130
+[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
 ATS firms 150/743
@@ -15,27 +15,27 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[62s] ATS: 336 firms with live boards, 400 postings
-[62s] pre-screen: 1023 candidate postings (1938 older than 30 days dropped)
-[63s] detail fetch: 940 unique postings
-details 50/940
-details 100/940
-details 150/940
-details 200/940
-details 250/940
-details 300/940
-details 350/940
-details 400/940
-details 450/940
-details 500/940
-details 550/940
-details 600/940
-details 650/940
-details 700/940
-details 750/940
-details 800/940
-details 850/940
-details 900/940
-[125s] detail results: html=117, error=447, oracle=28, jsonld=100, eightfold=48, workday=50, lever=16, ashby=28, smartrecruiters=16, greenhouse=83, closed=7
-[125s] classified: 712 kept, 80 excluded by dates, 7 closed
-[125s] done: 0 fit, 0 flexible, 459 ask-about-dates
+[81s] ATS: 247 firms with live boards, 355 postings
+[81s] pre-screen: 1027 candidate postings (1878 older than 30 days dropped)
+[81s] detail fetch: 946 unique postings
+details 50/946
+details 100/946
+details 150/946
+details 200/946
+details 250/946
+details 300/946
+details 350/946
+details 400/946
+details 450/946
+details 500/946
+details 550/946
+details 600/946
+details 650/946
+details 700/946
+details 750/946
+details 800/946
+details 850/946
+details 900/946
+[139s] detail results: embedded=1, html=105, workday=84, oracle=27, greenhouse=107, jsonld=97, error=408, eightfold=52, lever=14, ashby=28, smartrecruiters=19, closed=4
+[139s] classified: 697 kept, 73 excluded by dates, 4 closed
+[140s] done: 0 fit, 0 flexible, 458 ask-about-dates
