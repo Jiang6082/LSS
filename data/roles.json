@@ -1,5 +1,5 @@
 {
- "scannedAt": "2026-12-23T18:59:26.321Z",
+ "scannedAt": "2026-12-24T18:44:10.933Z",
  "window": {
   "year": 2027,
   "earliestStart": "2027-07-13",
@@ -35,7 +35,7 @@
     "Simplify",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-03T18:59:26.422Z",
+   "PostedAt": "2026-12-03T18:44:11.031Z",
    "Terms": "Summer 2027",
    "DetailStatus": "html",
    "Key": "garmin|software engineer intern",
@@ -51,46 +51,6 @@
     "https://careers.garmin.com/jobs/20129?icims=1",
     "https://careers-garmin.icims.com/jobs/23236/job",
     "https://careers-garmin.icims.com/jobs/20129/job"
-   ],
-   "FirstSeen": "2026-11-03",
-   "New": false
-  },
-  {
-   "Company": "Motorola Solutions",
-   "Category": "Enterprise & Consumer Tech",
-   "Tier": 10,
-   "Track": "Software",
-   "Title": "Software Engineering Intern",
-   "Location": "Plantation, FL; Salt Lake City, UT",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Currently pursuing at least a Bachelor's Degree in Computer Science, Computer Engineering, Software Engineering, Electrical Engineering, or a related field ​",
-   "EducationNote": "",
-   "URL": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125",
-   "CanonicalURL": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125",
-   "Sources": [
-    "Simplify",
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-24T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "workday",
-   "Key": "motorola solutions|software engineering intern",
-   "Locations": [
-    "Plantation, FL",
-    "Salt Lake City, UT"
-   ],
-   "URLs": [
-    "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125",
-    "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950"
    ],
    "FirstSeen": "2026-11-03",
    "New": false
@@ -165,7 +125,7 @@
     "Simplify",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-15T18:59:26.422Z",
+   "PostedAt": "2026-12-15T18:44:11.031Z",
    "Terms": "N/A",
    "DetailStatus": "html",
    "Key": "docusign|software engineer intern",
@@ -182,9 +142,9 @@
     "https://careers.docusign.com/jobs/30496?icims=1",
     "https://uscareers-docusign.icims.com/jobs/30499/job",
     "https://uscareers-docusign.icims.com/jobs/30499/software-engineer-intern/job",
+    "https://uscareers-docusign.icims.com/jobs/30496/job",
     "https://uscareers-docusign.icims.com/jobs/30470/job",
-    "https://uscareers-docusign.icims.com/jobs/30488/job",
-    "https://uscareers-docusign.icims.com/jobs/30496/job"
+    "https://uscareers-docusign.icims.com/jobs/30488/job"
    ],
    "FirstSeen": "2026-11-03",
    "New": false
@@ -214,7 +174,7 @@
     "Simplify",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-15T18:59:26.422Z",
+   "PostedAt": "2026-12-15T18:44:11.031Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 429",
    "Key": "kla|ai ml software engineer intern",
@@ -223,6 +183,7 @@
    ],
    "URLs": [
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1",
+    "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701",
     "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701"
    ],
    "FirstSeen": "2026-11-03",
@@ -368,9 +329,9 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": ". Master's OR Bachelor’s Level Degree in Computer Science, Software Engineering, or a related field.",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700",
    "CanonicalURL": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700",
@@ -379,9 +340,9 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-21T18:59:26.422Z",
+   "PostedAt": "2026-12-21T18:44:11.031Z",
    "Terms": "N/A",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "kla|software intern",
    "Locations": [
     "Milpitas, CA"
@@ -420,7 +381,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-08T18:59:26.422Z",
+   "PostedAt": "2026-12-08T18:44:11.031Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 429",
    "Key": "trimble|ai developer intern",
@@ -557,7 +518,7 @@
    ],
    "PostedAt": "2026-11-30T17:54:57.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "anduril|business systems engineer intern",
    "Locations": [
     "Costa Mesa, CA",
@@ -607,45 +568,6 @@
     "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119821"
    ],
    "FirstSeen": "2026-11-20",
-   "New": false
-  },
-  {
-   "Company": "Illinois Tool Works",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Software",
-   "Title": "Software or Computer Engineer Intern",
-   "Location": "Fairmont, MN",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://careers.itw.com/global/en/job/JR11356",
-   "CanonicalURL": "https://careers.itw.com/global/en/job/JR11356",
-   "Sources": [
-    "Simplify",
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-23T23:44:51.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "html",
-   "Key": "illinois tool works|software or computer engineer intern",
-   "Locations": [
-    "Fairmont, MN"
-   ],
-   "URLs": [
-    "https://careers.itw.com/global/en/job/JR11356",
-    "https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356"
-   ],
-   "FirstSeen": "2026-11-24",
    "New": false
   },
   {
@@ -711,52 +633,15 @@
     "speedyapply AI",
     "vanshb03"
    ],
-   "PostedAt": "2026-11-25T18:59:26.442Z",
+   "PostedAt": "2026-11-25T18:44:11.058Z",
    "Terms": "N/A",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "samsung|llm inference acceleration architecture intern moe attention ffn disaggregation",
    "Locations": [
     "San Jose, CA"
    ],
    "URLs": [
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003"
-   ],
-   "FirstSeen": "2026-11-25",
-   "New": false
-  },
-  {
-   "Company": "Charles Schwab",
-   "Category": "Banks & Financial Services",
-   "Tier": 5,
-   "Track": "Finance",
-   "Title": "Treasury Modeling Intern",
-   "Location": "Lone Tree, CO",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false",
-   "CanonicalURL": "https://career-schwab.icims.com/jobs/126255/job",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-11-24T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "error: fetch failed",
-   "Key": "charles schwab|treasury modeling intern",
-   "Locations": [
-    "Lone Tree, CO"
-   ],
-   "URLs": [
-    "https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false"
    ],
    "FirstSeen": "2026-11-25",
    "New": false
@@ -879,6 +764,43 @@
    "New": false
   },
   {
+   "Company": "Waymo",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Finance",
+   "Title": "Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation",
+   "Location": "Mountain View, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://careers.withwaymo.com/jobs?gh_jid=8415223",
+   "CanonicalURL": "https://careers.withwaymo.com/jobs?gh_jid=8415223",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-11-25T17:25:05.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "html",
+   "Key": "waymo|summer intern driver understanding and evaluation large model evaluation",
+   "Locations": [
+    "Mountain View, CA"
+   ],
+   "URLs": [
+    "https://careers.withwaymo.com/jobs?gh_jid=8415223"
+   ],
+   "FirstSeen": "2026-12-05",
+   "New": false
+  },
+  {
    "Company": "Veeva",
    "Category": "High-Growth Tech",
    "Tier": 9,
@@ -914,48 +836,47 @@
    "URLs": [
     "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply",
     "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply",
-    "https://go.vansh.nyc/1JM",
-    "https://go.vansh.nyc/1JN"
+    "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2",
+    "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7"
    ],
    "FirstSeen": "2026-11-26",
    "New": false
   },
   {
-   "Company": "General Dynamics",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Software",
-   "Title": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
-   "Location": "Bossier City, LA",
+   "Company": "NVIDIA",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "AI and Quant Devtech Engineering Intern",
+   "Location": "Canada; Santa Clara, CA; United States",
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
    "DateNote": "Summer 2027 dates not stated",
    "Weeks": "",
    "Evidence": "",
-   "Pay": "$23-31/hr",
-   "PayMin": 23,
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": ". Currently enrolled in an associate's, bachelor's or master's degree program in computer science, IT, engineering, or other STEM field from a United States-based college or university.",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
-   "URL": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
-   "CanonicalURL": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
+   "URL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
+   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
    "Sources": [
-    "Simplify",
-    "vanshb03"
+    "Simplify"
    ],
-   "PostedAt": "2026-11-24T00:00:00.000Z",
+   "PostedAt": "2026-11-25T00:00:00.000Z",
    "Terms": "Summer 2027",
    "DetailStatus": "error: HTTP 429",
-   "Key": "general dynamics|artificial intelligence machine learning software development and engineer intern",
+   "Key": "nvidia|ai and quant devtech engineering intern",
    "Locations": [
-    "Bossier City, LA"
+    "Canada; Santa Clara, CA; United States"
    ],
    "URLs": [
-    "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023"
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517"
    ],
-   "FirstSeen": "2026-11-28",
+   "FirstSeen": "2026-12-02",
    "New": false
   },
   {
@@ -984,7 +905,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-22T18:59:26.422Z",
+   "PostedAt": "2026-12-22T18:44:11.031Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 429",
    "Key": "kla|software engineer intern",
@@ -1019,7 +940,7 @@
    "Pay": "",
    "PayMin": "",
    "Python": "",
-   "Undergrad": "",
+   "Undergrad": "unverified",
    "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-3",
@@ -1029,7 +950,7 @@
    ],
    "PostedAt": "2026-11-25T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "kla|computational electromagnetics intern",
    "Locations": [
     "Ann Arbor, MI"
@@ -1085,43 +1006,6 @@
    "New": false
   },
   {
-   "Company": "ASML",
-   "Category": "Enterprise & Consumer Tech",
-   "Tier": 10,
-   "Track": "Data",
-   "Title": "Data Analyst Intern",
-   "Location": "San Jose, CA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833",
-   "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-11-24T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "asml|data analyst intern",
-   "Locations": [
-    "San Jose, CA"
-   ],
-   "URLs": [
-    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833"
-   ],
-   "FirstSeen": "2026-12-02",
-   "New": false
-  },
-  {
    "Company": "Applied Materials",
    "Category": "Enterprise & Consumer Tech",
    "Tier": 10,
@@ -1137,8 +1021,8 @@
    "Pay": "",
    "PayMin": "",
    "Python": "",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Bachelors Degree in Business, Finance, Management Information Systems",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652",
    "CanonicalURL": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652",
@@ -1147,7 +1031,7 @@
    ],
    "PostedAt": "2026-11-28T01:19:15.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "applied materials|data analyst intern",
    "Locations": [
     "Santa Clara, CA"
@@ -1156,88 +1040,6 @@
     "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652"
    ],
    "FirstSeen": "2026-11-28",
-   "New": false
-  },
-  {
-   "Company": "Samsung",
-   "Category": "Big Tech",
-   "Tier": 0,
-   "Track": "Data",
-   "Title": "Data Engineer Intern",
-   "Location": "Plano, TX",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
-   "CanonicalURL": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
-   "Sources": [
-    "Simplify",
-    "vanshb03",
-    "speedyapply AI"
-   ],
-   "PostedAt": "2026-11-24T13:11:26.000Z",
-   "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "samsung|data engineer intern",
-   "Locations": [
-    "Plano, TX"
-   ],
-   "URLs": [
-    "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
-    "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-excellence-way-plano-tx-usa/data-engineer-intern_r122374",
-    "https://sec.wd3.myworkdayjobs.com/en-US/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374"
-   ],
-   "FirstSeen": "2026-11-24",
-   "New": false
-  },
-  {
-   "Company": "Samsung",
-   "Category": "Big Tech",
-   "Tier": 0,
-   "Track": "Software",
-   "Title": "Software Development Engineer Intern",
-   "Location": "Mountain View, CA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": ". Pursuing a Bachelor's or Master's in Computer Science or a related field",
-   "EducationNote": "",
-   "URL": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018",
-   "CanonicalURL": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018",
-   "Sources": [
-    "Simplify",
-    "vanshb03",
-    "speedyapply SWE"
-   ],
-   "PostedAt": "2026-11-24T13:14:41.000Z",
-   "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "samsung|software development engineer intern",
-   "Locations": [
-    "Mountain View, CA"
-   ],
-   "URLs": [
-    "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018",
-    "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/645-clyde-avenue-mountain-view-ca-usa/software-development-engineer---intern_r122018",
-    "https://sec.wd3.myworkdayjobs.com/en-US/samsung_careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018"
-   ],
-   "FirstSeen": "2026-11-24",
    "New": false
   },
   {
@@ -1275,6 +1077,43 @@
     "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1"
    ],
    "FirstSeen": "2026-12-02",
+   "New": false
+  },
+  {
+   "Company": "Waymo",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "Intern - Multiple Teams",
+   "Location": "Mountain View, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+   "CanonicalURL": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-11-30T18:04:33.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "html",
+   "Key": "waymo|intern multiple teams",
+   "Locations": [
+    "Mountain View, CA"
+   ],
+   "URLs": [
+    "https://careers.withwaymo.com/jobs?gh_jid=8418200"
+   ],
+   "FirstSeen": "2026-11-03",
    "New": false
   },
   {
@@ -1340,7 +1179,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-01T18:59:26.442Z",
+   "PostedAt": "2026-12-01T18:44:11.058Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 403",
    "Key": "keysight|applied ai intern rag agents",
@@ -1356,43 +1195,6 @@
    "New": false
   },
   {
-   "Company": "Amazon",
-   "Category": "Big Tech",
-   "Tier": 0,
-   "Track": "Software",
-   "Title": "Software Developer Engineer Intern",
-   "Location": "San Jose, CA; San José Province, San José, Costa Rica",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "- Are enrolled in or have completed a Bachelor's degree or above in Computer Science, Computer Engineering, or related fields at time of application - Knowledge of programming languages such as C/C++,",
-   "EducationNote": "",
-   "URL": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
-   "CanonicalURL": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-11-30T23:04:38.000Z",
-   "Terms": "N/A",
-   "DetailStatus": "jsonld",
-   "Key": "amazon|software developer engineer intern",
-   "Locations": [
-    "San Jose, CA; San José Province, San José, Costa Rica"
-   ],
-   "URLs": [
-    "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern"
-   ],
-   "FirstSeen": "2026-12-01",
-   "New": false
-  },
-  {
    "Company": "ASML",
    "Category": "Enterprise & Consumer Tech",
    "Tier": 10,
@@ -1402,15 +1204,15 @@
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
+   "DateNote": "term dates not stated; 12+ weeks, so a late-July start would run into October",
+   "Weeks": "12 wks",
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
+   "Python": "yes",
+   "Undergrad": "",
    "DegreeEvidence": "",
-   "EducationNote": "",
+   "EducationNote": "Pursuit of an MS or Ph.D. in a relevant field is a plus.",
    "URL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214",
    "Sources": [
@@ -1419,7 +1221,7 @@
    ],
    "PostedAt": "2026-12-21T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "workday",
    "Key": "asml|software engineer intern",
    "Locations": [
     "San Diego, CA",
@@ -1496,7 +1298,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-02T18:59:26.422Z",
+   "PostedAt": "2026-12-02T18:44:11.031Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 403",
    "Key": "keysight|software engineer intern",
@@ -1527,8 +1329,8 @@
    "Pay": "",
    "PayMin": "",
    "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
+   "Undergrad": "yes",
+   "DegreeEvidence": "Currently pursuing a bachelor's degree or master's degree in Computer Science, Software Engineering, Game Development, Extended Reality (XR), Simulation Engineering, Instructional Design, or a related",
    "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208",
@@ -1537,7 +1339,7 @@
    ],
    "PostedAt": "2026-12-01T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "workday",
    "Key": "asml|virtual training simulation engineering intern virtual training development",
    "Locations": [
     "San Diego, CA"
@@ -1663,6 +1465,43 @@
    "New": false
   },
   {
+   "Company": "Vanguard",
+   "Category": "Asset Management",
+   "Tier": 6,
+   "Track": "Finance",
+   "Title": "Investment Management Fintech Strategies Intern",
+   "Location": "Malvern, PA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331",
+   "CanonicalURL": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-01T00:00:00.000Z",
+   "Terms": "N/A",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "vanguard|investment management fintech strategies intern",
+   "Locations": [
+    "Malvern, PA"
+   ],
+   "URLs": [
+    "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331"
+   ],
+   "FirstSeen": "2026-12-02",
+   "New": false
+  },
+  {
    "Company": "ASML",
    "Category": "Enterprise & Consumer Tech",
    "Tier": 10,
@@ -1672,14 +1511,14 @@
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
+   "DateNote": "Summer 2027 dates not stated; 12+ weeks, so a late-July start would run into October",
+   "Weeks": "12 wks",
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
+   "Python": "yes",
+   "Undergrad": "yes",
+   "DegreeEvidence": "Currently enrolled in a Bachelor’s or Master’s degree program in Computer Science, Computer Engineering, Data Science, Electrical Engineering, or a related technical major.",
    "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
@@ -1688,7 +1527,7 @@
    ],
    "PostedAt": "2026-12-01T00:00:00.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "workday",
    "Key": "asml|operational efficiency engineer intern",
    "Locations": [
     "San Diego, CA"
@@ -1800,7 +1639,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-11T18:59:26.422Z",
+   "PostedAt": "2026-12-11T18:44:11.031Z",
    "Terms": "N/A",
    "DetailStatus": "error: fetch failed",
    "Key": "general dynamics|enterprise software asset management data quality intern",
@@ -1847,7 +1686,7 @@
    ],
    "PostedAt": "2026-12-02T00:00:00.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "html",
+   "DetailStatus": "error: HTTP 429",
    "Key": "m and t bank|technology intern",
    "Locations": [
     "Buffalo, NY"
@@ -1954,9 +1793,10 @@
    "URL": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846",
    "CanonicalURL": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846",
    "Sources": [
-    "Simplify"
+    "Simplify",
+    "ATS Workday:bloomberg/Bloombergindustrygroup_External_Career_Site"
    ],
-   "PostedAt": "2026-12-02T00:00:00.000Z",
+   "PostedAt": "2026-12-02T18:44:48.691Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 429",
    "Key": "bloomberg industry|engineer intern ai enablement",
@@ -2010,6 +1850,43 @@
    "New": false
   },
   {
+   "Company": "KLA",
+   "Category": "Enterprise & Consumer Tech",
+   "Tier": 10,
+   "Track": "Data",
+   "Title": "Computer Vision / Algorithm Engineering Intern",
+   "Location": "Milpitas, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
+   "CanonicalURL": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-02T00:00:00.000Z",
+   "Terms": "N/A",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "kla|computer vision algorithm engineering intern",
+   "Locations": [
+    "Milpitas, CA"
+   ],
+   "URLs": [
+    "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019"
+   ],
+   "FirstSeen": "2026-12-03",
+   "New": false
+  },
+  {
    "Company": "General Dynamics",
    "Category": "Fortune 500",
    "Tier": 12,
@@ -2035,7 +1912,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-10T18:59:26.442Z",
+   "PostedAt": "2026-12-10T18:44:11.058Z",
    "Terms": "N/A",
    "DetailStatus": "error: fetch failed",
    "Key": "general dynamics|data engineering and analytics intern",
@@ -2063,11 +1940,11 @@
    "DateNote": "term dates not stated",
    "Weeks": "",
    "Evidence": "",
-   "Pay": "$29-50/hr",
-   "PayMin": 29,
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Some College (working towards a BS, MS, or PhD Level Degree)",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1",
    "CanonicalURL": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1",
@@ -2162,6 +2039,46 @@
    ],
    "URLs": [
     "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors"
+   ],
+   "FirstSeen": "2026-12-04",
+   "New": false
+  },
+  {
+   "Company": "Motorola Solutions",
+   "Category": "Enterprise & Consumer Tech",
+   "Tier": 10,
+   "Track": "Data",
+   "Title": "Data Scientist Intern",
+   "Location": "Schaumburg, IL",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+   "CanonicalURL": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+   "Sources": [
+    "Simplify",
+    "vanshb03"
+   ],
+   "PostedAt": "2026-12-23T00:00:00.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "motorola solutions|data scientist intern",
+   "Locations": [
+    "Schaumburg, IL"
+   ],
+   "URLs": [
+    "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+    "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+    "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024"
    ],
    "FirstSeen": "2026-12-04",
    "New": false
@@ -2265,6 +2182,7 @@
    "CanonicalURL": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017",
    "Sources": [
     "Simplify",
+    "ATS Workday:bloomberg/Bloombergindustrygroup_External_Career_Site",
     "vanshb03"
    ],
    "PostedAt": "2026-12-14T00:00:00.000Z",
@@ -2339,8 +2257,8 @@
    "Pay": "",
    "PayMin": "",
    "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
+   "Undergrad": "yes",
+   "DegreeEvidence": "Currently pursuing a bachelor's degree or master's degree in Supply Chain Management, Business Analytics, Data Analytics, Industrial Engineering, Information Systems, Operations Management, or a relat",
    "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
@@ -2349,7 +2267,7 @@
    ],
    "PostedAt": "2026-12-04T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "workday",
    "Key": "asml|repair and reuse database intern",
    "Locations": [
     "San Diego, CA"
@@ -2358,6 +2276,43 @@
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614"
    ],
    "FirstSeen": "2026-12-05",
+   "New": false
+  },
+  {
+   "Company": "iHeartMedia",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Product",
+   "Title": "Digital Product Management Intern",
+   "Location": "NYC",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
+   "CanonicalURL": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-04T00:00:00.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "iheartmedia|digital product management intern",
+   "Locations": [
+    "NYC"
+   ],
+   "URLs": [
+    "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3"
+   ],
+   "FirstSeen": "2026-12-06",
    "New": false
   },
   {
@@ -2412,9 +2367,9 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Pursuing a Bachelor's degree or above in Engineering, Statistics, Mathematics, Computer Science, Data Science, or Information Systems",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
    "CanonicalURL": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
@@ -2423,13 +2378,53 @@
    ],
    "PostedAt": "2026-12-04T00:00:00.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "applied materials|product line management intern",
    "Locations": [
     "Santa Clara, CA"
    ],
    "URLs": [
     "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872"
+   ],
+   "FirstSeen": "2026-12-05",
+   "New": false
+  },
+  {
+   "Company": "NVIDIA",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "Agentic AI Engineer Intern - Summer 2027",
+   "Location": "Canada; Santa Clara, CA; United States; Santa Clara, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "$62/hr",
+   "PayMin": 62,
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+   "Sources": [
+    "Simplify",
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-04T18:44:11.058Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "nvidia|agentic ai engineer intern summer",
+   "Locations": [
+    "Canada; Santa Clara, CA; United States",
+    "Santa Clara, CA"
+   ],
+   "URLs": [
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524"
    ],
    "FirstSeen": "2026-12-05",
    "New": false
@@ -2449,9 +2444,9 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Currently pursuing a Bachelor’s, Master’s, or Ph.D. degree in Materials Science and Engineering, Mechanical Engineering, Chemical Engineering, Physics, Electrical Engineering, Data Science, or a relat",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
    "CanonicalURL": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
@@ -2460,7 +2455,7 @@
    ],
    "PostedAt": "2026-12-05T00:00:00.000Z",
    "Terms": "Winter 2027, Spring 2028, Summer 2028",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "kla|materials science data analytics r d intern",
    "Locations": [
     "Milpitas, CA"
@@ -2533,7 +2528,6 @@
    "Sources": [
     "Simplify",
     "speedyapply SWE",
-    "ATS Eightfold:apply.careers.microsoft.com",
     "vanshb03"
    ],
    "PostedAt": "2026-12-07T10:16:51.000Z",
@@ -2667,43 +2661,6 @@
    "New": false
   },
   {
-   "Company": "PNC",
-   "Category": "Banks & Financial Services",
-   "Tier": 5,
-   "Track": "Product",
-   "Title": "Product Innovation Intern",
-   "Location": "Philadelphia, PA; Pittsburgh, PA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1",
-   "CanonicalURL": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-07T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "pnc|product innovation intern",
-   "Locations": [
-    "Philadelphia, PA; Pittsburgh, PA"
-   ],
-   "URLs": [
-    "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1"
-   ],
-   "FirstSeen": "2026-12-08",
-   "New": false
-  },
-  {
    "Company": "Pinterest",
    "Category": "Big Tech",
    "Tier": 0,
@@ -2729,9 +2686,9 @@
     "speedyapply SWE",
     "ATS Greenhouse:pinterest"
    ],
-   "PostedAt": "2026-12-07T18:59:26.422Z",
+   "PostedAt": "2026-12-07T18:44:11.031Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "pinterest|software engineer intern",
    "Locations": [
     "Remote in USA"
@@ -2785,7 +2742,7 @@
    "Tier": 10,
    "Track": "Software",
    "Title": "Software Engineer Intern",
-   "Location": "Toronto, ON, Canada; Pittsburgh, PA; Draper, UT; Pittsburgh, PA; Sunnyvale, CA; Draper, UT +2",
+   "Location": "Toronto, ON, Canada; Pittsburgh, PA; Draper, UT; Sunnyvale, CA; Pittsburgh, PA; Draper, UT +2",
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
@@ -2805,20 +2762,20 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-18T18:59:26.422Z",
+   "PostedAt": "2026-12-18T18:44:11.031Z",
    "Terms": "Summer 2027",
    "DetailStatus": "error: HTTP 429",
    "Key": "proofpoint|software engineer intern",
    "Locations": [
     "Toronto, ON, Canada; Pittsburgh, PA; Draper, UT",
-    "Pittsburgh, PA",
     "Sunnyvale, CA",
+    "Pittsburgh, PA",
     "Draper, UT +2"
    ],
    "URLs": [
     "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
-    "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069",
     "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
+    "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069",
     "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
     "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093"
    ],
@@ -2927,9 +2884,9 @@
     "speedyapply SWE",
     "vanshb03"
    ],
-   "PostedAt": "2026-12-08T18:59:26.422Z",
+   "PostedAt": "2026-12-08T18:44:11.031Z",
    "Terms": "N/A",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "samsung|generative ai software engineer intern",
    "Locations": [
     "San Jose, CA"
@@ -2966,9 +2923,9 @@
     "speedyapply AI",
     "vanshb03"
    ],
-   "PostedAt": "2026-12-08T18:59:26.442Z",
+   "PostedAt": "2026-12-09T18:44:11.058Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "jsonld",
    "Key": "lucid motors|it ai engineering intern",
    "Locations": [
     "Newark, CA"
@@ -3005,7 +2962,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-08T21:37:22.000Z",
+   "PostedAt": "2026-12-09T18:44:11.058Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 403",
    "Key": "keysight|ai and business analytics intern",
@@ -3083,7 +3040,7 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-08T18:59:26.442Z",
+   "PostedAt": "2026-12-08T18:44:11.058Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 429",
    "Key": "booz allen hamilton|corporate growth ai data intelligence intern",
@@ -3172,6 +3129,43 @@
    "New": false
   },
   {
+   "Company": "Waymo",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "Intern",
+   "Location": "Mountain View, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+   "CanonicalURL": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-08T20:02:42.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "html",
+   "Key": "waymo|intern",
+   "Locations": [
+    "Mountain View, CA"
+   ],
+   "URLs": [
+    "https://careers.withwaymo.com/jobs?gh_jid=8464008"
+   ],
+   "FirstSeen": "2026-11-03",
+   "New": false
+  },
+  {
    "Company": "Emerson",
    "Category": "Fortune 500",
    "Tier": 12,
@@ -3205,6 +3199,43 @@
    ],
    "URLs": [
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"
+   ],
+   "FirstSeen": "2026-12-10",
+   "New": false
+  },
+  {
+   "Company": "General Motors",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
+   "Location": "Warren, MI",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575",
+   "CanonicalURL": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-09T00:00:00.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "general motors|summer intern research and development connected experience and agentic systems research",
+   "Locations": [
+    "Warren, MI"
+   ],
+   "URLs": [
+    "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575"
    ],
    "FirstSeen": "2026-12-10",
    "New": false
@@ -3363,6 +3394,43 @@
    "Company": "Motorola Solutions",
    "Category": "Enterprise & Consumer Tech",
    "Tier": 10,
+   "Track": "Data",
+   "Title": "Edge AI Engineer Intern",
+   "Location": "Plantation, FL",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
+   "CanonicalURL": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-09T00:00:00.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "motorola solutions|edge ai engineer intern",
+   "Locations": [
+    "Plantation, FL"
+   ],
+   "URLs": [
+    "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568"
+   ],
+   "FirstSeen": "2026-12-10",
+   "New": false
+  },
+  {
+   "Company": "Motorola Solutions",
+   "Category": "Enterprise & Consumer Tech",
+   "Tier": 10,
    "Track": "Software",
    "Title": "Audio Software Engineering Intern",
    "Location": "Plantation, FL",
@@ -3412,9 +3480,9 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
+   "Python": "yes",
+   "Undergrad": "yes",
+   "DegreeEvidence": "Bachelor's degree candidates with substantial research, academic project, or internship experience in machine learning and computer vision are encouraged to apply.",
    "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
@@ -3423,7 +3491,7 @@
    ],
    "PostedAt": "2026-12-09T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "workday",
    "Key": "asml|algorithm deep learning intern",
    "Locations": [
     "San Jose, CA"
@@ -3459,7 +3527,7 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-10T18:59:26.442Z",
+   "PostedAt": "2026-12-10T18:44:11.058Z",
    "Terms": "Summer 2027",
    "DetailStatus": "error: HTTP 429",
    "Key": "kla|edge ai smart sensors intern",
@@ -3469,7 +3537,8 @@
    "URLs": [
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1",
-    "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530"
+    "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
+    "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1"
    ],
    "FirstSeen": "2026-12-11",
    "New": false
@@ -3544,43 +3613,6 @@
    ],
    "URLs": [
     "https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false"
-   ],
-   "FirstSeen": "2026-12-11",
-   "New": false
-  },
-  {
-   "Company": "AstraZeneca",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Data",
-   "Title": "Process Development AI & Data Science Engineer Intern",
-   "Location": "Santa Monica, CA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
-   "CanonicalURL": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-10T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "astrazeneca|process development ai data science engineer intern",
-   "Locations": [
-    "Santa Monica, CA"
-   ],
-   "URLs": [
-    "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331"
    ],
    "FirstSeen": "2026-12-11",
    "New": false
@@ -3661,80 +3693,6 @@
    "New": false
   },
   {
-   "Company": "Genentech",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Data",
-   "Title": "2027 Summer Intern - Multimodal AI - Lab Automation",
-   "Location": "South SF",
-   "US": "unknown",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830",
-   "CanonicalURL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-10T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "genentech|summer intern multimodal ai lab automation",
-   "Locations": [
-    "South SF"
-   ],
-   "URLs": [
-    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830"
-   ],
-   "FirstSeen": "2026-12-11",
-   "New": false
-  },
-  {
-   "Company": "Genentech",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Data",
-   "Title": "Agentic AI Intern - AI for Drug Discovery",
-   "Location": "NYC",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
-   "CanonicalURL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-10T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "genentech|agentic ai intern ai for drug discovery",
-   "Locations": [
-    "NYC"
-   ],
-   "URLs": [
-    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324"
-   ],
-   "FirstSeen": "2026-12-11",
-   "New": false
-  },
-  {
    "Company": "General Dynamics",
    "Category": "Fortune 500",
    "Tier": 12,
@@ -3798,7 +3756,7 @@
    ],
    "PostedAt": "2026-12-11T00:08:24.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "jsonld",
    "Key": "lucid motors|adas product benchmarking analytics intern",
    "Locations": [
     "Newark, CA"
@@ -3834,9 +3792,9 @@
     "Simplify",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-11T18:59:26.422Z",
+   "PostedAt": "2026-12-11T18:44:11.031Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "planet|software engineer intern enterprise ai",
    "Locations": [
     "SF"
@@ -3873,7 +3831,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-10T18:59:26.422Z",
+   "PostedAt": "2026-12-10T18:44:11.031Z",
    "Terms": "N/A",
    "DetailStatus": "error: HTTP 429",
    "Key": "hewlett packard enterprise|cloud developer intern",
@@ -4005,43 +3963,6 @@
    "New": false
   },
   {
-   "Company": "Genentech",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Data",
-   "Title": "Scientific Reasoning & Agents Intern",
-   "Location": "South SF",
-   "US": "unknown",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027",
-   "CanonicalURL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-11T00:00:00.000Z",
-   "Terms": "Summer 2027, Fall 2027",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "genentech|scientific reasoning agents intern",
-   "Locations": [
-    "South SF"
-   ],
-   "URLs": [
-    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027"
-   ],
-   "FirstSeen": "2026-12-12",
-   "New": false
-  },
-  {
    "Company": "Elevance Health",
    "Category": "Fortune 500",
    "Tier": 12,
@@ -4168,8 +4089,8 @@
    "Pay": "",
    "PayMin": "",
    "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
+   "Undergrad": "yes",
+   "DegreeEvidence": "Pursuing a Bachelor's in Industrial Engineering, Physics, Electrical Engineering, Electronics, Micro-electronics, Mechanical Engineering, Material Science Engineering, or other related technical field",
    "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929",
@@ -4178,7 +4099,7 @@
    ],
    "PostedAt": "2026-12-11T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "workday",
    "Key": "asml|euv end to end industrialization intern",
    "Locations": [
     "Hillsboro, OR"
@@ -4199,15 +4120,15 @@
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
+   "DateNote": "term dates not stated; 12+ weeks, so a late-July start would run into October",
+   "Weeks": "12 wks",
    "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
+   "Pay": "$17-53/hr",
+   "PayMin": 17,
+   "Python": "yes",
+   "Undergrad": "",
    "DegreeEvidence": "",
-   "EducationNote": "",
+   "EducationNote": "Pursuit of a Graduate MS or Ph.D in relevant field is a plus.",
    "URL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439",
    "Sources": [
@@ -4215,7 +4136,7 @@
    ],
    "PostedAt": "2026-12-11T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "workday",
    "Key": "asml|euv software engineer intern",
    "Locations": [
     "San Diego, CA"
@@ -4403,7 +4324,7 @@
    ],
    "PostedAt": "2026-12-12T00:13:54.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "pinterest|product manager intern",
    "Locations": [
     "SF"
@@ -4631,7 +4552,7 @@
     "ATS Ashby:skydio",
     "vanshb03"
    ],
-   "PostedAt": "2026-12-15T18:59:26.422Z",
+   "PostedAt": "2026-12-15T18:44:11.031Z",
    "Terms": "Summer 2027",
    "DetailStatus": "ashby",
    "Key": "skydio|wireless software engineer intern",
@@ -4651,15 +4572,15 @@
    "Tier": 0,
    "Track": "Software",
    "Title": "Software Engineer Intern - Summer 2027",
-   "Location": "LA; NYC; Bellevue, WA; Sunnyvale, CA; Los Angeles, CA +3",
+   "Location": "LA; NYC; Bellevue, WA; Sunnyvale, CA",
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
    "DateNote": "Summer 2027 dates not stated",
    "Weeks": "",
    "Evidence": "",
-   "Pay": "$67/hr",
-   "PayMin": 67,
+   "Pay": "",
+   "PayMin": "",
    "Python": "",
    "Undergrad": "unverified",
    "DegreeEvidence": "",
@@ -4667,20 +4588,17 @@
    "URL": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
    "CanonicalURL": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
    "Sources": [
-    "Simplify",
-    "speedyapply SWE"
+    "Simplify"
    ],
-   "PostedAt": "2026-12-14T18:59:26.422Z",
+   "PostedAt": "2026-12-14T00:00:00.000Z",
    "Terms": "Summer 2027",
    "DetailStatus": "error: HTTP 429",
    "Key": "snap|software engineer intern summer",
    "Locations": [
-    "LA; NYC; Bellevue, WA; Sunnyvale, CA",
-    "Los Angeles, CA +3"
+    "LA; NYC; Bellevue, WA; Sunnyvale, CA"
    ],
    "URLs": [
-    "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
-    "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI"
+    "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI"
    ],
    "FirstSeen": "2026-12-15",
    "New": false
@@ -4910,7 +4828,7 @@
     "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3"
    ],
    "FirstSeen": "2026-12-23",
-   "New": true
+   "New": false
   },
   {
    "Company": "CACI",
@@ -5229,7 +5147,7 @@
    "PayMin": 42,
    "Python": "yes",
    "Undergrad": "yes",
-   "DegreeEvidence": ". Undergraduate Rate",
+   "DegreeEvidence": "Undergraduate Rate",
    "EducationNote": "",
    "URL": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
    "CanonicalURL": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
@@ -5237,9 +5155,9 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-17T18:59:26.442Z",
+   "PostedAt": "2026-12-17T18:44:11.058Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "planet|machine learning ai intern",
    "Locations": [
     "SF"
@@ -5277,9 +5195,9 @@
     "speedyapply SWE",
     "ATS Greenhouse:andurilindustries"
    ],
-   "PostedAt": "2026-12-17T18:59:26.422Z",
+   "PostedAt": "2026-12-17T18:44:11.031Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "anduril|software engineer intern connected warfare",
    "Locations": [
     "Washington, DC"
@@ -5318,7 +5236,7 @@
    ],
    "PostedAt": "2026-12-16T23:26:50.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "figure|middleware intern",
    "Locations": [
     "San Jose, CA"
@@ -5429,7 +5347,7 @@
    ],
    "PostedAt": "2026-12-16T00:00:00.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "html",
+   "DetailStatus": "error: HTTP 429",
    "Key": "genentech|data and digital catalysts intern",
    "Locations": [
     "South SF"
@@ -5655,7 +5573,7 @@
     "ATS Ashby:handshake",
     "vanshb03"
    ],
-   "PostedAt": "2026-12-17T18:59:26.422Z",
+   "PostedAt": "2026-12-17T18:44:11.031Z",
    "Terms": "Summer 2027",
    "DetailStatus": "ashby",
    "Key": "handshake|software engineer intern",
@@ -5885,9 +5803,9 @@
     "speedyapply SWE",
     "vanshb03"
    ],
-   "PostedAt": "2026-12-17T18:59:26.422Z",
+   "PostedAt": "2026-12-17T18:44:11.031Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "planet|radiometry software engineering intern calibration validation",
    "Locations": [
     "SF",
@@ -5952,9 +5870,9 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": ". Current enrollment in a bachelor's, master's, or PhD program in a quantitative discipline such as mathematics, statistics, computer science, engineering, physics, economics, or a related field",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684",
    "CanonicalURL": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684",
@@ -5963,7 +5881,7 @@
    ],
    "PostedAt": "2026-12-17T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "jain|commodities quantitative research extern intern",
    "Locations": [
     "London, UK; Houston, TX"
@@ -5991,7 +5909,7 @@
    "PayMin": 40,
    "Python": "yes",
    "Undergrad": "yes",
-   "DegreeEvidence": ". Undergraduate Rate",
+   "DegreeEvidence": "Undergraduate Rate",
    "EducationNote": "",
    "URL": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
    "CanonicalURL": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
@@ -5999,9 +5917,9 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-18T18:59:26.442Z",
+   "PostedAt": "2026-12-18T18:44:11.058Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "planet|edge ai intern",
    "Locations": [
     "SF"
@@ -6038,9 +5956,9 @@
     "speedyapply SWE",
     "ATS Greenhouse:schonfeld"
    ],
-   "PostedAt": "2026-12-18T18:59:26.422Z",
+   "PostedAt": "2026-12-18T18:44:11.031Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "schonfeld|software engineer intern",
    "Locations": [
     "Greenwich, CT"
@@ -6078,9 +5996,9 @@
     "ATS Greenhouse:schonfeld",
     "vanshb03"
    ],
-   "PostedAt": "2026-12-18T18:59:26.442Z",
+   "PostedAt": "2026-12-18T18:44:11.058Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "schonfeld|quantitative research intern",
    "Locations": [
     "Greenwich, CT"
@@ -6157,7 +6075,7 @@
    ],
    "PostedAt": "2026-12-18T00:31:16.000Z",
    "Terms": "N/A",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "roblox|analytics data product intern",
    "Locations": [
     "San Mateo, CA"
@@ -6355,49 +6273,6 @@
    "New": false
   },
   {
-   "Company": "Proofpoint",
-   "Category": "Enterprise & Consumer Tech",
-   "Tier": 10,
-   "Track": "Data",
-   "Title": "AI Engineer Intern",
-   "Location": "Washington; Toronto, ON, Canada; California; Texas; Florida; NYC; Illinois; Sunnyvale, CA; California, USA +5",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
-   "CanonicalURL": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
-   "Sources": [
-    "Simplify",
-    "vanshb03",
-    "speedyapply AI"
-   ],
-   "PostedAt": "2026-12-18T18:59:26.442Z",
-   "Terms": "N/A",
-   "DetailStatus": "html",
-   "Key": "proofpoint|ai engineer intern",
-   "Locations": [
-    "Washington; Toronto, ON, Canada; California; Texas; Florida; NYC; Illinois",
-    "Sunnyvale, CA",
-    "California, USA +5"
-   ],
-   "URLs": [
-    "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
-    "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
-    "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1"
-   ],
-   "FirstSeen": "2026-12-08",
-   "New": false
-  },
-  {
    "Company": "Tanium",
    "Category": "High-Growth Tech",
    "Tier": 9,
@@ -6422,9 +6297,9 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-18T18:59:26.442Z",
+   "PostedAt": "2026-12-18T18:44:11.058Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "tanium|ai data scientist intern",
    "Locations": [
     "Emeryville, CA; Durham, NC"
@@ -6460,7 +6335,7 @@
     "Simplify",
     "ATS Workday:salesforce/External_Career_Site"
    ],
-   "PostedAt": "2026-12-18T19:00:05.962Z",
+   "PostedAt": "2026-12-18T18:44:48.689Z",
    "Terms": "Summer 2027",
    "DetailStatus": "workday",
    "Key": "salesforce|product program management intern",
@@ -6669,11 +6544,11 @@
    "Title": "Software Engineer Intern - Summer 2027",
    "Location": "Palo Alto, CA",
    "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
+   "Bucket": "flex",
+   "Dates": "Jul, 12 wks",
+   "DateNote": "start day not stated - confirm it is mid/late month",
+   "Weeks": "12 wks",
+   "Evidence": "Start date * Month January February March April May June July August September October November December Year 2034 2033 2032 2031 2030 2029 2028 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 ",
    "Pay": "$60-63/hr",
    "PayMin": 60,
    "Python": "yes",
@@ -6686,52 +6561,15 @@
     "Simplify",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-19T18:59:26.422Z",
+   "PostedAt": "2026-12-19T18:44:11.031Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "greenhouse",
+   "DetailStatus": "html",
    "Key": "rubrik|software engineer intern summer",
    "Locations": [
     "Palo Alto, CA"
    ],
    "URLs": [
     "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334"
-   ],
-   "FirstSeen": "2026-12-19",
-   "New": false
-  },
-  {
-   "Company": "Santander",
-   "Category": "Investment Banks",
-   "Tier": 4,
-   "Track": "Product",
-   "Title": "Digital Product Management & Transformation Intern",
-   "Location": "Miami, FL; NYC",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
-   "CanonicalURL": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-18T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "santander|digital product management transformation intern",
-   "Locations": [
-    "Miami, FL; NYC"
-   ],
-   "URLs": [
-    "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856"
    ],
    "FirstSeen": "2026-12-19",
    "New": false
@@ -6762,7 +6600,7 @@
    ],
    "PostedAt": "2026-12-18T00:00:00.000Z",
    "Terms": "Summer 2027",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "html",
    "Key": "santander|data analytics intern",
    "Locations": [
     "Boston, MA"
@@ -6786,11 +6624,11 @@
    "DateNote": "term dates not stated",
    "Weeks": "",
    "Evidence": "",
-   "Pay": "$25-50/hr",
-   "PayMin": 25,
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": ". Required Qualifications: Currently enrolled in an undergraduate or graduate degree in: Civil and Environmental Engineering, Mechanical Engineering, Chemical Engineering, Management/Sustainability or",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2",
    "CanonicalURL": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2",
@@ -6893,7 +6731,7 @@
    "Tier": 6,
    "Track": "Software",
    "Title": "Early Career Intern - Engineering",
-   "Location": "Atlanta, GA; Atlanta, Georgia",
+   "Location": "Atlanta, GA",
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
@@ -6909,20 +6747,17 @@
    "URL": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341",
    "CanonicalURL": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341",
    "Sources": [
-    "Simplify",
-    "ATS Workday:invesco/IVZ"
+    "Simplify"
    ],
-   "PostedAt": "2026-12-18T19:00:05.966Z",
+   "PostedAt": "2026-12-18T00:00:00.000Z",
    "Terms": "Summer 2027",
    "DetailStatus": "error: HTTP 429",
    "Key": "invesco|early career intern engineering",
    "Locations": [
-    "Atlanta, GA",
-    "Atlanta, Georgia"
+    "Atlanta, GA"
    ],
    "URLs": [
-    "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341",
-    "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1"
+    "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341"
    ],
    "FirstSeen": "2026-12-19",
    "New": false
@@ -7081,43 +6916,6 @@
    "New": false
   },
   {
-   "Company": "Genentech",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Data",
-   "Title": "Summer Intern - Structure & Simulation, AIDD",
-   "Location": "South SF",
-   "US": "unknown",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333",
-   "CanonicalURL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-21T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "html",
-   "Key": "genentech|summer intern structure simulation aidd",
-   "Locations": [
-    "South SF"
-   ],
-   "URLs": [
-    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333"
-   ],
-   "FirstSeen": "2026-12-21",
-   "New": false
-  },
-  {
    "Company": "State Street",
    "Category": "Banks & Financial Services",
    "Tier": 5,
@@ -7180,87 +6978,13 @@
    ],
    "PostedAt": "2026-12-21T00:00:00.000Z",
    "Terms": "N/A",
-   "DetailStatus": "html",
+   "DetailStatus": "error: HTTP 429",
    "Key": "asml|algorithm apps engineer intern",
    "Locations": [
     "San Jose, CA"
    ],
    "URLs": [
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586"
-   ],
-   "FirstSeen": "2026-12-21",
-   "New": false
-  },
-  {
-   "Company": "Santander",
-   "Category": "Investment Banks",
-   "Tier": 4,
-   "Track": "Product",
-   "Title": "Digital Product Management Intern",
-   "Location": "Boston, MA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
-   "CanonicalURL": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-21T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "html",
-   "Key": "santander|digital product management intern",
-   "Locations": [
-    "Boston, MA"
-   ],
-   "URLs": [
-    "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005"
-   ],
-   "FirstSeen": "2026-12-21",
-   "New": false
-  },
-  {
-   "Company": "Santander",
-   "Category": "Investment Banks",
-   "Tier": 4,
-   "Track": "Finance",
-   "Title": "Risk Model Development Intern",
-   "Location": "Boston, MA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055",
-   "CanonicalURL": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-21T00:00:00.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "html",
-   "Key": "santander|risk model development intern",
-   "Locations": [
-    "Boston, MA"
-   ],
-   "URLs": [
-    "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055"
    ],
    "FirstSeen": "2026-12-21",
    "New": false
@@ -7378,43 +7102,6 @@
     "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137"
    ],
    "FirstSeen": "2026-12-21",
-   "New": false
-  },
-  {
-   "Company": "Bessemer Trust",
-   "Category": "Asset Management",
-   "Tier": 6,
-   "Track": "Software",
-   "Title": "Software Engineer Intern",
-   "Location": "Woodbridge Township, NJ",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://myjobs.adp.com/bessemer/job/5001244571500",
-   "CanonicalURL": "https://myjobs.adp.com/bessemer/job/5001244571500",
-   "Sources": [
-    "Simplify"
-   ],
-   "PostedAt": "2026-12-21T23:35:39.000Z",
-   "Terms": "Summer 2027",
-   "DetailStatus": "html",
-   "Key": "bessemer trust|software engineer intern",
-   "Locations": [
-    "Woodbridge Township, NJ"
-   ],
-   "URLs": [
-    "https://myjobs.adp.com/bessemer/job/5001244571500"
-   ],
-   "FirstSeen": "2026-12-22",
    "New": false
   },
   {
@@ -7590,7 +7277,7 @@
     "Simplify",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-22T18:59:26.442Z",
+   "PostedAt": "2026-12-22T18:44:11.058Z",
    "Terms": "N/A",
    "DetailStatus": "smartrecruiters",
    "Key": "bosch|ai ml foundation models intern",
@@ -7778,47 +7465,7 @@
     "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781"
    ],
    "FirstSeen": "2026-12-23",
-   "New": true
-  },
-  {
-   "Company": "Leidos",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Data",
-   "Title": "AI/Automation Development Intern - Assessment & Authorization",
-   "Location": "Remote in USA; Remote; United States",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
-   "CanonicalURL": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
-   "Sources": [
-    "Simplify",
-    "vanshb03"
-   ],
-   "PostedAt": "2026-12-22T00:00:00.000Z",
-   "Terms": "N/A",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "leidos|ai automation development intern assessment authorization",
-   "Locations": [
-    "Remote in USA",
-    "Remote",
-    "United States"
-   ],
-   "URLs": [
-    "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781"
-   ],
-   "FirstSeen": "2026-12-23",
-   "New": true
+   "New": false
   },
   {
    "Company": "Copart",
@@ -7855,7 +7502,7 @@
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446"
    ],
    "FirstSeen": "2026-12-23",
-   "New": true
+   "New": false
   },
   {
    "Company": "Tesla",
@@ -7892,7 +7539,7 @@
     "https://www.tesla.com/careers/search/job/293429"
    ],
    "FirstSeen": "2026-12-23",
-   "New": true
+   "New": false
   },
   {
    "Company": "CACI",
@@ -7929,6 +7576,235 @@
     "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005"
    ],
    "FirstSeen": "2026-12-23",
+   "New": false
+  },
+  {
+   "Company": "NetApp",
+   "Category": "Enterprise & Consumer Tech",
+   "Tier": 10,
+   "Track": "Data",
+   "Title": "AI Intern",
+   "Location": "San Jose, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "yes",
+   "Undergrad": "",
+   "DegreeEvidence": "",
+   "EducationNote": ". Must be enrolled in an academic or professional program.",
+   "URL": "https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors",
+   "CanonicalURL": "https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800",
+   "Sources": [
+    "Simplify",
+    "vanshb03"
+   ],
+   "PostedAt": "2026-12-23T19:32:34.000Z",
+   "Terms": "N/A",
+   "DetailStatus": "html",
+   "Key": "netapp|ai intern",
+   "Locations": [
+    "San Jose, CA"
+   ],
+   "URLs": [
+    "https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors",
+    "https://netapp.eightfold.ai/careers/job/46316529"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
+  },
+  {
+   "Company": "Adobe",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Product",
+   "Title": "GTM AI Product Management Intern",
+   "Location": "San Jose, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+   "CanonicalURL": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+   "Sources": [
+    "Simplify",
+    "ATS Workday:adobe/external_experienced"
+   ],
+   "PostedAt": "2026-12-23T18:44:48.690Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "adobe|gtm ai product management intern",
+   "Locations": [
+    "San Jose, CA"
+   ],
+   "URLs": [
+    "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
+  },
+  {
+   "Company": "Adobe",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "GTM AI Engineer Intern",
+   "Location": "San Jose, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+   "CanonicalURL": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+   "Sources": [
+    "Simplify",
+    "ATS Workday:adobe/external_experienced",
+    "vanshb03"
+   ],
+   "PostedAt": "2026-12-23T18:44:48.690Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "adobe|gtm ai engineer intern",
+   "Locations": [
+    "San Jose, CA"
+   ],
+   "URLs": [
+    "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
+  },
+  {
+   "Company": "Analog Devices",
+   "Category": "Enterprise & Consumer Tech",
+   "Tier": 10,
+   "Track": "Data",
+   "Title": "AI and Agentic Engineering Intern",
+   "Location": "San Jose, CA; Canada; United States; Boston, MA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126",
+   "CanonicalURL": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-23T00:00:00.000Z",
+   "Terms": "N/A",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "analog devices|ai and agentic engineering intern",
+   "Locations": [
+    "San Jose, CA; Canada; United States",
+    "Boston, MA"
+   ],
+   "URLs": [
+    "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126",
+    "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
+  },
+  {
+   "Company": "Genentech",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Software",
+   "Title": "Intern - Multiple Teams",
+   "Location": "South SF",
+   "US": "unknown",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079",
+   "CanonicalURL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-23T00:00:00.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "genentech|intern multiple teams",
+   "Locations": [
+    "South SF"
+   ],
+   "URLs": [
+    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
+  },
+  {
+   "Company": "Genentech",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Software",
+   "Title": "Summer Intern - Functional Genomics, Automation",
+   "Location": "South SF",
+   "US": "unknown",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
+   "CanonicalURL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
+   "Sources": [
+    "Simplify"
+   ],
+   "PostedAt": "2026-12-24T00:00:00.000Z",
+   "Terms": "Summer 2027",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "genentech|summer intern functional genomics automation",
+   "Locations": [
+    "South SF"
+   ],
+   "URLs": [
+    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071"
+   ],
+   "FirstSeen": "2026-12-24",
    "New": true
   },
   {
@@ -8073,7 +7949,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-17T18:59:26.422Z",
+   "PostedAt": "2026-12-17T18:44:11.031Z",
    "Terms": "Summer",
    "DetailStatus": "error: HTTP 403",
    "Key": "keysight|r d software engineering intern",
@@ -8125,154 +8001,6 @@
     "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065"
    ],
    "FirstSeen": "2026-11-03",
-   "New": false
-  },
-  {
-   "Company": "Motorola Solutions",
-   "Category": "Enterprise & Consumer Tech",
-   "Tier": 10,
-   "Track": "Software",
-   "Title": "Mission Critical Networks Software Engineer Intern",
-   "Location": "Schaumburg, IL; Chicago, IL",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631",
-   "CanonicalURL": "https://go.vansh.nyc/1Hn",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-23T21:13:47.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "motorola solutions|mission critical networks software engineer intern",
-   "Locations": [
-    "Schaumburg, IL; Chicago, IL"
-   ],
-   "URLs": [
-    "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631"
-   ],
-   "FirstSeen": "2026-11-23",
-   "New": false
-  },
-  {
-   "Company": "Trimble",
-   "Category": "Enterprise & Consumer Tech",
-   "Tier": 10,
-   "Track": "Software",
-   "Title": "AI Software Developer Engineer in Test Intern",
-   "Location": "Lake Oswego, OR",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
-   "CanonicalURL": "https://go.vansh.nyc/1I5",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-24T04:09:43.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "trimble|ai software developer engineer in test intern",
-   "Locations": [
-    "Lake Oswego, OR"
-   ],
-   "URLs": [
-    "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210"
-   ],
-   "FirstSeen": "2026-12-02",
-   "New": false
-  },
-  {
-   "Company": "NVIDIA",
-   "Category": "Big Tech",
-   "Tier": 0,
-   "Track": "Software",
-   "Title": "Developer Technology Intern, AI",
-   "Location": "Santa Clara, CA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Currently pursuing BS, MS, or PhD in engineering or related Computer Science discipline.",
-   "EducationNote": "",
-   "URL": "https://jobs.nvidia.com/careers/job/893398824101",
-   "CanonicalURL": "https://go.vansh.nyc/1Im",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-24T18:39:21.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "eightfold",
-   "Key": "nvidia|developer technology intern ai",
-   "Locations": [
-    "Santa Clara, CA"
-   ],
-   "URLs": [
-    "https://jobs.nvidia.com/careers/job/893398824101"
-   ],
-   "FirstSeen": "2026-11-24",
-   "New": false
-  },
-  {
-   "Company": "General Motors",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Software",
-   "Title": "Software Verification Engineer Intern, AV/AI Platform",
-   "Location": "Warren, MI",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697",
-   "CanonicalURL": "https://go.vansh.nyc/1Ir",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-24T17:39:35.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "general motors|software verification engineer intern av ai platform",
-   "Locations": [
-    "Warren, MI"
-   ],
-   "URLs": [
-    "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697"
-   ],
-   "FirstSeen": "2026-12-02",
    "New": false
   },
   {
@@ -8374,7 +8102,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-25T18:59:26.442Z",
+   "PostedAt": "2026-11-25T18:44:11.058Z",
    "Terms": "Summer",
    "DetailStatus": "html",
    "Key": "sambanova|ai performance engineer intern",
@@ -8385,43 +8113,6 @@
    "URLs": [
     "https://sambanova.ai/company/careers/job-openings?gh_jid=6271183004",
     "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004"
-   ],
-   "FirstSeen": "2026-11-25",
-   "New": false
-  },
-  {
-   "Company": "Nasdaq",
-   "Category": "Banks & Financial Services",
-   "Tier": 5,
-   "Track": "Data",
-   "Title": "Data Engineering Intern",
-   "Location": "Denver, CO",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379",
-   "CanonicalURL": "https://go.vansh.nyc/1Jl",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-24T18:10:07.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "nasdaq|data engineering intern",
-   "Locations": [
-    "Denver, CO"
-   ],
-   "URLs": [
-    "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379"
    ],
    "FirstSeen": "2026-11-25",
    "New": false
@@ -8451,7 +8142,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-25T18:59:26.442Z",
+   "PostedAt": "2026-11-25T18:44:11.058Z",
    "Terms": "Summer",
    "DetailStatus": "html",
    "Key": "sambanova|ml infrastructure engineer intern",
@@ -8528,7 +8219,7 @@
     "vanshb03",
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-25T18:59:26.442Z",
+   "PostedAt": "2026-11-25T18:44:11.058Z",
    "Terms": "Summer",
    "DetailStatus": "html",
    "Key": "sambanova|machine learning engineer intern",
@@ -8667,11 +8358,11 @@
    "DateNote": "Summer 2027 dates not stated",
    "Weeks": "",
    "Evidence": "",
-   "Pay": "$30/hr",
-   "PayMin": 30,
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Currently pursuing a bachelor’s degree in Data Science, Statistics, Math, Computer Science, Computer Information Systems or other relevant quantitative fields",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675",
    "CanonicalURL": "https://go.vansh.nyc/1K9",
@@ -8691,43 +8382,6 @@
     "https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675"
    ],
    "FirstSeen": "2026-11-03",
-   "New": false
-  },
-  {
-   "Company": "Genentech",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Software",
-   "Title": "Software Engineer Intern, Robotics Lab Automation",
-   "Location": "South San Francisco, CA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832",
-   "CanonicalURL": "https://go.vansh.nyc/1KV",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-11-24T03:11:27.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "html",
-   "Key": "genentech|software engineer intern robotics lab automation",
-   "Locations": [
-    "South San Francisco, CA"
-   ],
-   "URLs": [
-    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832"
-   ],
-   "FirstSeen": "2026-12-02",
    "New": false
   },
   {
@@ -9205,7 +8859,7 @@
    ],
    "PostedAt": "2026-11-30T00:00:00.000Z",
    "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "html",
    "Key": "zebra|product management intern gen ai",
    "Locations": [
     "Holtsville, NY"
@@ -9501,7 +9155,7 @@
    ],
    "PostedAt": "2026-12-01T22:08:32.000Z",
    "Terms": "Summer",
-   "DetailStatus": "html",
+   "DetailStatus": "error: HTTP 429",
    "Key": "centene|undergraduate security engineering intern ai automation",
    "Locations": [
     "Remote; United States"
@@ -10333,6 +9987,43 @@
    "New": false
   },
   {
+   "Company": "Proofpoint",
+   "Category": "Enterprise & Consumer Tech",
+   "Tier": 10,
+   "Track": "Data",
+   "Title": "AI Engineer Intern",
+   "Location": "Sunnyvale, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
+   "CanonicalURL": "https://go.vansh.nyc/1Uu",
+   "Sources": [
+    "vanshb03"
+   ],
+   "PostedAt": "2026-12-07T00:00:00.000Z",
+   "Terms": "Summer",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "proofpoint|ai engineer intern",
+   "Locations": [
+    "Sunnyvale, CA"
+   ],
+   "URLs": [
+    "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099"
+   ],
+   "FirstSeen": "2026-12-08",
+   "New": false
+  },
+  {
    "Company": "Bristol Myers Squibb",
    "Category": "Fortune 500",
    "Tier": 12,
@@ -10699,43 +10390,6 @@
    ],
    "URLs": [
     "https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007"
-   ],
-   "FirstSeen": "2026-12-10",
-   "New": false
-  },
-  {
-   "Company": "Motorola Solutions",
-   "Category": "Enterprise & Consumer Tech",
-   "Tier": 10,
-   "Track": "Data",
-   "Title": "Edge AI Engineer Intern",
-   "Location": "Plantation, FL",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
-   "CanonicalURL": "https://go.vansh.nyc/1Wp",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-12-09T00:00:00.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "motorola solutions|edge ai engineer intern",
-   "Locations": [
-    "Plantation, FL"
-   ],
-   "URLs": [
-    "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568"
    ],
    "FirstSeen": "2026-12-10",
    "New": false
@@ -11289,7 +10943,7 @@
    ],
    "PostedAt": "2026-12-11T00:00:00.000Z",
    "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "html",
    "Key": "zebra|software engineer intern",
    "Locations": [
     "Lincolnshire, IL"
@@ -11639,43 +11293,6 @@
    "Company": "Motorola Solutions",
    "Category": "Enterprise & Consumer Tech",
    "Tier": 10,
-   "Track": "Data",
-   "Title": "Data Scientist Intern",
-   "Location": "Schaumburg, IL",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
-   "CanonicalURL": "https://go.vansh.nyc/1Zz",
-   "Sources": [
-    "vanshb03"
-   ],
-   "PostedAt": "2026-12-14T00:00:00.000Z",
-   "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "motorola solutions|data scientist intern",
-   "Locations": [
-    "Schaumburg, IL"
-   ],
-   "URLs": [
-    "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024"
-   ],
-   "FirstSeen": "2026-12-04",
-   "New": false
-  },
-  {
-   "Company": "Motorola Solutions",
-   "Category": "Enterprise & Consumer Tech",
-   "Tier": 10,
    "Track": "Software",
    "Title": "Cyber Security Intern",
    "Location": "Chicago, IL",
@@ -11993,7 +11610,7 @@
     "vanshb03",
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-16T18:59:26.422Z",
+   "PostedAt": "2026-12-16T18:44:11.031Z",
    "Terms": "Summer",
    "DetailStatus": "error: HTTP 403",
    "Key": "keysight|software verification engineering intern",
@@ -13039,7 +12656,7 @@
    ],
    "PostedAt": "2026-12-21T00:00:00.000Z",
    "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "html",
    "Key": "cisco|site reliability engineer i intern",
    "Locations": [
     "Research Triangle Park, NC"
@@ -13159,7 +12776,7 @@
     "https://lockheedmartin.eightfold.ai/careers/job/996478497993"
    ],
    "FirstSeen": "2026-12-23",
-   "New": true
+   "New": false
   },
   {
    "Company": "T-Mobile",
@@ -13187,7 +12804,7 @@
    ],
    "PostedAt": "2026-12-22T18:08:54.000Z",
    "Terms": "Summer",
-   "DetailStatus": "error: HTTP 429",
+   "DetailStatus": "html",
    "Key": "t mobile|cybersecurity engineer intern",
    "Locations": [
     "Atlanta, GA"
@@ -13196,7 +12813,44 @@
     "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505"
    ],
    "FirstSeen": "2026-12-23",
-   "New": true
+   "New": false
+  },
+  {
+   "Company": "Leidos",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "AI/Automation Development Intern, Assessment & Authorization",
+   "Location": "Remote; United States",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
+   "CanonicalURL": "https://go.vansh.nyc/27Q",
+   "Sources": [
+    "vanshb03"
+   ],
+   "PostedAt": "2026-12-22T00:00:00.000Z",
+   "Terms": "Summer",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "leidos|ai automation development intern assessment authorization",
+   "Locations": [
+    "Remote; United States"
+   ],
+   "URLs": [
+    "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781"
+   ],
+   "FirstSeen": "2026-12-23",
+   "New": false
   },
   {
    "Company": "Western Digital",
@@ -13233,6 +12887,80 @@
     "https://jobs.smartrecruiters.com/WesternDigital/744000168625309"
    ],
    "FirstSeen": "2026-12-23",
+   "New": false
+  },
+  {
+   "Company": "Lockheed Martin",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Software",
+   "Title": "Cyber Software Engineer Intern",
+   "Location": "Herndon, VA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "yes",
+   "Undergrad": "",
+   "DegreeEvidence": "",
+   "EducationNote": ". Enrolled in a degree program majoring in Computer Science, Computer Engineering, Electrical Engineering, or related discipline.",
+   "URL": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+   "CanonicalURL": "https://go.vansh.nyc/28v",
+   "Sources": [
+    "vanshb03"
+   ],
+   "PostedAt": "2026-12-22T21:34:50.000Z",
+   "Terms": "Summer",
+   "DetailStatus": "eightfold",
+   "Key": "lockheed martin|cyber software engineer intern",
+   "Locations": [
+    "Herndon, VA"
+   ],
+   "URLs": [
+    "https://lockheedmartin.eightfold.ai/careers/job/996477642584"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
+  },
+  {
+   "Company": "TikTok",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Software",
+   "Title": "Software Engineer Project Intern, AI Agent Security",
+   "Location": "San Jose, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "$60/hr",
+   "PayMin": 60,
+   "Python": "yes",
+   "Undergrad": "yes",
+   "DegreeEvidence": "Minimum Qualifications - Currently pursuing a Bachelor’s degree in Computer Science, Computer Engineering, Cybersecurity, or related fields - Solid fundamentals in computer science, including algorith",
+   "EducationNote": "",
+   "URL": "https://joinbytedance.com/search/7721601232116353333",
+   "CanonicalURL": "https://go.vansh.nyc/28L",
+   "Sources": [
+    "vanshb03"
+   ],
+   "PostedAt": "2026-12-24T01:08:02.000Z",
+   "Terms": "Summer",
+   "DetailStatus": "html",
+   "Key": "tiktok|software engineer project intern ai agent security",
+   "Locations": [
+    "San Jose, CA"
+   ],
+   "URLs": [
+    "https://joinbytedance.com/search/7721601232116353333"
+   ],
+   "FirstSeen": "2026-12-24",
    "New": true
   },
   {
@@ -13259,7 +12987,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-15T18:59:26.422Z",
+   "PostedAt": "2026-12-15T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "nvidia|developer relations intern physical ai summer",
@@ -13296,7 +13024,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-15T18:59:26.422Z",
+   "PostedAt": "2026-12-15T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "rivian|software engineering intern ai platform autonomy summer",
@@ -13334,7 +13062,7 @@
     "speedyapply SWE",
     "ATS Workday:salesforce/External_Career_Site"
    ],
-   "PostedAt": "2026-12-10T19:00:05.962Z",
+   "PostedAt": "2026-12-10T18:44:48.689Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "salesforce|summer intern devops engineer security government",
@@ -13374,7 +13102,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-30T18:59:26.422Z",
+   "PostedAt": "2026-11-30T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "nvidia|developer relationship management intern nvidia drive automotive summer",
@@ -13411,7 +13139,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-22T18:59:26.422Z",
+   "PostedAt": "2026-12-22T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "smartrecruiters",
    "Key": "bosch|software engineering intern agentic ai platform",
@@ -13422,7 +13150,7 @@
     "https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform?oga=true"
    ],
    "FirstSeen": "2026-12-23",
-   "New": true
+   "New": false
   },
   {
    "Company": "Kodiak Robotics",
@@ -13448,7 +13176,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-22T18:59:26.422Z",
+   "PostedAt": "2026-12-22T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "greenhouse",
    "Key": "kodiak robotics|software internships general application",
@@ -13485,7 +13213,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-22T18:59:26.422Z",
+   "PostedAt": "2026-12-22T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "motorola solutions|software system technologist intern summer internship",
@@ -13504,7 +13232,7 @@
    "Tier": 10,
    "Track": "Software",
    "Title": "Internship - Software Engineer",
-   "Location": "Wilton, CT",
+   "Location": "Wilton, CT; San Diego, CA",
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
@@ -13522,15 +13250,17 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-21T18:59:26.422Z",
+   "PostedAt": "2026-12-21T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "asml|internship software engineer",
    "Locations": [
-    "Wilton, CT"
+    "Wilton, CT",
+    "San Diego, CA"
    ],
    "URLs": [
-    "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361"
+    "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361",
+    "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214"
    ],
    "FirstSeen": "2026-11-26",
    "New": false
@@ -13559,7 +13289,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-21T18:59:26.422Z",
+   "PostedAt": "2026-12-21T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "booz allen hamilton|software engineer intern",
@@ -13570,7 +13300,7 @@
     "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712"
    ],
    "FirstSeen": "2026-12-23",
-   "New": true
+   "New": false
   },
   {
    "Company": "Cisco",
@@ -13596,7 +13326,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-21T18:59:26.422Z",
+   "PostedAt": "2026-12-21T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "cisco|site reliability engineer i intern united states",
@@ -13633,7 +13363,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-21T18:59:26.422Z",
+   "PostedAt": "2026-12-21T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "copart|software engineering intern",
@@ -13672,7 +13402,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-17T18:59:26.422Z",
+   "PostedAt": "2026-12-17T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "eightfold",
    "Key": "lockheed martin|software engineer cyber intern",
@@ -13709,7 +13439,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-17T18:59:26.422Z",
+   "PostedAt": "2026-12-17T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "motorola solutions|software engineering summer internship",
@@ -13746,7 +13476,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-17T18:59:26.422Z",
+   "PostedAt": "2026-12-17T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "greenhouse",
    "Key": "planet|intern geometric software engineer",
@@ -13783,7 +13513,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-16T18:59:26.422Z",
+   "PostedAt": "2026-12-16T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "asml|internship application software qa engineer",
@@ -13820,7 +13550,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-16T18:59:26.422Z",
+   "PostedAt": "2026-12-16T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "charles schwab|model risk software engineering intern southlake only",
@@ -13857,7 +13587,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-16T18:59:26.422Z",
+   "PostedAt": "2026-12-16T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "kla|software engineering intern",
@@ -13896,7 +13626,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-15T18:59:26.422Z",
+   "PostedAt": "2026-12-15T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "caci|application developer intern summer",
@@ -13933,7 +13663,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-15T18:59:26.422Z",
+   "PostedAt": "2026-12-15T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "general dynamics|software intern engineer",
@@ -13970,7 +13700,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-14T18:59:26.422Z",
+   "PostedAt": "2026-12-14T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "freddie mac|software engineering and data intern summer",
@@ -14007,7 +13737,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-14T18:59:26.422Z",
+   "PostedAt": "2026-12-14T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "trimble|hardware software test engineer intern",
@@ -14044,7 +13774,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-13T18:59:26.422Z",
+   "PostedAt": "2026-12-13T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "general motors|summer intern software engineer av ai platform",
@@ -14067,23 +13797,23 @@
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
-   "DateNote": "term dates not stated; 12+ weeks, so a late-July start would run into October",
-   "Weeks": "12 wks",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
    "Evidence": "",
-   "Pay": "$17-53/hr",
-   "PayMin": 17,
-   "Python": "yes",
-   "Undergrad": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
    "DegreeEvidence": "",
-   "EducationNote": "Pursuit of a Graduate MS or Ph.D in relevant field is a plus.",
+   "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439",
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-11T18:59:26.422Z",
+   "PostedAt": "2026-12-11T18:44:11.031Z",
    "Terms": "",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "asml|internship euv software engineer",
    "Locations": [
     "San Diego, CA"
@@ -14099,12 +13829,12 @@
    "Category": "Fortune 500",
    "Tier": 12,
    "Track": "Software",
-   "Title": "Full-Stack Application Development Intern - Summer 2027",
+   "Title": "Network Developer Intern",
    "Location": "Scottsdale, AZ +2",
    "US": "us",
    "Bucket": "ask",
    "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
+   "DateNote": "term dates not stated",
    "Weeks": "",
    "Evidence": "",
    "Pay": "",
@@ -14113,22 +13843,22 @@
    "Undergrad": "unverified",
    "DegreeEvidence": "",
    "EducationNote": "",
-   "URL": "https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job",
-   "CanonicalURL": "https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job",
+   "URL": "https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job",
+   "CanonicalURL": "https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job",
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-10T18:59:26.422Z",
+   "PostedAt": "2026-12-10T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
-   "Key": "general dynamics|full stack application development intern summer",
+   "Key": "general dynamics|network developer intern",
    "Locations": [
     "Scottsdale, AZ +2"
    ],
    "URLs": [
-    "https://careers-gdms.icims.com/jobs/75971/full-stack-application-development-intern%2c-summer-2027/job"
+    "https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job"
    ],
-   "FirstSeen": "2026-11-10",
+   "FirstSeen": "2026-12-03",
    "New": false
   },
   {
@@ -14155,7 +13885,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-10T18:59:26.422Z",
+   "PostedAt": "2026-12-10T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "general dynamics|full stack software engineering intern summer",
@@ -14192,7 +13922,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-10T18:59:26.422Z",
+   "PostedAt": "2026-12-10T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "trimble|software testing engineer intern",
@@ -14229,9 +13959,9 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-09T18:59:26.422Z",
+   "PostedAt": "2026-12-09T18:44:11.031Z",
    "Terms": "",
-   "DetailStatus": "html",
+   "DetailStatus": "error: HTTP 429",
    "Key": "asml|internship devops ai engineer",
    "Locations": [
     "Wilton, CT"
@@ -14266,7 +13996,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-09T18:59:26.422Z",
+   "PostedAt": "2026-12-09T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "booz allen hamilton|university summer games software developer intern mclean va",
@@ -14303,7 +14033,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-07T18:59:26.422Z",
+   "PostedAt": "2026-12-07T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "caci|software engineering intern summer",
@@ -14340,7 +14070,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-03T18:59:26.422Z",
+   "PostedAt": "2026-12-03T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "eightfold",
    "Key": "lockheed martin|software engineer simulation intern",
@@ -14377,7 +14107,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-02T18:59:26.422Z",
+   "PostedAt": "2026-12-02T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "rtx|engineering intern summer agile software development onsite",
@@ -14414,7 +14144,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-12-01T18:59:26.422Z",
+   "PostedAt": "2026-12-01T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "eightfold",
    "Key": "lockheed martin|software engineering intern",
@@ -14451,7 +14181,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-30T18:59:26.422Z",
+   "PostedAt": "2026-11-30T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "caci|cleared software engineer intern summer",
@@ -14462,43 +14192,6 @@
     "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Denver-CO-US/Cleared-Software-Engineer-Intern---Summer-2027_331999"
    ],
    "FirstSeen": "2026-11-03",
-   "New": false
-  },
-  {
-   "Company": "Lockheed Martin",
-   "Category": "Fortune 500",
-   "Tier": 12,
-   "Track": "Software",
-   "Title": "Software Engineer - OOP - Intern",
-   "Location": "Huntsville, AL",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": ". - Currently pursuing a Bachelor's degree in Computer Science, Software Engineering, Computer Engineering, Applied Mathematics, or Physics.",
-   "EducationNote": "",
-   "URL": "https://lockheedmartin.eightfold.ai/careers/job/996478226317",
-   "CanonicalURL": "https://lockheedmartin.eightfold.ai/careers/job/996478226317",
-   "Sources": [
-    "speedyapply SWE"
-   ],
-   "PostedAt": "2026-11-30T18:59:26.422Z",
-   "Terms": "",
-   "DetailStatus": "eightfold",
-   "Key": "lockheed martin|software engineer oop intern",
-   "Locations": [
-    "Huntsville, AL"
-   ],
-   "URLs": [
-    "https://lockheedmartin.eightfold.ai/careers/job/996478226317"
-   ],
-   "FirstSeen": "2026-12-08",
    "New": false
   },
   {
@@ -14525,7 +14218,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-30T18:59:26.422Z",
+   "PostedAt": "2026-11-30T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "eightfold",
    "Key": "lockheed martin|software engineer cyber information systems intern",
@@ -14534,6 +14227,43 @@
    ],
    "URLs": [
     "https://lockheedmartin.eightfold.ai/careers/job/996478226301"
+   ],
+   "FirstSeen": "2026-12-08",
+   "New": false
+  },
+  {
+   "Company": "Lockheed Martin",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Software",
+   "Title": "Software Engineer - OOP - Intern",
+   "Location": "Huntsville, AL",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "yes",
+   "Undergrad": "yes",
+   "DegreeEvidence": ". - Currently pursuing a Bachelor's degree in Computer Science, Software Engineering, Computer Engineering, Applied Mathematics, or Physics.",
+   "EducationNote": "",
+   "URL": "https://lockheedmartin.eightfold.ai/careers/job/996478226317",
+   "CanonicalURL": "https://lockheedmartin.eightfold.ai/careers/job/996478226317",
+   "Sources": [
+    "speedyapply SWE"
+   ],
+   "PostedAt": "2026-11-30T18:44:11.031Z",
+   "Terms": "",
+   "DetailStatus": "eightfold",
+   "Key": "lockheed martin|software engineer oop intern",
+   "Locations": [
+    "Huntsville, AL"
+   ],
+   "URLs": [
+    "https://lockheedmartin.eightfold.ai/careers/job/996478226317"
    ],
    "FirstSeen": "2026-12-08",
    "New": false
@@ -14562,7 +14292,7 @@
    "Sources": [
     "speedyapply SWE"
    ],
-   "PostedAt": "2026-11-25T18:59:26.422Z",
+   "PostedAt": "2026-11-25T18:44:11.031Z",
    "Terms": "",
    "DetailStatus": "html",
    "Key": "sambanova|cloud platform engineer intern san jose",
@@ -14574,6 +14304,43 @@
    ],
    "FirstSeen": "2026-11-26",
    "New": false
+  },
+  {
+   "Company": "Adobe",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "2027 Intern - GTM AI Engineer Intern",
+   "Location": "San Jose, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "$55/hr",
+   "PayMin": 55,
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+   "CanonicalURL": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-23T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "adobe|intern gtm ai engineer intern",
+   "Locations": [
+    "San Jose, CA"
+   ],
+   "URLs": [
+    "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
   },
   {
    "Company": "NVIDIA",
@@ -14599,7 +14366,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-16T18:59:26.442Z",
+   "PostedAt": "2026-12-16T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "nvidia|ai factory digital twin intern summer",
@@ -14636,7 +14403,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-16T18:59:26.442Z",
+   "PostedAt": "2026-12-16T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "nvidia|surrogate modeling intern ai thermals fluids and materials summer",
@@ -14673,7 +14440,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-14T18:59:26.442Z",
+   "PostedAt": "2026-12-14T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "snap|machine learning engineer intern summer",
@@ -14710,7 +14477,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-10T18:59:26.442Z",
+   "PostedAt": "2026-12-10T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "rivian|uiuc research park intern data analytics intern",
@@ -14747,7 +14514,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-09T18:59:26.442Z",
+   "PostedAt": "2026-12-09T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "rivian|uiuc research park intern ml ai motor controls algorithm",
@@ -14759,80 +14526,6 @@
     "https://us-careers-rivian.icims.com/jobs/35896/job"
    ],
    "FirstSeen": "2026-11-11",
-   "New": false
-  },
-  {
-   "Company": "NVIDIA",
-   "Category": "Big Tech",
-   "Tier": 0,
-   "Track": "Data",
-   "Title": "Agentic AI Engineer Intern - Summer 2027",
-   "Location": "Santa Clara, CA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "$62/hr",
-   "PayMin": 62,
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
-   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
-   "Sources": [
-    "speedyapply AI"
-   ],
-   "PostedAt": "2026-12-04T18:59:26.442Z",
-   "Terms": "",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "nvidia|agentic ai engineer intern summer",
-   "Locations": [
-    "Santa Clara, CA"
-   ],
-   "URLs": [
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524"
-   ],
-   "FirstSeen": "2026-12-05",
-   "New": false
-  },
-  {
-   "Company": "NVIDIA",
-   "Category": "Big Tech",
-   "Tier": 0,
-   "Track": "Data",
-   "Title": "AI and Quant DevTech Engineering Intern - Summer 2027",
-   "Location": "Santa Clara, CA",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "$62/hr",
-   "PayMin": 62,
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
-   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
-   "Sources": [
-    "speedyapply AI"
-   ],
-   "PostedAt": "2026-11-24T18:59:26.442Z",
-   "Terms": "",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "nvidia|ai and quant devtech engineering intern summer",
-   "Locations": [
-    "Santa Clara, CA"
-   ],
-   "URLs": [
-    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517"
-   ],
-   "FirstSeen": "2026-12-02",
    "New": false
   },
   {
@@ -14874,6 +14567,80 @@
    "New": false
   },
   {
+   "Company": "Intuitive Surgical",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "AI Research Intern",
+   "Location": "Sunnyvale, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated; 10-week program",
+   "Weeks": "10-12 wks",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "yes",
+   "Undergrad": "yes",
+   "DegreeEvidence": "It would not be typical for someone to be hired at the top end of range for the role, as actual pay will be determined based on several factors, including relevant skills and experience for this inter",
+   "EducationNote": "",
+   "URL": "https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern?oga=true",
+   "CanonicalURL": "https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-24T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "smartrecruiters",
+   "Key": "intuitive surgical|ai research intern",
+   "Locations": [
+    "Sunnyvale, CA"
+   ],
+   "URLs": [
+    "https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern?oga=true"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
+  },
+  {
+   "Company": "Motorola Solutions",
+   "Category": "Enterprise & Consumer Tech",
+   "Tier": 10,
+   "Track": "Data",
+   "Title": "Data Scientist - Summer 2027 Internship",
+   "Location": "Schaumburg, IL",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+   "CanonicalURL": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-23T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "motorola solutions|data scientist summer internship",
+   "Locations": [
+    "Schaumburg, IL"
+   ],
+   "URLs": [
+    "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
+  },
+  {
    "Company": "ASML",
    "Category": "Enterprise & Consumer Tech",
    "Tier": 10,
@@ -14888,18 +14655,18 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Currently pursuing a Bachelor's or Master's degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field.",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586",
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-21T18:59:26.442Z",
+   "PostedAt": "2026-12-21T18:44:11.058Z",
    "Terms": "",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "asml|internship algorithm apps engineer",
    "Locations": [
     "San Jose, CA"
@@ -14934,7 +14701,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-21T18:59:26.442Z",
+   "PostedAt": "2026-12-21T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "genentech|summer intern roche genentech ai for drug discovery small molecule team",
@@ -14971,7 +14738,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-21T18:59:26.442Z",
+   "PostedAt": "2026-12-21T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "genentech|summer intern ai foundational research aibt delta",
@@ -15008,7 +14775,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-18T18:59:26.442Z",
+   "PostedAt": "2026-12-18T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "accenture|ai ml computational scientist advanced degree intern naelfy27",
@@ -15045,7 +14812,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-18T18:59:26.442Z",
+   "PostedAt": "2026-12-18T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "santander|data analytics summer intern",
@@ -15056,6 +14823,43 @@
     "https://santander.wd3.myworkdayjobs.com/en-US/santandercareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833"
    ],
    "FirstSeen": "2026-12-21",
+   "New": false
+  },
+  {
+   "Company": "Genentech",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering - Operational Intelligence",
+   "Location": "South San Francisco, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329",
+   "CanonicalURL": "https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-17T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "genentech|summer intern co op ai evaluation and test engineering operational intelligence",
+   "Locations": [
+    "South San Francisco, CA"
+   ],
+   "URLs": [
+    "https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329"
+   ],
+   "FirstSeen": "2026-12-18",
    "New": false
   },
   {
@@ -15082,9 +14886,9 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-16T18:59:26.442Z",
+   "PostedAt": "2026-12-16T18:44:11.058Z",
    "Terms": "",
-   "DetailStatus": "html",
+   "DetailStatus": "error: HTTP 429",
    "Key": "asml|internship data science computer vision",
    "Locations": [
     "San Diego, CA"
@@ -15119,7 +14923,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-16T18:59:26.442Z",
+   "PostedAt": "2026-12-16T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "eightfold",
    "Key": "lockheed martin|ai factory apps team intern",
@@ -15158,7 +14962,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-15T18:59:26.442Z",
+   "PostedAt": "2026-12-15T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "fannie mae|campus data science intern analytics modeling program",
@@ -15195,7 +14999,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-15T18:59:26.442Z",
+   "PostedAt": "2026-12-15T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "home depot|summer internship data science analytics",
@@ -15232,7 +15036,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-15T18:59:26.442Z",
+   "PostedAt": "2026-12-15T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "mcgraw hill|data scientist intern",
@@ -15269,7 +15073,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-14T18:59:26.442Z",
+   "PostedAt": "2026-12-14T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "state street|state street enterprise risk management ai risk governance summer internship",
@@ -15297,18 +15101,18 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Studying toward a bachelor’s or master’s degree in Industrial Engineering, Supply Chain Management, Operations Research, Data Science, Computer Science, Business Analytics, Applied Mathematics, or a r",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893",
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-11T18:59:26.442Z",
+   "PostedAt": "2026-12-11T18:44:11.058Z",
    "Terms": "",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "asml|internship ai supply planning intern",
    "Locations": [
     "San Diego, CA"
@@ -15317,6 +15121,43 @@
     "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893"
    ],
    "FirstSeen": "2026-12-13",
+   "New": false
+  },
+  {
+   "Company": "AstraZeneca",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "Process Development AI & Data Science Engineering Intern",
+   "Location": "Santa Monica, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
+   "CanonicalURL": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-10T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "astrazeneca|process development ai data science engineering intern",
+   "Locations": [
+    "Santa Monica, CA"
+   ],
+   "URLs": [
+    "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331"
+   ],
+   "FirstSeen": "2026-12-12",
    "New": false
   },
   {
@@ -15343,7 +15184,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-10T18:59:26.442Z",
+   "PostedAt": "2026-12-10T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "hewlett packard enterprise|ai efficiency intern",
@@ -15380,7 +15221,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-10T18:59:26.442Z",
+   "PostedAt": "2026-12-10T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "keysight|machine learning engineer internship",
@@ -15418,7 +15259,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-10T18:59:26.442Z",
+   "PostedAt": "2026-12-10T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "proofpoint|ai intern education",
@@ -15446,18 +15287,18 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Bachelor's degree candidates with substantial research, academic project, or internship experience in machine learning and computer vision are encouraged to apply.",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
    "CanonicalURL": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-09T18:59:26.442Z",
+   "PostedAt": "2026-12-09T18:44:11.058Z",
    "Terms": "",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "asml|internship algorithm deep learning",
    "Locations": [
     "San Jose, CA"
@@ -15492,7 +15333,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-09T18:59:26.442Z",
+   "PostedAt": "2026-12-09T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "lowes|internship data analytics analytics",
@@ -15529,7 +15370,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-09T18:59:26.442Z",
+   "PostedAt": "2026-12-09T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: fetch failed",
    "Key": "lowes|internship merchandising data analytics trend development",
@@ -15566,7 +15407,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-09T18:59:26.442Z",
+   "PostedAt": "2026-12-09T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "motorola solutions|edge ai engineering intern summer",
@@ -15603,7 +15444,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-08T18:59:26.442Z",
+   "PostedAt": "2026-12-08T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "crowe|ai engineering intern",
@@ -15640,7 +15481,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-08T18:59:26.442Z",
+   "PostedAt": "2026-12-08T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "kla|installation opex intern systems modernization ai analytics",
@@ -15678,7 +15519,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-08T18:59:26.442Z",
+   "PostedAt": "2026-12-08T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "marvell|machine learning engineer intern bs ms summer",
@@ -15689,6 +15530,43 @@
     "https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989"
    ],
    "FirstSeen": "2026-12-10",
+   "New": false
+  },
+  {
+   "Company": "Bristol Myers Squibb",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "Agentic AI & Knowledge Graphs Intern",
+   "Location": "San Diego, CA",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333",
+   "CanonicalURL": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-07T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "bristol myers squibb|agentic ai knowledge graphs intern",
+   "Locations": [
+    "San Diego, CA"
+   ],
+   "URLs": [
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333"
+   ],
+   "FirstSeen": "2026-12-08",
    "New": false
   },
   {
@@ -15710,20 +15588,20 @@
    "Undergrad": "unverified",
    "DegreeEvidence": "",
    "EducationNote": "",
-   "URL": "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
-   "CanonicalURL": "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
+   "URL": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1",
+   "CanonicalURL": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1",
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-07T18:59:26.442Z",
+   "PostedAt": "2026-12-07T18:44:11.058Z",
    "Terms": "",
-   "DetailStatus": "html",
+   "DetailStatus": "error: HTTP 429",
    "Key": "kla|ai ml engineering intern model evaluation scalability agentic ai",
    "Locations": [
     "Milpitas, CA"
    ],
    "URLs": [
-    "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389"
+    "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1"
    ],
    "FirstSeen": "2026-12-08",
    "New": false
@@ -15743,18 +15621,18 @@
    "Evidence": "",
    "Pay": "",
    "PayMin": "",
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Must be pursuing Bachelor’s or Advanced degree in Statistics, Data Science, or a similar field (STEM) and actively enrolled through the completion of the internship/co-op session.",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
    "EducationNote": "",
    "URL": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
    "CanonicalURL": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-06T18:59:26.442Z",
+   "PostedAt": "2026-12-06T18:44:11.058Z",
    "Terms": "",
-   "DetailStatus": "workday",
+   "DetailStatus": "error: HTTP 429",
    "Key": "rtx|statistics data analytics intern summer",
    "Locations": [
     "East Hartford, CT"
@@ -15763,6 +15641,43 @@
     "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089"
    ],
    "FirstSeen": "2026-12-08",
+   "New": false
+  },
+  {
+   "Company": "General Motors",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "2027 Summer Intern - AI Acceleration Engineering",
+   "Location": "Warren, MI",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
+   "CanonicalURL": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-04T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "general motors|summer intern ai acceleration engineering",
+   "Locations": [
+    "Warren, MI"
+   ],
+   "URLs": [
+    "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048"
+   ],
+   "FirstSeen": "2026-12-05",
    "New": false
   },
   {
@@ -15789,7 +15704,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-03T18:59:26.442Z",
+   "PostedAt": "2026-12-03T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "motorola solutions|data scientist intern summer internship program",
@@ -15826,7 +15741,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-02T18:59:26.442Z",
+   "PostedAt": "2026-12-02T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "bloomberg industry|engineering intern ai enablement",
@@ -15863,7 +15778,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-12-02T18:59:26.442Z",
+   "PostedAt": "2026-12-02T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "greenhouse",
    "Key": "samsung|intern ai storage systems engineering",
@@ -15874,6 +15789,80 @@
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003"
    ],
    "FirstSeen": "2026-12-02",
+   "New": false
+  },
+  {
+   "Company": "ABB",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "AI Engineering - Business Systems Intern- Summer 2027",
+   "Location": "Cary, NC",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
+   "CanonicalURL": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-01T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "abb|ai engineering business systems intern summer",
+   "Locations": [
+    "Cary, NC"
+   ],
+   "URLs": [
+    "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714"
+   ],
+   "FirstSeen": "2026-11-30",
+   "New": false
+  },
+  {
+   "Company": "ABB",
+   "Category": "Fortune 500",
+   "Tier": 12,
+   "Track": "Data",
+   "Title": "AI Engineering - ERP Intern- Summer 2027",
+   "Location": "Cary, NC",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
+   "CanonicalURL": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-01T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "abb|ai engineering erp intern summer",
+   "Locations": [
+    "Cary, NC"
+   ],
+   "URLs": [
+    "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711"
+   ],
+   "FirstSeen": "2026-11-30",
    "New": false
   },
   {
@@ -15901,7 +15890,7 @@
     "speedyapply AI",
     "ATS Ashby:skydio"
    ],
-   "PostedAt": "2026-12-01T18:59:26.442Z",
+   "PostedAt": "2026-12-01T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "ashby",
    "Key": "skydio|autonomy engineer intern autonomy infrastructure systems and tools hq",
@@ -15912,6 +15901,43 @@
     "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb"
    ],
    "FirstSeen": "2026-11-03",
+   "New": false
+  },
+  {
+   "Company": "The Hartford",
+   "Category": "Banks & Financial Services",
+   "Tier": 5,
+   "Track": "Data",
+   "Title": "Intern - Model & AI Risk Management",
+   "Location": "Hartford, CT",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://thehartford.wd5.myworkdayjobs.com/en-US/careers_external/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
+   "CanonicalURL": "https://thehartford.wd5.myworkdayjobs.com/en-US/careers_external/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-12-01T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "hartford|intern model ai risk management",
+   "Locations": [
+    "Hartford, CT"
+   ],
+   "URLs": [
+    "https://thehartford.wd5.myworkdayjobs.com/en-US/careers_external/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969"
+   ],
+   "FirstSeen": "2026-12-02",
    "New": false
   },
   {
@@ -15938,7 +15964,7 @@
    "Sources": [
     "speedyapply AI"
    ],
-   "PostedAt": "2026-11-30T18:59:26.442Z",
+   "PostedAt": "2026-11-30T18:44:11.058Z",
    "Terms": "",
    "DetailStatus": "error: HTTP 429",
    "Key": "draftkings|data engineer intern summer",
@@ -15949,6 +15975,43 @@
     "https://draftkings.wd1.myworkdayjobs.com/en-US/campus_career_portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464"
    ],
    "FirstSeen": "2026-11-20",
+   "New": false
+  },
+  {
+   "Company": "Travelers",
+   "Category": "Banks & Financial Services",
+   "Tier": 5,
+   "Track": "Data",
+   "Title": "Data Science Leadership Development Program - DSLDP Intern",
+   "Location": "Hartford, CT +1",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://travelers.wd5.myworkdayjobs.com/en-US/external/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+   "CanonicalURL": "https://travelers.wd5.myworkdayjobs.com/en-US/external/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+   "Sources": [
+    "speedyapply AI"
+   ],
+   "PostedAt": "2026-11-30T18:44:11.058Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "travelers|data science leadership development program dsldp intern",
+   "Locations": [
+    "Hartford, CT +1"
+   ],
+   "URLs": [
+    "https://travelers.wd5.myworkdayjobs.com/en-US/external/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1"
+   ],
+   "FirstSeen": "2026-12-02",
    "New": false
   },
   {
@@ -15990,6 +16053,191 @@
    "New": false
   },
   {
+   "Company": "NVIDIA",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Software",
+   "Title": "NVIDIA 2027 Internships: Systems Software Engineering",
+   "Location": "US, CA, Santa Clara",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492",
+   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492",
+   "Sources": [
+    "ATS Workday:nvidia/NVIDIAExternalCareerSite"
+   ],
+   "PostedAt": "2026-11-25T18:44:48.689Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "nvidia|nvidia internships systems software engineering",
+   "Locations": [
+    "US, CA, Santa Clara"
+   ],
+   "URLs": [
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492"
+   ],
+   "FirstSeen": "2026-11-03",
+   "New": false
+  },
+  {
+   "Company": "NVIDIA",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "NVIDIA 2027 Internships: Deep Learning Computer Architecture",
+   "Location": "US, CA, Santa Clara",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491",
+   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491",
+   "Sources": [
+    "ATS Workday:nvidia/NVIDIAExternalCareerSite"
+   ],
+   "PostedAt": "2026-11-25T18:44:48.689Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "nvidia|nvidia internships deep learning computer architecture",
+   "Locations": [
+    "US, CA, Santa Clara"
+   ],
+   "URLs": [
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491"
+   ],
+   "FirstSeen": "2026-11-03",
+   "New": false
+  },
+  {
+   "Company": "NVIDIA",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Software",
+   "Title": "NVIDIA 2027 Internships: Software Engineering",
+   "Location": "US, CA, Santa Clara",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
+   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
+   "Sources": [
+    "ATS Workday:nvidia/NVIDIAExternalCareerSite"
+   ],
+   "PostedAt": "2026-11-25T18:44:48.689Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "nvidia|nvidia internships software engineering",
+   "Locations": [
+    "US, CA, Santa Clara"
+   ],
+   "URLs": [
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495"
+   ],
+   "FirstSeen": "2026-11-03",
+   "New": false
+  },
+  {
+   "Company": "NVIDIA",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "NVIDIA 2027 Internships: Deep Learning",
+   "Location": "US, CA, Santa Clara",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1",
+   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1",
+   "Sources": [
+    "ATS Workday:nvidia/NVIDIAExternalCareerSite"
+   ],
+   "PostedAt": "2026-11-25T18:44:48.689Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "nvidia|nvidia internships deep learning",
+   "Locations": [
+    "US, CA, Santa Clara"
+   ],
+   "URLs": [
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1"
+   ],
+   "FirstSeen": "2026-11-03",
+   "New": false
+  },
+  {
+   "Company": "NVIDIA",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Product",
+   "Title": "Technical Program Management Intern - Summer 2027",
+   "Location": "US, CA, Santa Clara",
+   "US": "us",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "Summer 2027 dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern---Summer-2027_JR2026667",
+   "CanonicalURL": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern---Summer-2027_JR2026667",
+   "Sources": [
+    "ATS Workday:nvidia/NVIDIAExternalCareerSite"
+   ],
+   "PostedAt": "2026-12-03T18:44:48.689Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "nvidia|technical program management intern summer",
+   "Locations": [
+    "US, CA, Santa Clara"
+   ],
+   "URLs": [
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern---Summer-2027_JR2026667"
+   ],
+   "FirstSeen": "2026-12-04",
+   "New": false
+  },
+  {
    "Company": "Salesforce",
    "Category": "Big Tech",
    "Tier": 0,
@@ -16013,7 +16261,7 @@
    "Sources": [
     "ATS Workday:salesforce/External_Career_Site"
    ],
-   "PostedAt": "2026-12-22T19:00:05.962Z",
+   "PostedAt": "2026-12-22T18:44:48.689Z",
    "Terms": "",
    "DetailStatus": "workday",
    "Key": "salesforce|summer intern slack research undergrad",
@@ -16025,6 +16273,43 @@
    ],
    "FirstSeen": "2026-12-22",
    "New": false
+  },
+  {
+   "Company": "PayPal",
+   "Category": "Big Tech",
+   "Tier": 0,
+   "Track": "Data",
+   "Title": "Machine Learning, AI Intern",
+   "Location": "2 Locations",
+   "US": "unknown",
+   "Bucket": "ask",
+   "Dates": "",
+   "DateNote": "term dates not stated",
+   "Weeks": "",
+   "Evidence": "",
+   "Pay": "",
+   "PayMin": "",
+   "Python": "",
+   "Undergrad": "unverified",
+   "DegreeEvidence": "",
+   "EducationNote": "",
+   "URL": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
+   "CanonicalURL": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
+   "Sources": [
+    "ATS Workday:paypal/jobs"
+   ],
+   "PostedAt": "2026-12-22T18:44:48.690Z",
+   "Terms": "",
+   "DetailStatus": "error: HTTP 429",
+   "Key": "paypal|machine learning ai intern",
+   "Locations": [
+    "2 Locations"
+   ],
+   "URLs": [
+    "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940"
+   ],
+   "FirstSeen": "2026-12-24",
+   "New": true
   },
   {
    "Company": "Anduril",
@@ -16138,43 +16423,6 @@
    "New": false
   },
   {
-   "Company": "Shield AI",
-   "Category": "AI & ML",
-   "Tier": 1,
-   "Track": "Software",
-   "Title": "Summer 2027 - Flight Test Engineering Intern - 001",
-   "Location": "Dallas, TX, US",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "Summer 2027 dates not stated; 10-week program",
-   "Weeks": "10 wks",
-   "Evidence": "",
-   "Pay": "$35-65/hr",
-   "PayMin": 35,
-   "Python": "yes",
-   "Undergrad": "yes",
-   "DegreeEvidence": "Currently pursuing a bachelor’s or master’s degree in aerospace, mechanical, electrical, systems, computer science, robotics, aviation, or a related STEM field.",
-   "EducationNote": "",
-   "URL": "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f",
-   "CanonicalURL": "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f",
-   "Sources": [
-    "ATS Ashby:shield"
-   ],
-   "PostedAt": "2026-12-18T17:02:52.551Z",
-   "Terms": "",
-   "DetailStatus": "ashby",
-   "Key": "shield ai|summer flight test engineering intern 001",
-   "Locations": [
-    "Dallas, TX, US"
-   ],
-   "URLs": [
-    "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f"
-   ],
-   "FirstSeen": "2026-12-18",
-   "New": false
-  },
-  {
    "Company": "Skydio",
    "Category": "AI & ML",
    "Tier": 1,
@@ -16246,43 +16494,6 @@
     "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52"
    ],
    "FirstSeen": "2026-12-15",
-   "New": false
-  },
-  {
-   "Company": "Invesco",
-   "Category": "Asset Management",
-   "Tier": 6,
-   "Track": "Software",
-   "Title": "Early Career Intern – Offensive Security",
-   "Location": "Houston, Texas",
-   "US": "us",
-   "Bucket": "ask",
-   "Dates": "",
-   "DateNote": "term dates not stated",
-   "Weeks": "",
-   "Evidence": "",
-   "Pay": "",
-   "PayMin": "",
-   "Python": "",
-   "Undergrad": "unverified",
-   "DegreeEvidence": "",
-   "EducationNote": "",
-   "URL": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1",
-   "CanonicalURL": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1",
-   "Sources": [
-    "ATS Workday:invesco/IVZ"
-   ],
-   "PostedAt": "2026-12-15T19:00:05.966Z",
-   "Terms": "",
-   "DetailStatus": "error: HTTP 429",
-   "Key": "invesco|early career intern offensive security",
-   "Locations": [
-    "Houston, Texas"
-   ],
-   "URLs": [
-    "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1"
-   ],
-   "FirstSeen": "2026-12-18",
    "New": false
   }
  ]
