@@ -1,41 +1,28 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=670, speedyapply_ai=807, vanshb03=3085, simplify=5676
-[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
-ATS firms 50/743
-ATS firms 100/743
-ATS firms 150/743
-ATS firms 200/743
-ATS firms 250/743
-ATS firms 300/743
-ATS firms 350/743
-ATS firms 400/743
-ATS firms 450/743
-ATS firms 500/743
-ATS firms 550/743
-ATS firms 600/743
-ATS firms 650/743
-ATS firms 700/743
-[34s] ATS: 241 firms with live boards, 313 postings
-[34s] pre-screen: 989 candidate postings (1948 older than 30 days dropped)
-[34s] detail fetch: 912 unique postings
-details 50/912
-details 100/912
-details 150/912
-details 200/912
-details 250/912
-details 300/912
-details 350/912
-details 400/912
-details 450/912
-details 500/912
-details 550/912
-details 600/912
-details 650/912
-details 700/912
-details 750/912
-details 800/912
-details 850/912
-details 900/912
-[81s] detail results: html=187, oracle=26, jsonld=94, error=319, eightfold=71, workday=91, lever=12, smartrecruiters=22, ashby=25, greenhouse=63, closed=2
-[82s] classified: 663 kept, 83 excluded by dates, 2 closed
-[82s] done: 0 fit, 0 flexible, 427 ask-about-dates
+[0s] aggregators: speedyapply_swe=693, simplify=FAILED (HTTP 503), vanshb03=FAILED (HTTP 503), speedyapply_ai=826
+[0s] ATS: scanning 715 firms (11 seeded; PTS seeds unavailable)
+ATS firms 50/715
+ATS firms 100/715
+ATS firms 150/715
+ATS firms 200/715
+ATS firms 250/715
+ATS firms 300/715
+ATS firms 350/715
+ATS firms 400/715
+ATS firms 450/715
+ATS firms 500/715
+ATS firms 550/715
+ATS firms 600/715
+ATS firms 650/715
+ATS firms 700/715
+[66s] ATS: 278 firms with live boards, 322 postings
+[66s] pre-screen: 286 candidate postings (450 older than 30 days dropped)
+[66s] detail fetch: 250 unique postings
+details 50/250
+details 100/250
+details 150/250
+details 200/250
+details 250/250
+[77s] detail results: workday=23, error=87, html=55, jsonld=47, eightfold=17, smartrecruiters=6, ashby=12, lever=1, oracle=2
+[78s] classified: 182 kept, 16 excluded by dates, 0 closed
+[78s] done: 0 fit, 1 flexible, 132 ask-about-dates
