@@ -1,28 +1,40 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=693, simplify=FAILED (HTTP 503), vanshb03=FAILED (HTTP 503), speedyapply_ai=826
-[0s] ATS: scanning 715 firms (11 seeded; PTS seeds unavailable)
-ATS firms 50/715
-ATS firms 100/715
-ATS firms 150/715
-ATS firms 200/715
-ATS firms 250/715
-ATS firms 300/715
-ATS firms 350/715
-ATS firms 400/715
-ATS firms 450/715
-ATS firms 500/715
-ATS firms 550/715
-ATS firms 600/715
-ATS firms 650/715
-ATS firms 700/715
-[66s] ATS: 278 firms with live boards, 322 postings
-[66s] pre-screen: 286 candidate postings (450 older than 30 days dropped)
-[66s] detail fetch: 250 unique postings
-details 50/250
-details 100/250
-details 150/250
-details 200/250
-details 250/250
-[77s] detail results: workday=23, error=87, html=55, jsonld=47, eightfold=17, smartrecruiters=6, ashby=12, lever=1, oracle=2
-[78s] classified: 182 kept, 16 excluded by dates, 0 closed
-[78s] done: 0 fit, 1 flexible, 132 ask-about-dates
+[0s] aggregators: speedyapply_ai=822, speedyapply_swe=684, simplify=5806, vanshb03=3133
+[1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
+ATS firms 50/743
+ATS firms 100/743
+ATS firms 150/743
+ATS firms 200/743
+ATS firms 250/743
+ATS firms 300/743
+ATS firms 350/743
+ATS firms 400/743
+ATS firms 450/743
+ATS firms 500/743
+ATS firms 550/743
+ATS firms 600/743
+ATS firms 650/743
+ATS firms 700/743
+[47s] ATS: 231 firms with live boards, 325 postings
+[48s] pre-screen: 984 candidate postings (1964 older than 30 days dropped)
+[48s] detail fetch: 899 unique postings
+details 50/899
+details 100/899
+details 150/899
+details 200/899
+details 250/899
+details 300/899
+details 350/899
+details 400/899
+details 450/899
+details 500/899
+details 550/899
+details 600/899
+details 650/899
+details 700/899
+details 750/899
+details 800/899
+details 850/899
+[91s] detail results: html=187, error=352, oracle=27, jsonld=91, eightfold=74, workday=56, lever=12, smartrecruiters=23, ashby=25, greenhouse=48, closed=4
+[91s] classified: 679 kept, 70 excluded by dates, 4 closed
+[91s] done: 0 fit, 1 flexible, 444 ask-about-dates
