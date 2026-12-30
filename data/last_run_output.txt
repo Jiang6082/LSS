@@ -1,5 +1,5 @@
 [0s] known firms: 1121; window 2027-07-13 -> 2027-09-30; min pay $30/hr
-[0s] aggregators: speedyapply_swe=686, speedyapply_ai=812, vanshb03=3152, simplify=5817
+[0s] aggregators: speedyapply_swe=669, speedyapply_ai=809, vanshb03=3161, simplify=5814
 [1s] ATS: scanning 743 firms (220 seeded; PTS seeds loaded 233 firms)
 ATS firms 50/743
 ATS firms 100/743
@@ -15,27 +15,26 @@ ATS firms 550/743
 ATS firms 600/743
 ATS firms 650/743
 ATS firms 700/743
-[44s] ATS: 286 firms with live boards, 388 postings
-[45s] pre-screen: 1003 candidate postings (1996 older than 30 days dropped)
-[45s] detail fetch: 913 unique postings
-details 50/913
-details 100/913
-details 150/913
-details 200/913
-details 250/913
-details 300/913
-details 350/913
-details 400/913
-details 450/913
-details 500/913
-details 550/913
-details 600/913
-details 650/913
-details 700/913
-details 750/913
-details 800/913
-details 850/913
-details 900/913
-[90s] detail results: html=218, workday=79, oracle=27, jsonld=94, error=314, eightfold=72, lever=12, smartrecruiters=23, ashby=25, embedded=3, closed=5, greenhouse=41
-[90s] classified: 671 kept, 80 excluded by dates, 5 closed
-[90s] done: 0 fit, 1 flexible, 444 ask-about-dates
+[61s] ATS: 334 firms with live boards, 382 postings
+[61s] pre-screen: 970 candidate postings (1989 older than 30 days dropped)
+[61s] detail fetch: 881 unique postings
+details 50/881
+details 100/881
+details 150/881
+details 200/881
+details 250/881
+details 300/881
+details 350/881
+details 400/881
+details 450/881
+details 500/881
+details 550/881
+details 600/881
+details 650/881
+details 700/881
+details 750/881
+details 800/881
+details 850/881
+[112s] detail results: html=195, error=283, oracle=27, jsonld=92, eightfold=73, workday=86, lever=12, smartrecruiters=21, ashby=24, greenhouse=61, closed=6, embedded=1
+[112s] classified: 640 kept, 79 excluded by dates, 6 closed
+[112s] done: 0 fit, 2 flexible, 418 ask-about-dates
